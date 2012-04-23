@@ -22,7 +22,7 @@ Manuel d'utilisation
 ## Visualiser les statistiques grâce au Tableau de Bord
 ### Stats 1
 ### Stats 2
-### Exporter les statistiques vers Excel, [...] (CSV)
+### Exporter les statistiques vers Excel, (...) (CSV)
 ## Gérer les catégories AERES
 ## Gérer les bases d'indexation bibliographiques
 
