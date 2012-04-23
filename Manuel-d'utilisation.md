@@ -1,5 +1,3 @@
-Manuel d'utilisation
-
 # Chercheur
 ## Consulter les notices des articles publiés
 ### Filtrer par auteur, par type, par date...
