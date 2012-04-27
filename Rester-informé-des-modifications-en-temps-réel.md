@@ -1,5 +1,10 @@
-![Flux atom](https://utt.mybalsamiq.com/projects/tirpart/flux+atom.png)
-
-![Flux atom](https://utt.mybalsamiq.com/projects/tirpart/flux+atom+2.png)
+Pour rester informé de tout ajout, modification ou suppression d'un article, le chef d'équipe peut s'abonner au flux Atom.
+Vous pouvez filtrer les articles par équipe ou par chercheur, le flux Atom de la page dépendra alors de ce filtre.
 
 ![Filtrage du flux Atom](https://utt.mybalsamiq.com/projects/tirpart/Obsolete+Template+-+Liste_postLogin_ExpandedFilter.png)
+
+Ce flux Atom peut ensuite être lu directement dans votre navigateur comme sur la capture d'écran ci-dessous.
+![Flux atom](https://utt.mybalsamiq.com/projects/tirpart/flux+atom.png)
+
+Vous pouvez également la visualiser dans un navigateur comme sur la capture d'écran ci-dessous.
+![Flux atom](https://utt.mybalsamiq.com/projects/tirpart/flux+atom+2.png)
