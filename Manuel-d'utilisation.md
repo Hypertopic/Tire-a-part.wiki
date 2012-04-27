@@ -16,7 +16,7 @@ Voici le manuel d'utilisation.
 ## Consulter les articles publiés
 ### [[Rester informé des modifications en temps réel]]
 ## Visualiser les statistiques grâce au Tableau de Bord
-### Accéder aux statistiques détaillées de l'équipe
+### [Accéder aux statistiques détaillées de l'équipe](Visualisation des statistiques de production)
 ### Exporter les statistiques vers Excel, (...) (CSV)
 ## Gérer les catégories AERES
 ## Gérer les bases d'indexation bibliographiques
