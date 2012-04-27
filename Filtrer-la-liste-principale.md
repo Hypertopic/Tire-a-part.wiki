@@ -8,7 +8,8 @@ IMAGE_PAGE_ACCUEIL_SANS_FILTRE
 Afin de filtrer par auteur ou par équipe de recherche, il suffit de sélectionner dans la liste destinée à cet effet la valeur sur laquelle on souhaite filtrer. Un clique sur cette valeur rafraîchira automatiquement la liste des références (aucun bouton de validation).
 IMAGE_PAGE_ACCUEIL_FILTRE_AUTEUR
 ## Filtrer par date
-Afin de filtrer par auteur ou par équipe de recherche, il suffit de sélectionner dans la liste destinée à cet effet la valeur sur laquelle on souhaite filtrer. Un clique sur cette valeur rafraîchira automatiquement la liste des références (aucun bouton de validation).
+Afin de filtrer par date, il suffit de sélectionner dans la liste destinée à cet effet la valeur sur laquelle on souhaite filtrer. Un clique sur cette valeur rafraîchira automatiquement la liste des références (aucun bouton de validation).
 IMAGE_PAGE_ACCUEIL_FILTRE_DATE
 
-https://utt.mybalsamiq.com/projects/tirpart/edit/Template+-+Liste_postLogin
+## Références
+lien vers le prototype Balsamiq : https://utt.mybalsamiq.com/projects/tirpart/edit/Template+-+Liste_postLogin
