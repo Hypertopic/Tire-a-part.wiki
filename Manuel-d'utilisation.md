@@ -1,7 +1,7 @@
 Voici le manuel d'utilisation.
 # Chercheur
 ## Consulter les notices des articles publiés
-### Filtrer par auteur, par type, par date...
+### Filtrer par auteur, par type, par date
 #### Partager le rapport d'activité (URL de filtrage)
 ## Créer une nouvelle notice
 ### Renseigner les informations
@@ -16,7 +16,7 @@ Voici le manuel d'utilisation.
 
 # Chef d'équipe
 ## Consulter les articles publiés
-### Filtrer par équipe, par type, par date...
+### Filtrer par équipe, par type, par date
 ### Rester informé des modifications en temps réel
 ## Visualiser les statistiques grâce au Tableau de Bord
 ### Stats 1
