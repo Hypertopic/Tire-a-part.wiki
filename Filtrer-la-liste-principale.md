@@ -12,4 +12,4 @@ Afin de filtrer par date, il suffit de sélectionner dans la liste destinée à 
 IMAGE_PAGE_ACCUEIL_FILTRE_DATE
 
 ## Références
-lien vers le prototype Balsamiq : https://utt.mybalsamiq.com/projects/tirpart/edit/Template+-+Liste_postLogin
+lien vers le prototype Balsamiq : [Lien page Liste](https://utt.mybalsamiq.com/projects/tirpart/edit/Template+-+Liste_postLogin)
