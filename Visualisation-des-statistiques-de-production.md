@@ -8,7 +8,7 @@ Sur le tableau de bord, le chef d'équipe n'a accès qu'aux statistiques qui con
 # les statistiques par années
 
 En plus de  pouvoir visualiser la production moyenne d l’ensemble des équipe sur cinq années, Vous avez aussi la possibilité de consulter la production détaillée d’une seule année via la combo-box.
-Les informations que vous souhaitez sont alors affichées dans le tableau et dans le diagramme circulaire comme ci-dessous.
+Les informations que vous souhaitez sont alors affichées dans le tableau et dans le diagramme circulaire.
 
 
 
