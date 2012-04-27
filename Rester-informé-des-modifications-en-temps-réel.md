@@ -4,7 +4,11 @@ Vous pouvez filtrer les articles par équipe ou par chercheur, le flux Atom de l
 ![Filtrage du flux Atom](https://utt.mybalsamiq.com/projects/tirpart/Obsolete+Template+-+Liste_postLogin_ExpandedFilter.png)
 
 Ce flux Atom peut ensuite être lu directement dans votre navigateur comme sur la capture d'écran ci-dessous.
+
 ![Flux atom](https://utt.mybalsamiq.com/projects/tirpart/flux+atom.png)
 
 Vous pouvez également la visualiser dans un navigateur comme sur la capture d'écran ci-dessous.
+
 ![Flux atom](https://utt.mybalsamiq.com/projects/tirpart/flux+atom+2.png)
+
+Le flux Atom permet notamment de visualiser le type d'intervention du chercheur (ajout, modification, suppression), son(ses) auteur(s), la date, la catégorie de l'article, un résumé et propose un lien vers l'article en question.
