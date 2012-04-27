@@ -17,7 +17,7 @@ Voici le manuel d'utilisation.
 # Chef d'équipe
 ## Consulter les articles publiés
 ### Filtrer par équipe, par type, par date
-### Rester informé des modifications en temps réel
+### [[Rester informé des modifications en temps réel]]
 ## Visualiser les statistiques grâce au Tableau de Bord
 ### Stats 1
 ### Stats 2
