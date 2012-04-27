@@ -8,15 +8,12 @@ Voici le manuel d'utilisation.
 #### Aide au choix de catégorie
 ### Déposer une pièce jointe
 ### Gérer les articles non publiés
-#### Fonctionnalité 1
-#### Fonctionnalité 2
 ### Partager la notice (URL de notice)
 ## Modifier ou supprimer un article
 ### Supprimer une pièce jointe
 
 # Chef d'équipe
 ## Consulter les articles publiés
-### Filtrer par équipe, par type, par date
 ### [[Rester informé des modifications en temps réel]]
 ## Visualiser les statistiques grâce au Tableau de Bord
 ### Stats 1
