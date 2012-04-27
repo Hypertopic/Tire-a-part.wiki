@@ -1,7 +1,7 @@
 Voici le manuel d'utilisation.
 # Chercheur
 ## Consulter les notices des articles publiés
- [###Filtrer-la-liste-principale|Filtrer par auteur, par type, par date]
+### [Filtrer par auteur, par type, par date](Filtrer-la-liste-principale)
 #### Partager le rapport d'activité (URL de filtrage)
 ## Créer une nouvelle notice
 ### Renseigner les informations
