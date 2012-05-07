@@ -19,5 +19,4 @@ L'avantage de ce type d'authentification réside également dans le fait que les
 ***
 
 # TODO LIST de cette page
-* Ajouter le schéma
 * Revoir la terminologie employée pour décrire le web service
