@@ -19,5 +19,5 @@ L'avantage de ce type d'authentification réside également dans le fait que les
 ***
 
 # TODO LIST de cette page
-* Expliquer l'authentification avec reverse proxy (schéma) et ses avantages (la brique LDAP peut être substituée facilement)
+* Ajouter le schéma
 * Revoir la terminologie employée pour décrire le web service
