@@ -4,7 +4,7 @@ Vous arrivez sur la page suivante :
 
 ![Formulaire d'ajout d'une notice.](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-### Renseigner les champs correctement
+### Renseigner les informations
 Vous n'êtes pas obligé de renseigner tous les champs, assurez-vous simplement d'entrer les informations que vous possédez déjà.
 #### Auteurs
 Entrez le nom de l'auteur en commençant par le prénom puis le nom de famille en suivant les exemples suivant. Si la revue possède plusieurs auteurs, les noms sont séparés par une virgule :
