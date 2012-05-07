@@ -3,7 +3,7 @@ Depuis la page affichant une notice, il est possible de l'exporter au format ![B
 Ce format est compatible avec plusieurs éditeurs de notices tels que EndNote.
 Afin de préserver la mise en forme, vous devez respecter les standards énoncés ci-dessous.
 
-## Exemple :
+## Exemple
 ```tex
 @book{lessismore,
     title = "Less is More",
@@ -48,3 +48,20 @@ Cet exemple indique :
 * _url_ : L'adresse URL
 * _volume_ : Le volume, dans le cas où il y a plusieurs volumes
 * _year_ : L'année de publication (ou de création s'il n'a pas été publié)
+
+
+## Types d'entrées
+* _article_ : Un article, provenant d'un journal ou d'un magazine
+* _book_ : Un livre
+* _booklet_ : Un document imprimé, mais sans maison d'édition ou d'institution sponsor.
+* _conference_ : Identique à inproceedings ; inclus pour la compatibilité avec Scribe.
+* _inbook_ : Une partie d'un livre, souvent sans nom. Peut être un chapitre et/ou un ensemble de pages.
+* _incollection_ : Une partie d'un livre qui possède son propre titre
+* _inproceedings_ : Un article d'une conférence
+* _manual_ : Documentation technique.
+* _mastersthesis_ : Une thèse de master.
+* _misc_ : Pour les documents qui ne correspondent à aucune des catégories ci-dessus.
+* _phdthesis_ : Une thèse de doctorat.
+* _proceedings_ : Les débats d'une conférence.
+* _techreport_ : Un rapport technique, publié par une école ou un autre institution, numéroté par série.
+* _unpublished_ : Un document qui possède un auteur et un titre, mais qui n'a pas été formellement publié.
