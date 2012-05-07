@@ -8,13 +8,15 @@
 
 ### -L'icône "poubelle" sert à mettre une catégorie à la corbeille et bloquer les ajouts d'articles dans cette catégorie.
 
+***
+
 ## Ajouter une catégorie
 
 ![Ajouter une catégorie](https://utt.mybalsamiq.com/projects/tirpart/cat%C3%A9gorie+ajout%C3%A9e.png)
 
-***
-
 La catégorie ajoutée sera mise à la fin de la liste.
+
+***
 
 ## Supprimer une catégorie
 
@@ -25,6 +27,8 @@ Dans la corbeille, si une catégorie n'a plus d'articles dedans, elle peut être
 ![supprimer définitivement une catégorie](https://utt.mybalsamiq.com/projects/tirpart/categorie+fin.png)
 
 Une catégorie avec des articles dedans ne peut pas être définitivement supprimée, les articles de cette catégorie ne sont pas non plus cachés dans la liste, seulement les ajouts d'articles dans cette catégorie est bloqués.
+
+***
 
 ## Changer l'ordre d'une catégorie
 
