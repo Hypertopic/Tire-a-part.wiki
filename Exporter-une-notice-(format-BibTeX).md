@@ -4,7 +4,7 @@ Ce format est compatible avec plusieurs éditeurs de notices tels que EndNote.
 Afin de préserver la mise en forme, vous devez respecter les standards énoncés ci-dessous.
 
 ## Exemple :
-```
+```tex
 @book{lessismore,
     title = "Less is More",
     author = "C. Andrews and W. Urbanska",
@@ -14,7 +14,7 @@ Afin de préserver la mise en forme, vous devez respecter les standards énoncé
 ```
 
 Cet exemple indique :
-* qu'il s'agit d'un livre (@book),
+* qu'il s'agit d'un livre (`@book`),
 * que sa référence dans la source est lessismore,
 * que son titre est Less is More,
 * que ses auteurs sont C. Andrews and W. Urbanska,
