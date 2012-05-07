@@ -5,11 +5,13 @@ Voici le manuel d'utilisation.
 #### Partager le rapport d'activité (URL de filtrage)
 ## [[Créer une nouvelle notice]]
 ### Renseigner les informations
-#### Aide au choix de catégorie
-### Déposer une pièce jointe
-### Gérer les articles non publiés
-### Partager la notice (URL de notice)
+### Déposer des pièces jointes
+### Partager une notice non publiée
+### Publier un article
+
+
 ## Modifier ou supprimer un article
+### Aide au choix de catégorie
 ### Supprimer une pièce jointe
 
 # Chef d'équipe
