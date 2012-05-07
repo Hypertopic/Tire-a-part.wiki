@@ -26,3 +26,5 @@ Voici le manuel d'utilisation.
 ## Respect du standard Dublin Core (référencement dans Google Scholar )
 ## Respect des standards OAI-PMH (référencement dans HAL, base bibliographique du CNRS)
 ## Intégration avec la gestion des identifiants personnels (LDAP)
+### [[Authentification]]
+### [[Intégration avec l'espace personnel]]
