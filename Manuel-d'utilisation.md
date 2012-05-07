@@ -4,10 +4,10 @@ Voici le manuel d'utilisation.
 ### [Filtrer par auteur, par type, par date](Filtrer-la-liste-principale)
 #### Partager le rapport d'activité (URL de filtrage)
 ## [[Créer une nouvelle notice]]
-### Renseigner les informations
-### Déposer des pièces jointes
-### Partager une notice non publiée
-### Publier un article
+* Renseigner les informations
+* Déposer des pièces jointes
+* Partager une notice non publiée
+* Publier un article
 
 
 ## Modifier ou supprimer un article
