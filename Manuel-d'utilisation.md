@@ -3,7 +3,7 @@ Voici le manuel d'utilisation.
 ## Consulter les notices des articles publiés
 ### [Filtrer par auteur, par type, par date](Filtrer-la-liste-principale)
 #### Partager le rapport d'activité (URL de filtrage)
-## Créer une nouvelle notice
+## [[Créer une nouvelle notice]]
 ### Renseigner les informations
 #### Aide au choix de catégorie
 ### Déposer une pièce jointe
