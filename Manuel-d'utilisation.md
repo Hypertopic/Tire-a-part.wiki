@@ -25,6 +25,4 @@ Voici le manuel d'utilisation.
 ## [[Exporter une notice (format BibTeX)]] 
 ## Respect du standard Dublin Core (référencement dans Google Scholar )
 ## Respect des standards OAI-PMH (référencement dans HAL, base bibliographique du CNRS)
-## Intégration avec la gestion des identifiants personnels (LDAP)
-### [[Authentification]]
-### [[Intégration avec l'espace personnel]]
+## [[Intégration avec la gestion des identifiants personnels (LDAP)]]
