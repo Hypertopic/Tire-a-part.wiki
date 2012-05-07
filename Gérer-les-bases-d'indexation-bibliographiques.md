@@ -18,3 +18,6 @@ La liste des bases de données sera visualisé.
 Si l'ajout de cette nouvelle base de donnée est reussi, le nom sera dans la liste affiché dessus. Voir la figure ci-dessous :
 
 ![BaseDeDonnee_Ajoutee](https://utt.mybalsamiq.com/projects/tirpart/BaseDeDonnee_Ajoutee.png)
+
+## Modification
+## Suppression
