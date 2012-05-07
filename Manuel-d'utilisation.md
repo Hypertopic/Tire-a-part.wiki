@@ -22,7 +22,7 @@ Voici le manuel d'utilisation.
 ## Gérer les bases d'indexation bibliographiques
 
 # Interopérabilité
-## Respect du format BibTeX (exporter les articles vers EndNote et autres)
+## [[Exporter une notice (format BibTeX)]] 
 ## Respect du standard Dublin Core (référencement dans Google Scholar )
 ## Respect des standards OAI-PMH (référencement dans HAL, base bibliographique du CNRS)
 ## Intégration avec la gestion des identifiants personnels (LDAP)
