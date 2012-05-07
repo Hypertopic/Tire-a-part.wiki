@@ -18,7 +18,7 @@ Voici le manuel d'utilisation.
 ## Visualiser les statistiques grâce au Tableau de Bord
 ### [Accéder aux statistiques détaillées de l'équipe](Visualisation des statistiques de production)
 ### Exporter les statistiques vers Excel, (...) (CSV)
-## Gérer les catégories AERES
+## [Gérer les catégories AERES](Gérer les catégories AERES)
 ## [Gérer les bases d'indexation bibliographiques](Gérer les bases d'indexation bibliographiques)
 
 # Interopérabilité
