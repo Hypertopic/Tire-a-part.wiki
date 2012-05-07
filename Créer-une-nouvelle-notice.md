@@ -1,0 +1,43 @@
+[[Connectez-vous | Se connecter]] à votre espace personnel et cliquez sur "Créer un nouvel article".
+
+Vous arrivez sur la page suivante :
+
+![Formulaire d'ajout d'une notice.](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+
+### Renseigner les champs correctement
+Vous n'êtes pas obligé de renseigner tous les champs, assurez-vous simplement d'entrer les informations que vous possédez déjà.
+#### Auteurs
+Entrez le nom de l'auteur en commençant par le prénom puis le nom de famille en suivant les exemples suivant. Si la revue possède plusieurs auteurs, les noms sont séparés par une virgule :
+`Bill CLinton,Jean-Paul Gautier,Nathalie Kosciusko Morizet`
+#### Titre
+Le titre d'une notice scientifique peut être très long et posséder toutes sortes de caractères spéciaux, assurez-vous simplement de ne pas mettre de point à la fin (l'application ajoute un point automatiquement dans la liste des articles). Exemple :
+`Intégration des Systèmes orientés Service à la Personne en découpage de paradigmes physico-métalo-sociologiques par la loi X27 (approuvé par l'A.F.P.A.O)`
+
+#### Autres champs
+Les autres champs sont optionnels si votre notice n'a pas encore été publiée, reportez-vous au paragraphe **Articles Publiés**.
+
+### Déposer des pièces jointes
+Vous avez la possibilité de déposer des documents de n'importe quel type (PDF, ODT, DOC, DOCX, ZIP...) en cliquant sur le lien "importer un fichier" situé sous le formulaire.
+![Cliquez sur "importer un fichier" pour déposer des pièces jointes.](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+
+Ajoutez autant de pièces jointes que vous le désirez. Si vous avez fait une erreur, cliquez sur l'icône de suppression à côté de la ressource que vous désirez effacer.
+
+### Sauvegarder la notice
+Vérifiez que l'option "Non publié" est cochée en bas de la page.
+![On nous laisse le choix entre "publié" et "non-publié"](https://utt.mybalsamiq.com/projects/tirpart/Unpublished+articles.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+
+Cliquez sur le bouton "Enregistrer", un message apparaît pour vous prévenir que même si votre notice n'est pas publiée, elle sera sauvegardée dans votre espace personnel. Cliquez sur "Oui" pour continuer.
+![Cliquer sur "Enregistrer" entraîne un message de confirmation.](https://utt.mybalsamiq.com/projects/tirpart/Unpublished+articles+page1.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+
+Vous êtes maintenant redirigé vers la **page principale**.
+
+### Partager une notice non publiée
+Dans votre espace personnel, cliquez sur l'onglet "Mes notices". Vous pouvez choisir de n'afficher que les notices non publiées en utilisant les radio boutons situés à gauche.
+![Liste des articles non publiés de votre espace personnel.](https://utt.mybalsamiq.com/projects/tirpart/Unpublished+articles+management%28managing+page%29.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+
+Cliquez sur le lien de l'article que vous désirez partager, vous êtes redirigé vers la page de la notice en question. Vous pouvez partager cette ressource avec qui vous voulez en faisant un copier-coller de l'URL dans votre navigateur web. Vous pouvez alors l'envoyer par e-mail, la partager sur un forum etc.
+
+![Copier-coller l'URL de la ressource permet de la partager avec tout le monde](https://utt.mybalsamiq.com/projects/tirpart/Page+-+View+a+Notice.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+
+### Publier un article
+Lorsque votre article est enfin publié, consultez le paragraphe **Articles Publiés** pour actualiser les informations.
