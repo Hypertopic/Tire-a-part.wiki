@@ -19,7 +19,7 @@ Voici le manuel d'utilisation.
 ### [Accéder aux statistiques détaillées de l'équipe](Visualisation des statistiques de production)
 ### Exporter les statistiques vers Excel, (...) (CSV)
 ## Gérer les catégories AERES
-## Gérer les bases d'indexation bibliographiques
+## [Gérer les bases d'indexation bibliographiques](Gérer les bases d'indexation bibliographiques)
 
 # Interopérabilité
 ## [[Exporter une notice (format BibTeX)]] 
