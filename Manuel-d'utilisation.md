@@ -10,8 +10,8 @@ Vous souhaitez créer une nouvelle publication à partager avec vos collègues o
 Une fois votre article publié, vous souhaitez l'indiquer dans "tiré-à-part". Voici les étapes à suivre :
 
 
-#### Partager le rapport d'activité (URL de filtrage)
-## [Référencement dans Google Scholar](Respect-du-standard-Dublin-Core)
+[##### Partager le rapport d'activité (URL de filtrage)
+##### [Référencement dans Google Scholar](Respect-du-standard-Dublin-Core)]
 
 ## Consulter les notices des articles publiés
 Vous souhaitez accéder à un ou plusieurs articles de votre choix. 
