@@ -1,12 +1,6 @@
 Ce manuel à pour but d'expliquer le fonctionnement du logiciel "Tiré-à-part". Il s'adresse aux chercheurs, leur chef d'équipe ainsi qu'au directeur du Système d'information plutôt concerné par la partie interopérabilité.
 
 # Chercheur
-## Consulter les notices des articles publiés
-Vous souhaitez accéder à un ou plusieurs articles de votre choix. 
-Si vous connaissez l'auteur, le type ou la date vous pouvez appliquer un filtre à la liste principale.
-### [Filtrer par auteur, par type, par date](Filtrer-la-liste-principale)
-
-#### Partager le rapport d'activité (URL de filtrage)
 ## [[Créer une nouvelle notice]]
 Lorsque vous avez rédigé un nouvel article,
 * Renseigner les informations
@@ -14,11 +8,18 @@ Lorsque vous avez rédigé un nouvel article,
 * Partager une notice non publiée
 * Publier un article
 
-
 ## Modifier ou supprimer un article
 ### Aide au choix de catégorie
 ### Supprimer une pièce jointe
+
+#### Partager le rapport d'activité (URL de filtrage)
 ## [Référencement dans Google Scholar](Respect-du-standard-Dublin-Core)
+
+## Consulter les notices des articles publiés
+Vous souhaitez accéder à un ou plusieurs articles de votre choix. 
+Si vous connaissez l'auteur, le type ou la date vous pouvez appliquer un filtre à la liste principale.
+### [Filtrer par auteur, par type, par date](Filtrer-la-liste-principale)
+
 
 # Chef d'équipe
 ## Consulter les articles publiés
