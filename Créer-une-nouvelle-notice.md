@@ -33,7 +33,7 @@ Vous êtes maintenant redirigé vers la **page principale**.
 
 ### Partager une notice non publiée
 Dans votre espace personnel, cliquez sur l'onglet "Mes notices". Vous pouvez choisir de n'afficher que les notices non publiées en utilisant les radio boutons situés à gauche.
-![Liste des articles non publiés de votre espace personnel.](https://utt.mybalsamiq.com/projects/tirpart/Unpublished+articles+management%28managing+page%29.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+![Liste des articles non publiés de votre espace personnel.](https://utt.mybalsamiq.com/projects/tirpart/espace+personnel.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 Cliquez sur le lien de l'article que vous désirez partager, vous êtes redirigé vers la page de la notice en question. Vous pouvez partager cette ressource avec qui vous voulez en faisant un copier-coller de l'URL dans votre navigateur web. Vous pouvez alors l'envoyer par e-mail, la partager sur un forum etc.
 
