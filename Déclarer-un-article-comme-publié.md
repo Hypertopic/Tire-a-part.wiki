@@ -1,3 +1,3 @@
-##Partager le rapport d'activité (URL de filtrage)
+### Partager le rapport d'activité (URL de filtrage)
 
-##Référencement dans Google Scholar
+### Référencement dans Google Scholar
