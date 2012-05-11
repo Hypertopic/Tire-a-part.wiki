@@ -9,15 +9,9 @@ Une fois que votre article a été crée, vous souhaitez maintenant le publier a
 ## [[Déclarer un article comme publié]]
 Vous pouvez à présent consulter l'article que vous venez de créer ainsi que ceux de vos collègues
 
-
-[##### Partager le rapport d'activité (URL de filtrage)
-##### [Référencement dans Google Scholar](Respect-du-standard-Dublin-Core)]
-
 ## [[Consulter les notices des articles publiés]]
 Vous souhaitez accéder à un ou plusieurs articles de votre choix. 
 Si vous connaissez l'auteur, le type ou la date vous pouvez appliquer un filtre à la liste principale.
-### [Filtrer par auteur, par type, par date](Filtrer-la-liste-principale)
-
 
 # Chef d'équipe
 ## Consulter les articles publiés
