@@ -12,6 +12,7 @@ Chaque utilisateur sur Tiré-à-part possède un compte qui lui permet d'accéde
 
 # Lien entre l'espace personnel et LDAP
 Chaque utilisateur possède un nom qu'il choisit lors de son inscription au service. Ainsi, il est possible que certaines différences apparaissent entre le pseudonyme choisi pour Tiré-à-part et le nom réel de l'utilisateur. Grâce à l'authentification via LDAP, cela n'est pas un problème car les deux identités sont désormais liées.
+![Espace personnel.](https://utt.mybalsamiq.com/projects/tirpart/espace+personnel.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 # Lien avec le Web Service
 L'avantage de ce type d'authentification réside également dans le fait que les informations disponible dans l'annuaire via LDAP seront également accessible lors de l'utilisation du Web Service. Il sera ainsi possible de connaître l'auteur d'un article, que l'on souhaite obtenir son pseudonyme dans le système Tiré-à-part ou bien accéder à son identité véritable.
