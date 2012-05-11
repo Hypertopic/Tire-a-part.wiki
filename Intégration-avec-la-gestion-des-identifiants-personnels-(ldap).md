@@ -18,6 +18,8 @@ Pour ce faire, il suffit de se rendre sur son espace personnel et de cliquer sur
 
 Le nom devient alors éditable et le bouton "OK" permet de valider la modification. Les articles disponibles dans l'espace personnel correspondront alors à ceux signés avec ce nom.
 
+<img src='https://github.com/benel/Tire-a-part/wiki/images/edit-nom-espace-perso.png' />
+
 Ainsi, la relation entre Tiré-a-part et le Système d'information reste très souple et tout à fait réutilisable pour un autre contexte (même avec un autre Web Service) .
 
 # Lien avec le Web Service
