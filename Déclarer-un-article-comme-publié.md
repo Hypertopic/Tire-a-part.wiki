@@ -6,6 +6,6 @@ Vous accedez a la liste de tous vos articles(publies et non publies).
 
 
 
-### Partager le rapport d'activité (URL de filtrage)
+### [Partager le rapport d'activité] (URL de filtrage)
 
-### Référencement dans Google Scholar(Respect-du-standard-Dublin-Core)
+### [Référencement dans Google Scholar](Respect-du-standard-Dublin-Core)
