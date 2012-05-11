@@ -18,7 +18,7 @@ Lorsque vous avez rédigé un nouvel article,
 ## Modifier ou supprimer un article
 ### Aide au choix de catégorie
 ### Supprimer une pièce jointe
-## [Respect du standard Dublin Core (référencement dans Google Scholar )](Respect-du-standard-Dublin-Core)
+## [Référencement dans Google Scholar](Respect-du-standard-Dublin-Core)
 
 # Chef d'équipe
 ## Consulter les articles publiés
