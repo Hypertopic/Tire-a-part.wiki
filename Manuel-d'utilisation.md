@@ -1,14 +1,12 @@
 Ce manuel à pour but d'expliquer le fonctionnement du logiciel "Tiré-à-part". Il s'adresse aux chercheurs, leur chef d'équipe ainsi qu'au directeur du Système d'information plutôt concerné par la partie interopérabilité.
 
 # Chercheur
-## [[Créer une nouvelle notice]]
-Lorsque vous avez rédigé un nouvel article,
-* Renseigner les informations
-* Déposer des pièces jointes
-* Partager une notice non publiée
-* Publier un article
+Vous souhaitez créer une nouvelle publication à partager avec vos collègues ou votre chef d'équipe, vous commencez donc par la saisir sur "tiré-à-part".
 
+## [[Créer une nouvelle notice]]
+Vous pouvez [[modifier]] ou [[supprimer]] l'article que vous venez de créer.
 ## Modifier ou supprimer un article
+
 ### Aide au choix de catégorie
 ### Supprimer une pièce jointe
 
