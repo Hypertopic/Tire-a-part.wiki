@@ -5,10 +5,10 @@ Vous souhaitez créer une nouvelle publication à partager avec vos collègues o
 
 ## [[Créer une nouvelle notice]]
 Vous pouvez [[modifier]] ou [[supprimer]] l'article que vous venez de créer.
-## Modifier ou supprimer un article
 
-### Aide au choix de catégorie
-### Supprimer une pièce jointe
+## [[Déclarer un article comme publié]]
+Une fois votre article publié, vous souhaitez l'indiquer dans "tiré-à-part". Voici les étapes à suivre :
+
 
 #### Partager le rapport d'activité (URL de filtrage)
 ## [Référencement dans Google Scholar](Respect-du-standard-Dublin-Core)
