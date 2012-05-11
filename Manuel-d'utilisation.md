@@ -7,7 +7,7 @@ Vous souhaitez créer une nouvelle publication à partager avec vos collègues o
 Une fois que votre article a été crée, vous souhaitez maintenant le publier afin d'en faire part à l'ensemble de votre équipe
 
 ## [[Déclarer un article comme publié]]
-Vous pouvez à présent consulter l'article que vous venez de créer ainsi que ceux de vos collègues
+L'article que vous venez de créer a bien été sauvegardé mais n'a pas encore été publié. Vous allez donc procéder à la publication afin que ce dernier puisse être référencé et apparaitre dans le rapport d'activité.
 
 ## [[Consulter les notices des articles publiés]]
 Vous souhaitez accéder à un ou plusieurs articles de votre choix. 
