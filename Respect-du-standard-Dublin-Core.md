@@ -4,4 +4,4 @@ Respect du standard
 
 HashIndex
 ## Mise en oeuvre
-capture d'écran fenêtre + code source
+![Capture d'ecran fenetre + code source](http://i.imgur.com/RNHqy.jpg)
