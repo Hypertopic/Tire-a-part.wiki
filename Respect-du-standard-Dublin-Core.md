@@ -8,6 +8,6 @@ HashIndex
 HashIndex
 ## Mise en oeuvre
 
-La mise en œuvre est représentée par la comparaison des données entrées par l'utilisateur contre le code source. Les données sont bien places dans les champs CONTENT de metadata concerné. 
+La mise en œuvre est représentée par la comparaison des données entrées par l'utilisateur contre le code source. Les données sont bien places dans les champs "content" de metaname concerné. 
 
 ![Capture d'ecran fenetre + code source](http://i.imgur.com/uQ3rN.jpg)
