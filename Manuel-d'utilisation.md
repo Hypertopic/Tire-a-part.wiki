@@ -1,6 +1,9 @@
-Voici le manuel d'utilisation.
+Ce manuel à pour but de vous expliquer le fonctionnement du logiciel "Tiré-à-part". Il s'adresse aux chercheurs, leur chef d'équipe ainsi qu'au directeur du Système d'information plutôt concerné par la partie interopérabilité.
+
 # Chercheur
 ## Consulter les notices des articles publiés
+Vous souhaitez accéder à un ou plusieurs articles de votre choix. 
+Si vous connaissez l'auteur, le type ou la date vous pouvez appliquer un filtre à la liste principale.
 ### [Filtrer par auteur, par type, par date](Filtrer-la-liste-principale)
 #### Partager le rapport d'activité (URL de filtrage)
 ## [[Créer une nouvelle notice]]
@@ -13,6 +16,7 @@ Voici le manuel d'utilisation.
 ## Modifier ou supprimer un article
 ### Aide au choix de catégorie
 ### Supprimer une pièce jointe
+## [Respect du standard Dublin Core (référencement dans Google Scholar )](Respect-du-standard-Dublin-Core)
 
 # Chef d'équipe
 ## Consulter les articles publiés
@@ -25,6 +29,5 @@ Voici le manuel d'utilisation.
 
 # Interopérabilité
 ## [[Exporter une notice (format BibTeX)]] 
-## [Respect du standard Dublin Core (référencement dans Google Scholar )](Respect-du-standard-Dublin-Core)
 ## Respect des standards OAI-PMH (référencement dans HAL, base bibliographique du CNRS)
 ## [[Intégration avec la gestion des identifiants personnels (LDAP)]]
