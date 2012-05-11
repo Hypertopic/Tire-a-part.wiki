@@ -22,6 +22,10 @@ Vous avez la possibilité de déposer des documents de n'importe quel type (PDF,
 
 Ajoutez autant de pièces jointes que vous le désirez. Si vous avez fait une erreur, cliquez sur l'icône de suppression à côté de la ressource que vous désirez effacer.
 
+### Modifier ou supprimer un article
+
+### Aide au choix de catégorie
+
 ### Sauvegarder la notice
 Vérifiez que l'option "Non publié" est cochée en bas de la page.
 ![On nous laisse le choix entre "publié" et "non-publié"](https://utt.mybalsamiq.com/projects/tirpart/Unpublished+articles.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
