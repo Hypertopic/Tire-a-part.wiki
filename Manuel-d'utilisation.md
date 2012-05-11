@@ -4,7 +4,7 @@ Ce manuel à pour but d'expliquer le fonctionnement du logiciel "Tiré-à-part".
 Vous souhaitez créer une nouvelle publication à partager avec vos collègues ou votre chef d'équipe, vous commencez donc par la saisir sur "tiré-à-part".
 
 ## [[Créer une nouvelle notice]]
-Une fois que votre article a été crée, vous souhaitez maintenant le publié afin d'en faire part à l'ensemble de votre équipe
+Une fois que votre article a été crée, vous souhaitez maintenant le publier afin d'en faire part à l'ensemble de votre équipe
 
 ## [[Déclarer un article comme publié]]
 Vous pouvez à présent consulter l'article que vous venez de créer ainsi que ceux de vos collègues
