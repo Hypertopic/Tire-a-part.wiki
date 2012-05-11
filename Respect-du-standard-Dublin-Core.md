@@ -1,6 +1,9 @@
 # Respect du standard Dublin Core
 ## Introduction
-Respect du standard
+Le Dublin Core est un schéma de métadonnées respecté entre autre par Google Scholar pour le référencement des articles. Le respect de ce schéma a une influence directe sur l
+
+Pour plus d'informations sur la description de Dublin Core, vous pouvez vous rendre sur cette page wiki.
+HashIndex
 
 HashIndex
 ## Mise en oeuvre
