@@ -3,8 +3,10 @@ Ce manuel à pour but de vous expliquer le fonctionnement du logiciel "Tiré-à-
 # Chercheur
 ## Consulter les notices des articles publiés
 Vous souhaitez accéder à un ou plusieurs articles de votre choix. 
+
 Si vous connaissez l'auteur, le type ou la date vous pouvez appliquer un filtre à la liste principale.
 ### [Filtrer par auteur, par type, par date](Filtrer-la-liste-principale)
+
 #### Partager le rapport d'activité (URL de filtrage)
 ## [[Créer une nouvelle notice]]
 * Renseigner les informations
