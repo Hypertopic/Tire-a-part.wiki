@@ -32,7 +32,7 @@ ACM: Association for Computing Machinery
 DBLP: Computer Science Bibliography
 
 INIST: Institut de l'Information Scientifique et Technique
-
+![ajouter  des nouveaux  indexes](https://utt.mybalsamiq.com/projects/tirpart/Create+index)
 ####Type
 Le type de article, on peut choisir le type correspondant dans la liste.
 ####Résumé
