@@ -18,7 +18,6 @@ Si vous connaissez l'auteur, le type ou la date vous pouvez appliquer un filtre 
 ### [[Rester informé des modifications en temps réel]]
 ## Visualiser les statistiques grâce au Tableau de Bord
 ### [Accéder au tableau de bord détaillé de l'équipe](Visualisation du tableau de bord de production)
-### Exporter les statistiques vers Excel, (...) (CSV)
 ## [Gérer les catégories AERES](Gérer les catégories AERES)
 ## [Gérer les bases d'indexation bibliographiques](Gérer les bases d'indexation bibliographiques)
 
