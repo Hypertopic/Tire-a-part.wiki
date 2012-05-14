@@ -17,7 +17,9 @@ Ensuite cliquez sur "Ajouter" et Vérifiez bien que votre base est bien affiché
 Vous cliquez sur l’icône de "corbeille" pour mettre la base souhaitée à la corbeille,
 ![MettreCorbeilleBaseDonnee](https://utt.mybalsamiq.com/projects/tirpart/MettreBaseDoneeCorbeille.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-si vous voulez supprimer la base définitivement pour cliquez sur le "X".
+si vous voulez supprimer une base de référence définitivement il faut cliquez sur le "X".
+![SupprimerDifinitivement](https://utt.mybalsamiq.com/projects/tirpart/BasePreteASupprimer.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+Vérifiez que vous avez bien supprimé cette base de références:
 
 ![base supprimée](https://utt.mybalsamiq.com/projects/tirpart/BaseDeDonnee_Supprimee.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
