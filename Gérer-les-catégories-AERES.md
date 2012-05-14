@@ -1,4 +1,4 @@
-Voici la page de gestion des catégories.
+Sur la [[page d'édition d'une notice | Déclarer un article comme publié]], cliquez sur le bouton "+" situé à droite de l'élément de sélection de catégorie pour parvenir à la page de gestion des catégories.
 ![Page de gestion des catégories](https://utt.mybalsamiq.com/projects/tirpart/cat%C3%A9gories.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 ## Ajouter une catégorie
