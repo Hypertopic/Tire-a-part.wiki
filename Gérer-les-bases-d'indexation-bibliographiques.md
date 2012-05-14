@@ -1,23 +1,24 @@
-Gestion de BD d'indexation bibliothèque
+Gestion de BD d'indexation bibliothèque 
 ## Ajout
-Nous pouvons regarder les indexations dans les articles publiés. Et puis quand nous publions un nouveau article, nous avons aussi besoins de choisir un type d'indexation.
-
-Pour ajouter une indexation , d'abord, nous devons entrer dans la page de gestion d'indexation. Voir le figure ci dessous :
+lorsque vous cliquez sur le bouton "+" vous aurez la liste de toutes les bases de référence existantes, 
 
 ![Ajout](https://utt.mybalsamiq.com/projects/tirpart/Ajouter_baseDeDonnee.png)
 
-Il y a 4 labels dans ce page, choisissez le label "Bases d'indexation".
-La liste des bases de données sera visualisé. 
-
--Pour ajouter une nouvelle base de données, saisiessez le nom de cette base de donnée dans l'entrée indiquée.
-
--Il faut choisir un logo de cette nouvelle base de donnée. Appuyez sur le bouton "Parcourir",choisissez le dessin de logo dans votre ordinateur et l'inserez. 
-
--Pour valider l'ajout, cliquez sur le bouton "Ajouter".
-
-Si l'ajout de cette nouvelle base de donnée est reussi, le nom sera dans la liste affiché dessus. Voir la figure ci-dessous :
+Après vous renseignez la nouvelle base de référence et cliquez sur "parcourir " pour importer le logo de cette base de référence, ensuite cliquez sur "Ajouter" et Vérifiez bien que votre base est bien affichée dans la liste des bases de références, 
 
 ![BaseDeDonnee_Ajoutee](https://utt.mybalsamiq.com/projects/tirpart/BaseDeDonnee_Ajoutee.png)
 
-## Modification
+
 ## Suppression
+
+Vous cliquez sur l’icône de "corbeille" pour mettre la base souhaitée à la corbeille,
+
+https://utt.mybalsamiq.com/projects/tirpart/Ajouter_baseDeDonnee.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab
+
+si vous voulez supprimer la base définitivement pour cliquez sur le "X".
+
+https://utt.mybalsamiq.com/projects/tirpart/BaseDeDonnee_Supprimee.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab
+
+maintenant cliquez sur "retour" et sélectionnez  votre ou vos bases de références pour référencer votre publication;
+
+https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab
