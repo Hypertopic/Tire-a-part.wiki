@@ -29,4 +29,4 @@ Vous pouvez aussi exporter l’ensemble du tableau de bord au format CSV.
 ![export data](https://utt.mybalsamiq.com/projects/tirpart/export+dash+bord.png)
 
 La maquette ci-dessous est une visualisation du fichier .csv exporté 
-![tableau de bord sous forme de fichier .csv exporté ](https://utt.mybalsamiq.com/projects/tirpart/Export+Tableau+r%C3%A9capitulatif+des+publications.png)
+![tableau de bord sous forme de fichier .csv exporté ](https://utt.mybalsamiq.com/projects/tirpart/Export+Tableau+r%C3%A9capitulatif+des+publications.png)[zoom sur image](https://utt.mybalsamiq.com/projects/tirpart/Export+Tableau+r%C3%A9capitulatif+des+publications.png)
