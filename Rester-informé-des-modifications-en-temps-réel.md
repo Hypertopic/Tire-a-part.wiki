@@ -10,6 +10,6 @@ Ce flux Atom peut ensuite être lu directement dans votre navigateur comme sur l
 
 Vous pouvez également la visualiser dans un navigateur comme sur la capture d'écran ci-dessous.
 
-![Flux atom](images/atom-logiciel.png)
+![Flux atom](images/atom-modification.png)
 
 Le flux Atom permet notamment de visualiser le type d'intervention du chercheur (ajout, modification, suppression), son(ses) auteur(s), la date, la catégorie de l'article, un résumé et propose un lien vers l'article en question.
