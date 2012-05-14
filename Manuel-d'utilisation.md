@@ -23,5 +23,5 @@ Si vous connaissez l'auteur, le type ou la date vous pouvez appliquer un filtre 
 
 # Interopérabilité
 ## [[Exporter une notice (format BibTeX)]] 
-##[Respect des standards OAI-PMH(référencement dans HAL, base bibliographique du CNRS)](https://github.com/benel/Tire-a-part/wiki/Respect-des-standards-OAI-PMH-(r%C3%A9f%C3%A9rencement-dans-HAL,-base-bibliographique-du-CNRS))
+## [[Respect des standards OAI-PMH(référencement dans HAL, base bibliographique du CNRS)]]
 ## [[Intégration avec la gestion des identifiants personnels (LDAP)]]
