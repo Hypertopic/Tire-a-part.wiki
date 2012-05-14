@@ -39,7 +39,7 @@ il faut d'avoir références de publication du document.
 
 Tous les auteurs doivent être mentionnés, mais la donnée de l’affiliation (laboratoire) n’est obligatoire que pour l’un d’entre eux au moins.
 
-![Notice](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png)
+![Notice view](https://utt.mybalsamiq.com/projects/tirpart/Page+-+View+a+Notice)
 
 Types de références bibliographiques :
 
