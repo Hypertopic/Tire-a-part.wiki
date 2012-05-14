@@ -10,6 +10,6 @@ Ce flux Atom peut ensuite être lu directement dans votre navigateur comme sur l
 
 Vous pouvez également la visualiser dans un navigateur ou un lecteur de flux comme sur la maquette ci-dessous.
 
-![flux atom](images/atom-modification.png)
+![flux atom dans navigateur](https://utt.mybalsamiq.com/projects/tirpart/flux+atom.png)
 
 Le flux Atom permet notamment de visualiser le type d'intervention du chercheur (ajout, modification, suppression), son(ses) auteur(s), la date, la catégorie de l'article, un résumé et propose un lien vers l'article en question.
