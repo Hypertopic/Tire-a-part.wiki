@@ -13,12 +13,12 @@ Après vous renseignez la nouvelle base de référence et cliquez sur "parcourir
 
 Vous cliquez sur l’icône de "corbeille" pour mettre la base souhaitée à la corbeille,
 
-https://utt.mybalsamiq.com/projects/tirpart/Ajouter_baseDeDonnee.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab
+![mise en corbeille](https://utt.mybalsamiq.com/projects/tirpart/Ajouter_baseDeDonnee.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 si vous voulez supprimer la base définitivement pour cliquez sur le "X".
 
-https://utt.mybalsamiq.com/projects/tirpart/BaseDeDonnee_Supprimee.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab
+![base supprimée](https://utt.mybalsamiq.com/projects/tirpart/BaseDeDonnee_Supprimee.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 maintenant cliquez sur "retour" et sélectionnez  votre ou vos bases de références pour référencer votre publication;
 
-https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab
+![page principale](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
