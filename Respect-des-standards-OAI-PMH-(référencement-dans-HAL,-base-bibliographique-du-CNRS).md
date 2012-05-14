@@ -44,15 +44,25 @@ Types de références bibliographiques :
 Les types de références bibliographiques sont ceux que distingue le CNRS dans les rapports de recherche et le ministère pour les rapports quadriennaux des laboratoires :
 
 ·	publications dans les revues à comité de lecture
+
 ·	conférences invitées dans les congrès
+
 ·	proceedings à comité de lecture
+
 ·	publication dans les revues sans comité
+
 ·	communication à des congrès, symposium
+
 ·	séminaire, workshop
+
 ·	chapitre dans les ouvrages
+
 ·	livres et ouvrages
+
 ·	brevets
+
 ·	thèses, HDR
+
 ·	autres
 
 Ce type doit obligatoirement être précisé pour tout dépôt de référence bibliographique.
