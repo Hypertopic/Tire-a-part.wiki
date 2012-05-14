@@ -7,20 +7,22 @@ Vous arrivez sur la page suivante :
 ### Renseigner les informations
 Vous n'êtes pas obligé de renseigner tous les champs, assurez-vous simplement d'entrer les informations que vous possédez déjà.
 #### Auteurs
-Entrez le nom de l'auteur en commençant par le prénom puis le nom de famille en suivant les exemples suivant. Si la revue possède plusieurs auteurs, les noms sont séparés par une virgule :
-`Bill CLinton,Jean-Paul Gautier,Nathalie Kosciusko Morizet`
+Entrez le nom de l'auteur en commençant par le prénom puis le nom de famille en suivant les exemples suivant. Si la revue possède plusieurs auteurs, les noms sont séparés par une **virgule suivie d'un espace**. Vous pouvez utiliser des prénoms composés ou des noms de famille composés sans contraintes.
+Exemple :
+`Marie Curie, Jean-François Champollion, Léonard de Vinci`
 #### Titre
 Le titre d'une notice scientifique peut être très long et posséder toutes sortes de caractères spéciaux, assurez-vous simplement de ne pas mettre de point à la fin (l'application ajoute un point automatiquement dans la liste des articles). Exemple :
-`Intégration des Systèmes orientés Service à la Personne en découpage de paradigmes physico-métalo-sociologiques par la loi X27 (approuvé par l'A.F.P.A.O)`
+`Intégration des systèmes orientés paradigmes physico-sociologiques par la loi X27 (approuvé par l'A.F.P.A.O)`
 
 #### Autres champs
-Les autres champs sont optionnels si votre notice n'a pas encore été publiée, reportez-vous au paragraphe **Articles Publiés**.
+Les autres champs sont optionnels si votre notice n'a pas encore été publiée, pour en savoir plus reportez-vous au paragraphe [[Déclarer un article comme publié]].
 
 ### Déposer des pièces jointes
-Vous avez la possibilité de déposer des documents de n'importe quel type (PDF, ODT, DOC, DOCX, ZIP...) en cliquant sur le lien "importer un fichier" situé sous le formulaire.
+Vous avez la possibilité de déposer des documents PDF en cliquant sur le lien "importer un fichier" situé sous le formulaire.
 ![Cliquez sur "importer un fichier" pour déposer des pièces jointes.](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-Ajoutez autant de pièces jointes que vous le désirez. Si vous avez fait une erreur, cliquez sur l'icône de suppression à côté de la ressource que vous désirez effacer.
+Notez bien que le format PDF est très conseillé pour la compatibilité avec les services d'indexation tels que Google Scholar, mais vous avez tout de même la possibilité de déposer des fichiers dans n'importe quel format.
+Ajoutez autant de pièces jointes que vous le désirez. Si vous avez fait une erreur, cliquez sur l'icône "Corbeille" à côté de la ressource que vous désirez effacer.
 
 ### Modifier ou supprimer un article
 
