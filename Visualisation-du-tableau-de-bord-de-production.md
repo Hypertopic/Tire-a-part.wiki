@@ -6,6 +6,8 @@ La page de visualisation du tableau de bord d'une équipe présente un ensemble 
 
 ![visualisation des statistiques de l'année en cours](https://utt.mybalsamiq.com/projects/tirpart/visualisation+of+current+year+stats.png)
 
+Les informations des statistiques de l'année en cours peuvent être consultées aussi bien par le chef d'équipe que par les membres de cette équipe. Ils peuvent visualiser le nombre de publication jusqu'à présent, le nombre de publication prévu jusqu'à la fin de l'année, la liste de publication (date de publication et le titre).
+
 # Le récapitulatif des 5 dernières années
 
 ![récaptitulatif des 5 dernière année](https://utt.mybalsamiq.com/projects/tirpart/productivity+of+team+per+year.png)
