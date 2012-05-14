@@ -1,15 +1,14 @@
 Gestion de BD d'indexation bibliothèque 
 ## Ajout
 lorsque vous cliquez sur le bouton "+" vous aurez la liste de toutes les bases de référence existantes, 
-
-![Ajout](https://utt.mybalsamiq.com/projects/tirpart/Ajouter_baseDeDonnee.png)
+![AjouterBaseDonnee](https://utt.mybalsamiq.com/projects/tirpart/Ajouter_baseDeDonnee.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 Après vous renseignez la nouvelle base de référence "DBLP" et cliquez sur "parcourir " pour importer le logo de cette dernière
 ![Saisir Base de Données](https://utt.mybalsamiq.com/projects/tirpart/Saisir_BaseDeDonn%C3%A9%C3%A9.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 Ensuite cliquez sur "Ajouter" et Vérifiez bien que votre base est bien affichée dans la liste des bases de références, 
 
-![BaseDeDonnee_Ajoutee](https://utt.mybalsamiq.com/projects/tirpart/BaseDeDonnee_Ajoutee.png)
+![BaseDonneeAjoutee](https://utt.mybalsamiq.com/projects/tirpart/BaseDeDonnee_Ajoutee.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 
 ## Suppression
