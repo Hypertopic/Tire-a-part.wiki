@@ -15,6 +15,8 @@ Un dépôt dans Hal est composé de plusieurs éléments distincts :
 
 
 ##Dépôt dans HAL(Pour les articles publiés)
+**1. Documents**
+
 **1-a). Document recent :**
 
 Pour le dépôt de fichiers, il faut d'être des fichiers complets du texte intégral. Le dépôt des fichiers source (Tex/Latex, rtf, etc.) est encouragé, mais le simple dépôt d’un fichier visualisable (ps , pdf, html) est possible.
@@ -24,6 +26,7 @@ Donne lieu aux alertes automatiques et, pour les disciplines contenues dans ArXi
 La mise en ligne du texte intégral peut être retardée avec un délai réglable. En cas de nécessité, ce texte intégral peut être rendu invisible en consultation.
 
 **1-b). Document ancien :**
+
 Pour le dépôt de fichiers, il faut d'être des fichiers complets du texte intégral. Le dépôt des fichiers source (Tex/Latex, rtf, etc.) est encouragé, mais le simple dépôt d’un fichier visualisable (ps , pdf, html) est possible.
 
 Une date de rédaction (date de référence) doit être fournie.
