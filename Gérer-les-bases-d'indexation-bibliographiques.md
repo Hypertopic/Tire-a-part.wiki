@@ -4,7 +4,10 @@ lorsque vous cliquez sur le bouton "+" vous aurez la liste de toutes les bases d
 
 ![Ajout](https://utt.mybalsamiq.com/projects/tirpart/Ajouter_baseDeDonnee.png)
 
-Après vous renseignez la nouvelle base de référence et cliquez sur "parcourir " pour importer le logo de cette base de référence, ensuite cliquez sur "Ajouter" et Vérifiez bien que votre base est bien affichée dans la liste des bases de références, 
+Après vous renseignez la nouvelle base de référence "DBLP" et cliquez sur "parcourir " pour importer le logo de cette dernière
+![Saisir Base de Données](https://utt.mybalsamiq.com/projects/tirpart/Saisir_BaseDeDonn%C3%A9%C3%A9.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+
+Ensuite cliquez sur "Ajouter" et Vérifiez bien que votre base est bien affichée dans la liste des bases de références, 
 
 ![BaseDeDonnee_Ajoutee](https://utt.mybalsamiq.com/projects/tirpart/BaseDeDonnee_Ajoutee.png)
 
