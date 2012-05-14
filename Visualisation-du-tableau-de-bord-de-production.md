@@ -25,3 +25,5 @@ Les informations que vous souhaitez sont alors affichées dans le tableau et dan
 
 Notez que si vous souhaitez consulter la production détaillée de l’année en cours les mois à venir afficherons des valeurs de nombre de publications prévisionnelles calculées en fonction des nombres de publications réels.
 Vous pouvez aussi exporter l’ensemble du tableau de bord au format CSV.
+
+![export data](https://utt.mybalsamiq.com/projects/tirpart/export+dash+bord)
