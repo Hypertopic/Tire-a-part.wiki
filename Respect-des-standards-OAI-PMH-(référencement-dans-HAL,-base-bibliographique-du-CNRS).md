@@ -15,7 +15,7 @@ Un dépôt dans Hal est composé de plusieurs éléments distincts :
 
 
 ##Dépôt dans HAL(Pour les articles publiés)
-1-a). Document recent :
+**1-a). Document recent :**
 
 Pour le dépôt de fichiers, il faut d'être des fichiers complets du texte intégral. Le dépôt des fichiers source (Tex/Latex, rtf, etc.) est encouragé, mais le simple dépôt d’un fichier visualisable (ps , pdf, html) est possible.
 
@@ -23,7 +23,7 @@ Donne lieu aux alertes automatiques et, pour les disciplines contenues dans ArXi
 
 La mise en ligne du texte intégral peut être retardée avec un délai réglable. En cas de nécessité, ce texte intégral peut être rendu invisible en consultation.
 
-1-b). Document ancien :
+**1-b). Document ancien :**
 Pour le dépôt de fichiers, il faut d'être des fichiers complets du texte intégral. Le dépôt des fichiers source (Tex/Latex, rtf, etc.) est encouragé, mais le simple dépôt d’un fichier visualisable (ps , pdf, html) est possible.
 
 Une date de rédaction (date de référence) doit être fournie.
@@ -33,11 +33,13 @@ Tous les auteurs doivent être mentionnés, au moins l’un d’entre eux avec u
 Ne donne lieu ni aux alertes automatiques ni à transfert vers ArXiv.
 
 
-2.Notices (références) de publication
+**2.Notices (références) de publication**
 
 il faut d'avoir références de publication du document.
 
 Tous les auteurs doivent être mentionnés, mais la donnée de l’affiliation (laboratoire) n’est obligatoire que pour l’un d’entre eux au moins.
+
+![Notice](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png)
 
 Types de références bibliographiques :
 
