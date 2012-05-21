@@ -1,25 +1,33 @@
 Connectez-vous a votre espace personnel.
 
-Vous accédez a la liste de tous vos articles(publiés et non publiés) :
+Vous accédez a la liste de tous vos articles (publiés et non publiés) :
 
 ![Liste Notices ](https://utt.mybalsamiq.com/projects/tirpart/Template+-+Liste_postLogin.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-D'ici vous pouvez choisir d'afficher uniquement les articles non publiés ou uniquement ceux publiés
+D'ici vous pouvez choisir d'afficher uniquement les articles non publiés en cliquant sur "Non publiés" dans le champ "Mes articles" situé en haut à gauche de la page.
 
 ![Listes des Articles menu déroulant Publiés ou Non Publiés ouvert](https://utt.mybalsamiq.com/projects/tirpart/espace+personnel.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-Vous avez ainsi une vue sur vos articles non publiés. Choisissez ensuite l'article à publier et cliquez dessus.
-Vous accédez a la page de notice de l'article ou vous pouvez modifier la notice de l'article.
+Vous pouvez maintenant voir vos articles non publiés. Cliquez sur l'article que vous désirez publier : vous accédez a la page de notice de l'article, où vous pouvez modifier les informations relatives à sa publication.
 
 ![Notice de l'article à modifier](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-### Aide au choix de catégorie
-**A compléter !**
+### Renseigner les informations
+Pour les informations sur les champs Auteurs, Titre, Résumé et sur la gestion des pièces jointes, reportez-vous au paragraphe [[Créer une nouvelle notice]] du manuel.
+
+#### In
+#### Éditeur
+#### Année
+#### URL chez l'éditeur
+#### Catégorie
+**+ Aide au choix de catégories**
+#### Mots-clés
+#### Indexé par
 
 ### Partager le rapport d'activité (URL de filtrage)
 **A compléter !**
 
-### Référencement dans Google Scholar(Respect-du-standard-Dublin-Core)
+### Référencement dans Google Scholar (Respect du standard Dublin Core)
 Le Dublin Core est un schéma de métadonnées respecté entre autre par Google Scholar pour référencer ses articles. Le respect de ce schéma a une influence directe sur la future indexation de votre article au sein de Google Scholar, c'est pourquoi il est primordial d'offrir au service Google Scholar le formatage qu'il demande.
 
 Pour plus d'informations sur la description de Dublin Core, vous pouvez vous rendre sur [cette page wiki](http://fr.wikipedia.org/wiki/Dublin_Core).
