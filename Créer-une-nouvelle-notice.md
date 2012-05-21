@@ -15,7 +15,8 @@ Le titre d'une notice scientifique peut être très long et posséder toutes sor
 `Intégration des systèmes orientés paradigmes physico-sociologiques par la loi X27 (approuvé par l'A.F.P.A.O)`
 
 #### Résumé
-**A compléter !**
+Vous pouvez écrire quelques paragraphes dans ce champ pour décrire l'article.
+
 #### Autres champs
 Les autres champs sont optionnels si votre notice n'a pas encore été publiée, pour en savoir plus reportez-vous au paragraphe [[Déclarer un article comme publié]].
 
