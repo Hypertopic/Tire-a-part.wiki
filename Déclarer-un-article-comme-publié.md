@@ -6,14 +6,18 @@ Vous accédez a la liste de tous vos articles(publiés et non publiés) :
 
 D'ici vous pouvez choisir d'afficher uniquement les articles non publiés ou uniquement ceux publiés
 
-![Listes des Articles menu deroulant Publies ou Non Publies ouvert](https://utt.mybalsamiq.com/projects/tirpart/espace+personnel.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+![Listes des Articles menu déroulant Publiés ou Non Publiés ouvert](https://utt.mybalsamiq.com/projects/tirpart/espace+personnel.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 Vous avez ainsi une vue sur vos articles non publiés. Choisissez ensuite l'article à publier et cliquez dessus.
-Vous accedez a la page de notice de l'article ou vous pouvez modifier la notice de l'article.
+Vous accédez a la page de notice de l'article ou vous pouvez modifier la notice de l'article.
 
 ![Notice de l'article à modifier](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
+### Aide au choix de catégorie
+**A compléter !**
+
 ### Partager le rapport d'activité (URL de filtrage)
+**A compléter !**
 
 ### Référencement dans Google Scholar(Respect-du-standard-Dublin-Core)
 Le Dublin Core est un schéma de métadonnées respecté entre autre par Google Scholar pour référencer ses articles. Le respect de ce schéma a une influence directe sur la future indexation de votre article au sein de Google Scholar, c'est pourquoi il est primordial d'offrir au service Google Scholar le formatage qu'il demande.
