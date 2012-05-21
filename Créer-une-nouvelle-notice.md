@@ -1,4 +1,4 @@
-[[Connectez-vous | Se connecter]] à votre espace personnel et cliquez sur "Créer un nouvel article".
+Connectez-vous à votre espace personnel et cliquez sur "Créer un nouvel article".
 
 Vous arrivez sur la page suivante :
 
