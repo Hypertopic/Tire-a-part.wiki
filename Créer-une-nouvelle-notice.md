@@ -14,6 +14,8 @@ Exemple :
 Le titre d'une notice scientifique peut être très long et posséder toutes sortes de caractères spéciaux, assurez-vous simplement de ne pas mettre de point à la fin (l'application ajoute un point automatiquement dans la liste des articles). Exemple :
 `Intégration des systèmes orientés paradigmes physico-sociologiques par la loi X27 (approuvé par l'A.F.P.A.O)`
 
+#### Résumé
+**A compléter !**
 #### Autres champs
 Les autres champs sont optionnels si votre notice n'a pas encore été publiée, pour en savoir plus reportez-vous au paragraphe [[Déclarer un article comme publié]].
 
