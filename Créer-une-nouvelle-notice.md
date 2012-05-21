@@ -31,7 +31,7 @@ Vérifiez que l'option "Non publié" est cochée en bas de la page.
 Cliquez sur le bouton "Enregistrer", un message apparaît pour vous prévenir que même si votre notice n'est pas publiée, elle sera sauvegardée dans votre espace personnel. Cliquez sur "Oui" pour continuer.
 ![Cliquer sur "Enregistrer" entraîne un message de confirmation.](https://utt.mybalsamiq.com/projects/tirpart/Unpublished+articles+page1.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-Vous êtes maintenant redirigé vers la **page principale**.
+Vous êtes maintenant redirigé vers la page principale.
 
 ### Partager une notice non publiée
 Dans votre espace personnel, cliquez sur l'onglet "Mes notices". Vous pouvez choisir de n'afficher que les notices non publiées en utilisant les radio boutons situés à gauche.
@@ -40,6 +40,8 @@ Dans votre espace personnel, cliquez sur l'onglet "Mes notices". Vous pouvez cho
 Cliquez sur le lien de l'article que vous désirez partager, vous êtes redirigé vers la page de la notice en question. Vous pouvez partager cette ressource avec qui vous voulez en faisant un copier-coller de l'URL dans votre navigateur web. Vous pouvez alors l'envoyer par e-mail, la partager sur un forum etc.
 
 ![Copier-coller l'URL de la ressource permet de la partager avec tout le monde](https://utt.mybalsamiq.com/projects/tirpart/Page+-+View+a+Notice.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+
+Notez bien que cette URL est permanente, elle ne changera pas même si votre article change d'état ou est publié par exemple.
 
 ### Publier un article
 Lorsque votre article est enfin publié, consultez le paragraphe [[Déclarer un article comme publié]] pour actualiser les informations.
