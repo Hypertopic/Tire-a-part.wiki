@@ -42,4 +42,4 @@ Cliquez sur le lien de l'article que vous désirez partager, vous êtes redirig�
 ![Copier-coller l'URL de la ressource permet de la partager avec tout le monde](https://utt.mybalsamiq.com/projects/tirpart/Page+-+View+a+Notice.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 ### Publier un article
-Lorsque votre article est enfin publié, consultez le paragraphe **Articles Publiés** pour actualiser les informations.
+Lorsque votre article est enfin publié, consultez le paragraphe [[Déclarer un article comme publié]] pour actualiser les informations.
