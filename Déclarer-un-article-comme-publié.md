@@ -1,20 +1,17 @@
 Connectez-vous a votre espace personnel.
 
-Vous accedez a la liste de tous vos articles(publies et non publies). 
+Vous accédez a la liste de tous vos articles(publiés et non publiés) :
+
 ![Liste Notices ](https://utt.mybalsamiq.com/projects/tirpart/Template+-+Liste_postLogin.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-D'ici vous pouvez choisir d'afficher que les articles non publies ou ceux publies
+D'ici vous pouvez choisir d'afficher uniquement les articles non publiés ou uniquement ceux publiés
+
 ![Listes des Articles menu deroulant Publies ou Non Publies ouvert](https://utt.mybalsamiq.com/projects/tirpart/espace+personnel.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-Vous avez ainsi une vue sur vos articles non publies. Vous choisissez ensuite l'article a publier et cliquez dessus.
+Vous avez ainsi une vue sur vos articles non publiés. Choisissez ensuite l'article à publier et cliquez dessus.
 Vous accedez a la page de notice de l'article ou vous pouvez modifier la notice de l'article.
-![Notice de l'article a modifier](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-
-
-
-
-
+![Notice de l'article à modifier](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 ### Partager le rapport d'activité (URL de filtrage)
 
