@@ -16,16 +16,16 @@ Vous pouvez maintenant voir vos articles non publiés. Cliquez sur l'article que
 Pour les informations sur les champs Auteurs, Titre, Résumé et sur la gestion des pièces jointes, reportez-vous au paragraphe [[Deposer un article pour le partager]] du manuel.
 
 #### In
-Entrez le nom de revue ou autre source dans lequel se trouve l'article.
+Entrez le nom de revue ou autre source dans lequel se trouve l'article. Si la revue possède plusieurs sources, les noms sont séparés par une virgule, suivie d'un espace. Exemple: `Revue reconnue de France n°5, British Science n°4`
 
 #### Éditeur
-Entrer le nom de l'éditeur de la source où a été trouvé l'article.
+Entrer le nom du ou des éditeur(s) de la source où a été publié l'article. Si la revue possède plusieurs éditeurs, les noms sont séparés par une virgule, suivie d'un espace. Exemple: `Gallimard, Chapitre`
 
 #### Année
 Entrer dans ce champs l'année de publication. Le format doit etre quatre chiffres numériques. Exemple `1999`
 
 #### URL chez l'éditeur
-L'adresse web utilisé pour accéder
+L'adresse web utilisée pour accéder à la publication sur le site internet de l'éditeur. Exemple: `http://www.editeur.com/publication.htm`
 
 #### Catégorie
 Compléter (+ Aide au choix de catégories)
