@@ -2,3 +2,7 @@ Lors de la création d'une notice par un chercheur, il voudra dans certains cas 
 
 # Scénario d'utilisation
 ![Partage d'une notice](images/partage-notice.png)
+
+1. Un chercheur publie un premier jet d'un article.
+2. Il souhaite le partager l'article par courriel avec un collègue.
+3. Il copie l'adresse et la colle dans un email.
