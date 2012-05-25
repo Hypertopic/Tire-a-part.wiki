@@ -15,6 +15,8 @@ Vous pouvez maintenant voir vos articles non publiés. Cliquez sur l'article que
 ### Renseigner les informations
 Pour les informations sur les champs Auteurs, Titre, Résumé et sur la gestion des pièces jointes, reportez-vous au paragraphe [[Créer une nouvelle notice]] du manuel.
 
+#### Auteurs
+
 #### In
 Compléter.
 #### Éditeur
