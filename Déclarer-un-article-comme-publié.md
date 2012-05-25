@@ -28,9 +28,31 @@ Entrer dans ce champs l'année de publication. Le format doit etre quatre chiffr
 L'adresse web utilisée pour accéder à la publication sur le site internet de l'éditeur. Exemple: `http://www.editeur.com/publication.htm`
 
 #### Catégorie
-Compléter (+ Aide au choix de catégories)
+Sélectionnez la catégorie la plus pertinente parmi les choix proposés, telles, par exemple:
+##### Articles
+`Articles dans des revues répertoriées dans les bases de données internationales` Si l'article a été publié dans une revue
+`Articles dans des revues non répertoriées dans les bases de données internationales`
+`Articles dans des revues sans comité de lecture` 
+
+##### Brevets
+`Brevets`
+
+##### Communications
+`Conférences données à l'invitation du comité d'organisation dans un congrés national ou international`
+`Communications avec actes dans un congrès international`
+`Communications avec actes dans un congrès`
+`Communications orales sans actes dans un congrès`
+`Communications par affiche dans un congrès`
+
+##### Ouvrages
+`Ouvrages scientifiques (ou chapitres de ces ouvrages)`
+`Ouvrages de vulgarisation (ou chapitres de ces ouvrages)`
+`Directions d'ouvrages ou de revues`
+
+`Autres productions` Si aucun autre choix ne convient.
 #### Mots-clés
-Compléter.
+Entrer les différents mots clés pour permettre la recherche d’article. Les mots doivent etres séparés par une **virgule suivie d'un espace**. Exemple `Hetic`, `Hetanche`
+
 #### Indexé par
 Compléter.
 
