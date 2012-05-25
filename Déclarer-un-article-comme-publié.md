@@ -22,10 +22,10 @@ Entrez le nom de revue ou autre source dans lequel se trouve l'article.
 Entrer le nom de l'éditeur de la source où a été trouvé l'article.
 
 #### Année
-Entrer dans ce champs l'année de publication. Le format doit etre quatre chiffres numériques. Example `1999`
+Entrer dans ce champs l'année de publication. Le format doit etre quatre chiffres numériques. Exemple `1999`
 
 #### URL chez l'éditeur
-Compléter.
+L'adresse web utilisé pour accéder
 
 #### Catégorie
 Compléter (+ Aide au choix de catégories)
