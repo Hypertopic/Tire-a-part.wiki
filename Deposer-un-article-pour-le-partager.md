@@ -9,7 +9,7 @@ Vous n'êtes pas obligé de renseigner tous les champs, assurez-vous simplement 
 #### Auteurs
 Entrez le nom de l'auteur en commençant par le prénom puis le nom de famille en suivant les exemples suivant. Si la revue possède plusieurs auteurs, les noms sont séparés par une **virgule suivie d'un espace**. Vous pouvez utiliser des prénoms composés ou des noms de famille composés sans contraintes.
 Exemple :
-`Marie Curie, Jean-François Champollion, Léonard de Vinci`
+`Jordan Chase, Marie Curie, Jean-François Champollion, Léonard de Vinci`
 #### Titre
 Le titre d'une notice scientifique peut être très long et posséder toutes sortes de caractères spéciaux, assurez-vous simplement de ne pas mettre de point à la fin (l'application ajoute un point automatiquement dans la liste des articles). Exemple :
 `Intégration des systèmes orientés paradigmes physico-sociologiques par la loi X27 (approuvé par l'A.F.P.A.O)`
