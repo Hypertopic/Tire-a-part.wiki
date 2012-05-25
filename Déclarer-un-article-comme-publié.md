@@ -29,22 +29,22 @@ L'adresse web utilisée pour accéder à la publication sur le site internet de 
 
 #### Catégorie
 Sélectionnez la catégorie la plus pertinente parmi les choix proposés, telles, par exemple:
-### Articles
+##### Articles
 `Articles dans des revues répertoriées dans les bases de données internationales` Si l'article a été publié dans une revue
 `Articles dans des revues non répertoriées dans les bases de données internationales`
 `Articles dans des revues sans comité de lecture` 
 
-### Brevets
+##### Brevets
 `Brevets`
 
-### Communications
+##### Communications
 `Conférences données à l'invitation du comité d'organisation dans un congrés national ou international`
 `Communications avec actes dans un congrès international`
 `Communications avec actes dans un congrès`
 `Communications orales sans actes dans un congrès`
 `Communications par affiche dans un congrès`
 
-### Ouvrages
+##### Ouvrages
 `Ouvrages scientifiques (ou chapitres de ces ouvrages)`
 `Ouvrages de vulgarisation (ou chapitres de ces ouvrages)`
 `Directions d'ouvrages ou de revues`
