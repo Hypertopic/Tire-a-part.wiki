@@ -13,7 +13,7 @@ Vous pouvez maintenant voir vos articles non publiés. Cliquez sur l'article que
 ![Notice de l'article à modifier](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 ### Renseigner les informations
-Pour les informations sur les champs Auteurs, Titre, Résumé et sur la gestion des pièces jointes, reportez-vous au paragraphe [[Créer une nouvelle notice]] du manuel.
+Pour les informations sur les champs Auteurs, Titre, Résumé et sur la gestion des pièces jointes, reportez-vous au paragraphe [[Deposer un article pour le partager]] du manuel.
 
 #### Auteurs
 
