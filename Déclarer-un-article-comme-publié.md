@@ -15,16 +15,18 @@ Vous pouvez maintenant voir vos articles non publiés. Cliquez sur l'article que
 ### Renseigner les informations
 Pour les informations sur les champs Auteurs, Titre, Résumé et sur la gestion des pièces jointes, reportez-vous au paragraphe [[Deposer un article pour le partager]] du manuel.
 
-#### Auteurs
-
 #### In
-Compléter.
+Entrez le nom de revue ou autre source dans lequel se trouve l'article.
+
 #### Éditeur
-Compléter.
+Entrer le nom de l'éditeur de la source où a été trouvé l'article.
+
 #### Année
-Compléter.
+Entrer dans ce champs l'année de publication. Le format doit etre quatre chiffres numériques. Example `1999`
+
 #### URL chez l'éditeur
 Compléter.
+
 #### Catégorie
 Compléter (+ Aide au choix de catégories)
 #### Mots-clés
