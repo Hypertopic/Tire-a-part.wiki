@@ -51,7 +51,8 @@ Sélectionnez la catégorie la plus pertinente parmi les choix proposés, telles
 
 `Autres productions` Si aucun autre choix ne convient.
 #### Mots-clés
-Compléter.
+Entrer les différents mots clés pour permettre la recherche d’article. Les mots doivent etres séparés par une **virgule suivie d'un espace**. Exemple `Hetic`, `Hetanche`
+
 #### Indexé par
 Compléter.
 
