@@ -2,7 +2,7 @@ Connectez-vous à votre espace personnel et cliquez sur "Créer un nouvel articl
 
 Vous arrivez sur la page suivante :
 
-![Formulaire d'ajout d'une notice.](https://utt.mybalsamiq.com/projects/tirpart/Copy+of+Notice+maquette+v3?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+![Formulaire d'ajout d'une notice.](https://utt.mybalsamiq.com/projects/tirpart/Copy+of+Notice+maquette+v3)
 
 ### Renseigner les informations
 Vous n'êtes pas obligé de renseigner tous les champs, assurez-vous simplement d'entrer les informations que vous possédez déjà.
