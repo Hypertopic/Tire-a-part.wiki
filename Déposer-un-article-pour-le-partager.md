@@ -27,10 +27,6 @@ Vous avez la possibilité de déposer des documents PDF en cliquant sur le lien 
 Notez bien que le format PDF est très conseillé pour la compatibilité avec les services d'indexation tels que Google Scholar, mais vous avez tout de même la possibilité de déposer des fichiers dans n'importe quel format.
 Ajoutez autant de pièces jointes que vous le désirez. Si vous avez fait une erreur, cliquez sur l'icône "Corbeille" à côté de la ressource que vous désirez effacer.
 
-### Sauvegarder la notice
-Vérifiez que vous avez bien coché "Non" à côté du champ "Publié", puis cliquez sur le bouton "Enregistrer". Un message apparaît pour vous prévenir que même si votre notice n'est pas publiée, elle sera sauvegardée dans votre espace personnel. Cliquez sur "Oui" pour continuer.
-![Cliquer sur "Enregistrer" entraîne un message de confirmation.](https://utt.mybalsamiq.com/projects/tirpart/Unpublished+articles+page1.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
-
 Vous êtes maintenant redirigé vers la page principale.
 
 ### Partager une notice non publiée
