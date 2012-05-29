@@ -8,24 +8,24 @@ Vous pouvez maintenant voir vos articles non publiés. Cliquez sur l'article que
 
 ![Notice de l'article à modifier](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-### Renseigner les informations
+## Renseigner les informations
 Pour les informations sur les champs Auteurs, Titre, Résumé et sur la gestion des pièces jointes, reportez-vous au paragraphe [[Déposer un article pour le partager]] du manuel.
 
-#### In
+### In
 Entrez le nom de revue ou autre source dans lequel se trouve l'article. Si la revue possède plusieurs sources, les noms sont séparés par une virgule, suivie d'un espace. Exemple: `Revue reconnue de France n°5, British Science n°4`
 
-#### Éditeur
+### Éditeur
 Entrer le nom du ou des éditeur(s) de la source où a été publié l'article. Si la revue possède plusieurs éditeurs, les noms sont séparés par une virgule, suivie d'un espace. Exemple: `Gallimard, Chapitre`
 
-#### Année
+### Année
 Entrer dans ce champs l'année de publication. Le format doit etre quatre chiffres numériques. Exemple `1999`
 
-#### URL chez l'éditeur
+### URL chez l'éditeur
 L'adresse web utilisée pour accéder à la publication sur le site internet de l'éditeur. Exemple: `http://www.editeur.com/publication.htm`
 
-#### Catégorie
+### Catégorie
 Sélectionnez la catégorie la plus pertinente parmi les choix proposés, telles, par exemple:
-##### Articles
+#### Articles
 Si l'article a été publié dans une revue :
 
 `Articles dans des revues répertoriées dans les bases de données internationales` 
@@ -34,12 +34,12 @@ Si l'article a été publié dans une revue :
 
 `Articles dans des revues sans comité de lecture` 
 
-##### Brevets
+#### Brevets
 Si le Brevet été déposé :
 
 `Brevets`
 
-##### Communications
+#### Communications
 `Conférences données à l'invitation du comité d'organisation dans un congrès national ou international`
 
 `Communications avec actes dans un congrès international`
@@ -50,7 +50,7 @@ Si le Brevet été déposé :
 
 `Communications par affiche dans un congrès`
 
-##### Ouvrages
+#### Ouvrages
 `Ouvrages scientifiques (ou chapitres de ces ouvrages)`
 
 `Ouvrages de vulgarisation (ou chapitres de ces ouvrages)`
@@ -58,17 +58,17 @@ Si le Brevet été déposé :
 `Directions d'ouvrages ou de revues`
 
 `Autres productions` Si aucun autre choix ne convient.
-#### Mots-clés
+### Mots-clés
 Entrer les différents mots clés pour permettre la recherche d’article. Les mots doivent etres séparés par une **virgule suivie d'un espace**. Exemple `Hetic`, `Hetanche`
 
-#### Indexé par
+### Indexé par
 Compléter.
 
-### Référencement dans Google Scholar (Respect du standard Dublin Core)
+## Référencement dans Google Scholar (Respect du standard Dublin Core)
 Le Dublin Core est un schéma de métadonnées respecté entre autre par Google Scholar pour référencer ses articles. Le respect de ce schéma a une influence directe sur la future indexation de votre article au sein de Google Scholar, c'est pourquoi il est primordial d'offrir au service Google Scholar le formatage qu'il demande.
 
 Pour plus d'informations sur la description de Dublin Core, vous pouvez vous rendre sur [cette page wiki](http://fr.wikipedia.org/wiki/Dublin_Core).
-#### Mise en oeuvre
+### Mise en oeuvre
 
 La mise en œuvre est représentée par la comparaison des données entrées par l'utilisateur contre le code source. Les données sont bien places dans les champs "content" de metaname concerné. La représentation est ci-dessous :
 
