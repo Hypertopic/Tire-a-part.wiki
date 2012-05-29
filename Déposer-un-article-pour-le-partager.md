@@ -31,7 +31,7 @@ Notez bien que le format PDF est très conseillé pour la compatibilité avec le
 Ajoutez autant de pièces jointes que vous le désirez. Si vous avez fait une erreur, cliquez sur l'icône "Corbeille" à côté de la ressource que vous désirez effacer.
 
 ### Partager une notice non publiée
-Dans votre espace personnel, cliquez sur l'onglet "Mes notices". Vous pouvez choisir de n'afficher que les notices non publiées en utilisant la liste située en haut à gauche.
+Dans votre espace personnel, vous avez accès à tous les articles que vous avez saisis dans Tiré-à-Part, qu'ils soient publiés ou non.
 ![Liste des articles non publiés de votre espace personnel.](https://utt.mybalsamiq.com/projects/tirpart/espace+personnel.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 Cliquez sur le lien de l'article que vous désirez partager, vous êtes redirigé vers la page de la notice en question. Vous pouvez partager cette ressource avec qui vous voulez en faisant un copier-coller de l'URL dans votre navigateur web. Vous pouvez alors l'envoyer par e-mail, la partager sur un forum etc.
