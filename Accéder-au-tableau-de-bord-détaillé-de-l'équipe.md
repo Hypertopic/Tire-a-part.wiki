@@ -2,17 +2,17 @@ La page de visualisation du tableau de bord d'une équipe présente un ensemble 
 
 ![page du tableau de bord](https://utt.mybalsamiq.com/projects/tirpart/Team+Activity+Panel+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-### Les statistiques de l'année en cours
+## Les statistiques de l'année en cours
 Les informations des statistiques de l'année en cours peuvent être consultées par le chef d'équipe. Il peut visualiser le nombre de publications jusqu'à présent, le nombre de publication prévu jusqu'à la fin de l'année ainsi que la liste de publications (date de publication et le titre).
 
 ![visualisation des statistiques de l'année en cours](https://utt.mybalsamiq.com/projects/tirpart/visualisation+of+current+year+stats.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 
-### Le récapitulatif des 5 dernières années
+## Le récapitulatif des 5 dernières années
 Sur le tableau de bord, le chef d'équipe n'a accès qu'aux statistiques qui concerne les 5 dernières années. En effet, les bilans des équipes sont établis sur des périodes de 4 ans. Le graphique présente un cumul du nombre moyen de publications par année classé par type. Le nombre correspond à la moyenne par mois des articles publiés. Le compte total des publications apparait dans le tableau situé juste au dessous. Dans les 2 cas, les stats de l'année en cours sont calculés en prenant en compte l'ensemble des publications jusqu'au dernier mois complet et une estimation basé sur le nombre moyen de publications par mois pris des années précédentes.
 ![récaptitulatif des 5 dernière année](https://utt.mybalsamiq.com/projects/tirpart/productivity+of+team+per+year.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-### Les statistiques par année
+## Les statistiques par année
 En plus de  pouvoir visualiser la production moyenne de l’ensemble des équipes sur cinq années, Vous avez aussi la possibilité de consulter la production détaillée d’une seule année via la combo-box.
 Les informations que vous souhaitez sont alors affichées dans le tableau et dans le diagramme circulaire.
 ![statistiques par année](https://utt.mybalsamiq.com/projects/tirpart/statistics+per+year.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
