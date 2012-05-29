@@ -64,9 +64,6 @@ Entrer les différents mots clés pour permettre la recherche d’article. Les m
 #### Indexé par
 Compléter.
 
-### Partager le rapport d'activité (URL de filtrage)
-**A compléter !**
-
 ### Référencement dans Google Scholar (Respect du standard Dublin Core)
 Le Dublin Core est un schéma de métadonnées respecté entre autre par Google Scholar pour référencer ses articles. Le respect de ce schéma a une influence directe sur la future indexation de votre article au sein de Google Scholar, c'est pourquoi il est primordial d'offrir au service Google Scholar le formatage qu'il demande.
 
