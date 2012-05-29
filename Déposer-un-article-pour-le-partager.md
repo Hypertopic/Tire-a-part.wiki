@@ -7,11 +7,14 @@ Vous arrivez sur la page suivante :
 ### Renseigner les informations
 Vous n'êtes pas obligé de renseigner tous les champs, assurez-vous simplement d'entrer les informations que vous possédez déjà.
 #### Auteurs
-Entrez le nom de l'auteur en commençant par le prénom puis le nom de famille en suivant les exemples suivant. Si la revue possède plusieurs auteurs, les noms sont séparés par une **virgule suivie d'un espace**. Vous pouvez utiliser des prénoms composés ou des noms de famille composés sans contraintes.
+Entrez le nom de l'auteur en commençant par le prénom puis le nom de famille en suivant les exemples ci-dessous. Si la revue possède plusieurs auteurs, les noms sont séparés par une **virgule suivie d'un espace**. Vous pouvez utiliser des prénoms composés ou des noms de famille composés sans contraintes.
+
 Exemple :
 `Jordan Chase, Marie Curie, Jean-François Champollion, Léonard de Vinci`
 #### Titre
-Le titre d'une notice scientifique peut être très long et posséder toutes sortes de caractères spéciaux, assurez-vous simplement de ne pas mettre de point à la fin (l'application ajoute un point automatiquement dans la liste des articles). Exemple :
+Le titre d'une notice scientifique peut être très long et posséder toutes sortes de caractères spéciaux, assurez-vous simplement de ne pas mettre de point à la fin (l'application ajoute un point automatiquement dans la liste des articles). 
+
+Exemple :
 `Intégration des systèmes orientés paradigmes physico-sociologiques par la loi X27 (approuvé par l'A.F.P.A.O)`
 
 #### Résumé
@@ -27,10 +30,8 @@ Vous avez la possibilité de déposer des documents PDF en cliquant sur le lien 
 Notez bien que le format PDF est très conseillé pour la compatibilité avec les services d'indexation tels que Google Scholar, mais vous avez tout de même la possibilité de déposer des fichiers dans n'importe quel format.
 Ajoutez autant de pièces jointes que vous le désirez. Si vous avez fait une erreur, cliquez sur l'icône "Corbeille" à côté de la ressource que vous désirez effacer.
 
-Vous êtes maintenant redirigé vers la page principale.
-
 ### Partager une notice non publiée
-Dans votre espace personnel, cliquez sur l'onglet "Mes notices". Vous pouvez choisir de n'afficher que les notices non publiées en utilisant les radio boutons situés à gauche.
+Dans votre espace personnel, cliquez sur l'onglet "Mes notices". Vous pouvez choisir de n'afficher que les notices non publiées en utilisant la liste située en haut à gauche.
 ![Liste des articles non publiés de votre espace personnel.](https://utt.mybalsamiq.com/projects/tirpart/espace+personnel.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 Cliquez sur le lien de l'article que vous désirez partager, vous êtes redirigé vers la page de la notice en question. Vous pouvez partager cette ressource avec qui vous voulez en faisant un copier-coller de l'URL dans votre navigateur web. Vous pouvez alors l'envoyer par e-mail, la partager sur un forum etc.
