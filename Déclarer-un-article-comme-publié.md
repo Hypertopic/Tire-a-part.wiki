@@ -1,10 +1,6 @@
 Connectez-vous a votre espace personnel.
 
-Vous accédez a la liste de tous vos articles (publiés et non publiés) :
-
-![Liste Notices ](https://utt.mybalsamiq.com/projects/tirpart/Template+-+Liste_postLogin.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
-
-D'ici vous pouvez choisir d'afficher uniquement les articles non publiés en cliquant sur "Non publiés" dans le champ "Mes articles" situé en haut à gauche de la page.
+Vous accédez a la liste de tous vos articles (publiés et non publiés). Vous pouvez choisir d'afficher uniquement les articles non publiés en cliquant sur "Non publiés" dans le champ "Mes articles" situé en haut à gauche de la page.
 
 ![Listes des Articles menu déroulant Publiés ou Non Publiés ouvert](https://utt.mybalsamiq.com/projects/tirpart/espace+personnel.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
@@ -13,7 +9,7 @@ Vous pouvez maintenant voir vos articles non publiés. Cliquez sur l'article que
 ![Notice de l'article à modifier](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 ### Renseigner les informations
-Pour les informations sur les champs Auteurs, Titre, Résumé et sur la gestion des pièces jointes, reportez-vous au paragraphe [[Deposer un article pour le partager]] du manuel.
+Pour les informations sur les champs Auteurs, Titre, Résumé et sur la gestion des pièces jointes, reportez-vous au paragraphe [[Déposer un article pour le partager]] du manuel.
 
 #### In
 Entrez le nom de revue ou autre source dans lequel se trouve l'article. Si la revue possède plusieurs sources, les noms sont séparés par une virgule, suivie d'un espace. Exemple: `Revue reconnue de France n°5, British Science n°4`
@@ -30,26 +26,35 @@ L'adresse web utilisée pour accéder à la publication sur le site internet de 
 #### Catégorie
 Sélectionnez la catégorie la plus pertinente parmi les choix proposés, telles, par exemple:
 ##### Articles
-Si l'article a été publié dans une revue
+Si l'article a été publié dans une revue :
+
 `Articles dans des revues répertoriées dans les bases de données internationales` 
+
 `Articles dans des revues non répertoriées dans les bases de données internationales`
+
 `Articles dans des revues sans comité de lecture` 
 
 ##### Brevets
-Si le Brevet été déposé
+Si le Brevet été déposé :
+
 `Brevets`
 
 ##### Communications
+`Conférences données à l'invitation du comité d'organisation dans un congrès national ou international`
 
-`Conférences données à l'invitation du comité d'organisation dans un congrés national ou international`
 `Communications avec actes dans un congrès international`
+
 `Communications avec actes dans un congrès`
+
 `Communications orales sans actes dans un congrès`
+
 `Communications par affiche dans un congrès`
 
 ##### Ouvrages
 `Ouvrages scientifiques (ou chapitres de ces ouvrages)`
+
 `Ouvrages de vulgarisation (ou chapitres de ces ouvrages)`
+
 `Directions d'ouvrages ou de revues`
 
 `Autres productions` Si aucun autre choix ne convient.
