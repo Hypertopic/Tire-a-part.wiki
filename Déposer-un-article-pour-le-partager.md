@@ -4,33 +4,33 @@ Vous arrivez sur la page suivante :
 
 ![Formulaire d'ajout d'une notice.](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v3.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-### Renseigner les informations
+## Renseigner les informations
 Vous n'êtes pas obligé de renseigner tous les champs, assurez-vous simplement d'entrer les informations que vous possédez déjà.
-#### Auteurs
+### Auteurs
 Entrez le nom de l'auteur en commençant par le prénom puis le nom de famille en suivant les exemples ci-dessous. Si la revue possède plusieurs auteurs, les noms sont séparés par une **virgule suivie d'un espace**. Vous pouvez utiliser des prénoms composés ou des noms de famille composés sans contraintes.
 
 Exemple :
 `Jordan Chase, Marie Curie, Jean-François Champollion, Léonard de Vinci`
-#### Titre
+### Titre
 Le titre d'une notice scientifique peut être très long et posséder toutes sortes de caractères spéciaux, assurez-vous simplement de ne pas mettre de point à la fin (l'application ajoute un point automatiquement dans la liste des articles). 
 
 Exemple :
 `Intégration des systèmes orientés paradigmes physico-sociologiques par la loi X27 (approuvé par l'A.F.P.A.O)`
 
-#### Résumé
+### Résumé
 Vous pouvez écrire quelques paragraphes dans ce champ pour décrire l'article.
 
-#### Autres champs
+### Autres champs
 Les autres champs sont optionnels si votre notice n'a pas encore été publiée, pour en savoir plus reportez-vous au paragraphe [[Déclarer un article comme publié]].
 
-### Déposer des pièces jointes
+## Déposer des pièces jointes
 Vous avez la possibilité de déposer des documents PDF en cliquant sur le lien "importer un fichier" situé sous le formulaire.
 ![Cliquez sur "importer un fichier" pour déposer des pièces jointes.](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 Notez bien que le format PDF est très conseillé pour la compatibilité avec les services d'indexation tels que Google Scholar, mais vous avez tout de même la possibilité de déposer des fichiers dans n'importe quel format.
 Ajoutez autant de pièces jointes que vous le désirez. Si vous avez fait une erreur, cliquez sur l'icône "Corbeille" à côté de la ressource que vous désirez effacer.
 
-### Partager une notice
+## Partager une notice
 Dans votre espace personnel, vous avez accès à tous les articles que vous avez saisis dans Tiré-à-Part, qu'ils soient publiés ou non.
 ![Liste des articles non publiés de votre espace personnel.](https://utt.mybalsamiq.com/projects/tirpart/espace+personnel.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
@@ -40,5 +40,5 @@ Cliquez sur le lien de l'article que vous désirez partager, vous êtes redirig�
 
 Notez bien que cette URL est permanente, elle ne changera pas même si votre article change d'état ou est publié par exemple.
 
-### Publier un article
+## Publier un article
 Lorsque votre article est enfin publié, consultez le paragraphe [[Déclarer un article comme publié]] pour actualiser les informations.
