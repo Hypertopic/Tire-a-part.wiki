@@ -30,7 +30,7 @@ Vous avez la possibilité de déposer des documents PDF en cliquant sur le lien 
 Notez bien que le format PDF est très conseillé pour la compatibilité avec les services d'indexation tels que Google Scholar, mais vous avez tout de même la possibilité de déposer des fichiers dans n'importe quel format.
 Ajoutez autant de pièces jointes que vous le désirez. Si vous avez fait une erreur, cliquez sur l'icône "Corbeille" à côté de la ressource que vous désirez effacer.
 
-### Partager une notice non publiée
+### Partager une notice
 Dans votre espace personnel, vous avez accès à tous les articles que vous avez saisis dans Tiré-à-Part, qu'ils soient publiés ou non.
 ![Liste des articles non publiés de votre espace personnel.](https://utt.mybalsamiq.com/projects/tirpart/espace+personnel.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
