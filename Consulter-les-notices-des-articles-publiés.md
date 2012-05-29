@@ -12,3 +12,6 @@ Afin de filtrer par date, il suffit de sélectionner dans la liste prévue à ce
 
 ![IMAGE_PAGE_ACCUEIL_FILTRE_DATE](https://utt.mybalsamiq.com/projects/tirpart/Template+-+Liste_postLogin_expandedDate.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
+
+### Partager le rapport d'activité (URL de filtrage)
+A compléter !
