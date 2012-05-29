@@ -3,15 +3,15 @@ Voici la représentation de la page d'accueil sans avoir filtré ni par auteur/�
 
 ![IMAGE_PAGE_ACCUEIL_SANS_FILTRE](https://utt.mybalsamiq.com/projects/tirpart/Liste_preLogin+sans+annee+saisi.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-### Filtrer par auteur ou par équipe de recherche
+## Filtrer par auteur ou par équipe de recherche
 Afin de filtrer par auteur ou par équipe de recherche, il suffit de sélectionner dans la liste prévue à cet effet la valeur sur laquelle on souhaite filtrer. Un clic sur cette valeur rafraîchira automatiquement la liste des références (aucun bouton de validation).
 
 ![IMAGE_PAGE_ACCUEIL_FILTRE_AUTEUR](https://utt.mybalsamiq.com/projects/tirpart/Template+-+Liste_postLogin_expandedAuthorTeam.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
-### Filtrer par date
+## Filtrer par date
 Afin de filtrer par date, il suffit de sélectionner dans la liste prévue à cet effet la valeur sur laquelle on souhaite filtrer. Un clique sur cette valeur rafraîchira automatiquement la liste des références (aucun bouton de validation).
 
 ![IMAGE_PAGE_ACCUEIL_FILTRE_DATE](https://utt.mybalsamiq.com/projects/tirpart/Template+-+Liste_postLogin_expandedDate.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 
-### Partager le rapport d'activité (URL de filtrage)
+## Partager le rapport d'activité (URL de filtrage)
 A compléter !
