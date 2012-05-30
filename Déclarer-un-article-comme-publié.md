@@ -4,26 +4,34 @@ Vous accédez a la liste de tous vos articles (publiés et non publiés). Vous p
 
 ![Listes des Articles menu déroulant Publiés ou Non Publiés ouvert](https://utt.mybalsamiq.com/projects/tirpart/espace+personnel.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-Vous pouvez maintenant voir vos articles non publiés. Cliquez sur l'article que vous désirez publier : vous accédez a la page de notice de l'article, où vous pouvez modifier les informations relatives à sa publication.
-
-![Notice de l'article à modifier](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+Cliquez sur l'article que vous désirez publier pour accédez a la page de notice de l'article, puis cliquez sur Modifier pour ajouter les informations relatives à sa publication.
 
 ## Renseigner les informations
 Pour les informations sur les champs Auteurs, Titre, Résumé et sur la gestion des pièces jointes, reportez-vous au paragraphe [[Déposer un article pour le partager]] du manuel.
 
+![Notice de l'article à modifier](https://utt.mybalsamiq.com/projects/tirpart/Notice+%C3%A0+publier.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+
 ### In
-Entrez le nom de revue ou autre source dans lequel se trouve l'article. Si la revue possède plusieurs sources, les noms sont séparés par une virgule, suivie d'un espace. Exemple: `Revue reconnue de France n°5, British Science n°4`
+Entrez le nom de revue ou autre source dans lequel se trouve l'article. 
+
+**TODO : notes sur le formalisme à utiliser**
+
+Exemple: `France Sciences 55(4), 674-692`
 
 ### Éditeur
-Entrer le nom du ou des éditeur(s) de la source où a été publié l'article. Si la revue possède plusieurs éditeurs, les noms sont séparés par une virgule, suivie d'un espace. Exemple: `Gallimard, Chapitre`
+Entrer le nom du ou des éditeur(s) de la source où a été publié l'article. Exemple: `Gallimard`
 
 ### Année
-Entrer dans ce champs l'année de publication. Le format doit etre quatre chiffres numériques. Exemple `1999`
+Entrer dans ce champs l'année de publication (à quatre chiffres). Exemple `1999`
 
 ### URL chez l'éditeur
 L'adresse web utilisée pour accéder à la publication sur le site internet de l'éditeur. Exemple: `http://www.editeur.com/publication.htm`
 
 ### Catégorie
+**TODO : décrire le processus d'aide au choix de catégories**
+
+![Aide à la sélection de catégories](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v3.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+
 Sélectionnez la catégorie la plus pertinente parmi les choix proposés, telles, par exemple:
 #### Articles
 Si l'article a été publié dans une revue :
@@ -58,11 +66,15 @@ Si le Brevet été déposé :
 `Directions d'ouvrages ou de revues`
 
 `Autres productions` Si aucun autre choix ne convient.
-### Mots-clés
-Entrer les différents mots clés pour permettre la recherche d’article. Les mots doivent etres séparés par une **virgule suivie d'un espace**. Exemple `Hetic`, `Hetanche`
+### Mots-clés 
+**TODO : renommer Mots-clés en quelque chose de plus adapté, décrire le processus plus en détails**
+
+![Aide au choix de mots-clés](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+
+Entrer les différents mots clés pour permettre la recherche d’article. Les mots doivent être séparés par une **virgule suivie d'un espace**. Exemple `Hetic`, `Hetanche`
 
 ### Indexé par
-Compléter.
+**TODO : Compléter.**
 
 ## Référencement dans Google Scholar (Respect du standard Dublin Core)
 Le Dublin Core est un schéma de métadonnées respecté entre autre par Google Scholar pour référencer ses articles. Le respect de ce schéma a une influence directe sur la future indexation de votre article au sein de Google Scholar, c'est pourquoi il est primordial d'offrir au service Google Scholar le formatage qu'il demande.
