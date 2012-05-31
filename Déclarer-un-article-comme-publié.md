@@ -36,36 +36,36 @@ Sélectionnez la catégorie la plus pertinente parmi les choix proposés, telles
 #### Articles
 Si l'article a été publié dans une revue :
 
-`Articles dans des revues répertoriées dans les bases de données internationales` 
+Articles dans des revues répertoriées dans les bases de données internationales
 
-`Articles dans des revues non répertoriées dans les bases de données internationales`
+Articles dans des revues non répertoriées dans les bases de données internationales
 
-`Articles dans des revues sans comité de lecture` 
+Articles dans des revues sans comité de lecture 
 
 #### Brevets
 Si le Brevet été déposé :
 
-`Brevets`
+Brevets
 
 #### Communications
-`Conférences données à l'invitation du comité d'organisation dans un congrès national ou international`
+Conférences données à l'invitation du comité d'organisation dans un congrès national ou international
 
-`Communications avec actes dans un congrès international`
+Communications avec actes dans un congrès international
 
-`Communications avec actes dans un congrès`
+Communications avec actes dans un congrès
 
-`Communications orales sans actes dans un congrès`
+Communications orales sans actes dans un congrès
 
-`Communications par affiche dans un congrès`
+Communications par affiche dans un congrès
 
 #### Ouvrages
-`Ouvrages scientifiques (ou chapitres de ces ouvrages)`
+Ouvrages scientifiques (ou chapitres de ces ouvrages)
 
-`Ouvrages de vulgarisation (ou chapitres de ces ouvrages)`
+Ouvrages de vulgarisation (ou chapitres de ces ouvrages)
 
-`Directions d'ouvrages ou de revues`
+Directions d'ouvrages ou de revues
 
-`Autres productions` Si aucun autre choix ne convient.
+Autres productions (Si aucun autre choix ne convient)
 ### Mots-clés 
 **TODO : renommer Mots-clés en quelque chose de plus adapté, décrire le processus plus en détails**
 
