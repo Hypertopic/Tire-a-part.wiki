@@ -14,8 +14,6 @@ Pour les informations sur les champs Auteurs, Titre, Résumé et sur la gestion 
 ### In
 Entrez le nom de revue ou autre source dans lequel se trouve l'article. 
 
-**TODO : notes sur le formalisme à utiliser**
-
 Exemple: `France Sciences 55(4), 674-692`
 
 ### Éditeur
@@ -33,7 +31,7 @@ Entrer dans ce champs l'année de publication (à quatre chiffres). Exemple `199
 L'adresse web utilisée pour accéder à la publication sur le site internet de l'éditeur. Exemple: `http://www.editeur.com/publication.htm`
 
 ### Catégorie
-**TODO : décrire le processus d'aide au choix de catégories**
+Vous devez sélectionner les catégories auxquelles appartient l'article. Pour cela, choisissez une catégorie parmi les choix proposés dans la liste déroulante des catégories. Si vous le désirez, vous pouvez ajouter une nouvelle catégorie en cliquant sur le bouton d'ajout, situé à la droite de la liste, et matérialisé par un bouton '+', et répéter la procédure initiale de choix de catégorie.
 
 ![Aide à la sélection de catégories](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v3.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
