@@ -9,7 +9,7 @@ Vous accédez a la liste de tous vos articles (publiés et non publiés). Vous p
 Cliquez sur l'article que vous désirez publier pour accédez a la page de notice de l'article, puis cliquez sur Modifier pour ajouter les informations relatives à sa publication.
 
 ## Renseigner les informations
-Pour les informations sur les champs Auteurs, Titre, Résumé et sur la gestion des pièces jointes, reportez-vous au paragraphe [[Déposer un article pour le partager]] du manuel.
+Les informations concernant les champs Auteurs, Titre, Résumé et sur la gestion des pièces jointes, ont déjà été indiqués à la création de la notice. Si vous désirez plus d'informations sur ces champs, reportez-vous au paragraphe [[Déposer un article pour le partager]] du manuel.
 
 ![Notice de l'article à modifier](https://utt.mybalsamiq.com/projects/tirpart/Notice+%C3%A0+publier.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
