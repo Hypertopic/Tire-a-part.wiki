@@ -19,7 +19,12 @@ Entrez le nom de revue ou autre source dans lequel se trouve l'article.
 Exemple: `France Sciences 55(4), 674-692`
 
 ### Éditeur
-Entrer le nom du ou des éditeur(s) de la source où a été publié l'article. Exemple: `Gallimard`
+Entrer le nom du ou des éditeur(s) de la source où a été publié l'article. Le contrat signé par chercheur est différent pour chaque éditeur. Par exemple :
+* Springer autorise à avoir une copie, à condition qu'elle soit sur site personnel ou institutionnel, que la référence soit complète et qu'on l'accompagne d'un lien vers leur site, 
+* Certaines revues de Springer sont en open-access 
+* l'ACM  permet de définir une page à partir de laquelle le téléchargement de l'article est gratuit.
+					
+ Exemple: `Gallimard`
 
 ### Année
 Entrer dans ce champs l'année de publication (à quatre chiffres). Exemple `1999`
