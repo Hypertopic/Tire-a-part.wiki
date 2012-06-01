@@ -71,7 +71,7 @@ Ouvrages de vulgarisation (ou chapitres de ces ouvrages)
 Directions d'ouvrages ou de revues
 
 Autres productions (Si aucun autre choix ne convient)
-### Mots-clés 
+### Indicateur d'affiliation
 **TODO : renommer Mots-clés en quelque chose de plus adapté, décrire le processus plus en détails**
 
 ![Aide au choix de mots-clés](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
