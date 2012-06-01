@@ -74,7 +74,12 @@ Autres productions (Si aucun autre choix ne convient)
 Entrer les différents mots clés pour permettre la recherche d’article. Les mots doivent être séparés par une **virgule suivie d'un espace**. Exemple `Hetic`, `Hetanche`
 
 ### Indexé par
-**TODO : Compléter.**
+Indiquer les bases de données internationales dans lesquelles est publié l'article sélectionné, telles :
+- AERES (Agence d’évaluation de la recherche et de l’enseignement supérieur) [Plus d'informations](http://www.aeres-evaluation.fr/)
+- ISI (Institute for Scientific Information) [Plus d'informations](http://ip-science.thomsonreuters.com/)
+- ACM (Association for Computing Machinery) [Plus d'informations](http://www.acm.org/)
+- DBLP (DataBase and Logic Programming bibliography site) [Plus d'informations](http://www.dblp.org/search/)
+- INIST (Institut de l’Information Scientifique et Technique du CNRS) [Plus d'informations](http://www.inist.fr/)
 
 ## Référencement dans Google Scholar (Respect du standard Dublin Core)
 Le Dublin Core est un schéma de métadonnées respecté entre autre par Google Scholar pour référencer ses articles. Le respect de ce schéma a une influence directe sur la future indexation de votre article au sein de Google Scholar, c'est pourquoi il est primordial d'offrir au service Google Scholar le formatage qu'il demande.
