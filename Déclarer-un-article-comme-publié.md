@@ -18,14 +18,14 @@ Exemple: `France Sciences 55(4), 674-692`
 
 ### Éditeur
 
-Entrer le nom du ou des éditeur(s) de la source où a été publié l'article. Exemple: `Gallimard`.
+Entrez le nom du ou des éditeur(s) de la source où a été publié l'article. Exemple: `Gallimard`.
 Le contrat signé par chercheur est différent pour chaque éditeur. Par exemple:
 * [Springer autorise à avoir une copie](http://www.springer.com/?SGWID=3-102-45-69724-0), à condition qu'elle soit sur site personnel ou institutionnel, que la référence soit complète et qu'on l'accompagne d'un lien vers leur site, 
 * [Certaines revues de Springer] (http://www.springeropen.com/authors/license) sont en open-access,
 * [l'ACM  permet de définir une page] (http://www.acm.org/publications/acm-author-izer-service) à partir de laquelle le téléchargement de l'article est gratuit.
 
 ### Année
-Entrer dans ce champs l'année de publication (à quatre chiffres). Exemple `1999`
+Entrez dans ce champs l'année de publication (à quatre chiffres). Exemple `1999`
 
 ### URL chez l'éditeur
 L'adresse web utilisée pour accéder à la publication sur le site internet de l'éditeur. Exemple: `http://www.editeur.com/publication.htm`
@@ -39,36 +39,36 @@ Sélectionnez la catégorie la plus pertinente parmi les choix proposés, telles
 #### Articles
 Si l'article a été publié dans une revue :
 
-Articles dans des revues répertoriées dans les bases de données internationales
+* Articles dans des revues répertoriées dans les bases de données internationales
 
-Articles dans des revues non répertoriées dans les bases de données internationales
+* Articles dans des revues non répertoriées dans les bases de données internationales
 
-Articles dans des revues sans comité de lecture 
+* Articles dans des revues sans comité de lecture 
 
 #### Brevets
-Si le Brevet été déposé :
 
-Brevets
+* Brevets
 
 #### Communications
-Conférences données à l'invitation du comité d'organisation dans un congrès national ou international
 
-Communications avec actes dans un congrès international
+* Conférences données à l'invitation du comité d'organisation dans un congrès national ou international
 
-Communications avec actes dans un congrès
+* Communications avec actes dans un congrès international
 
-Communications orales sans actes dans un congrès
+* Communications avec actes dans un congrès
 
-Communications par affiche dans un congrès
+* Communications orales sans actes dans un congrès
+
+* Communications par affiche dans un congrès
 
 #### Ouvrages
-Ouvrages scientifiques (ou chapitres de ces ouvrages)
+* Ouvrages scientifiques (ou chapitres de ces ouvrages)
 
-Ouvrages de vulgarisation (ou chapitres de ces ouvrages)
+* Ouvrages de vulgarisation (ou chapitres de ces ouvrages)
 
-Directions d'ouvrages ou de revues
+* Directions d'ouvrages ou de revues
 
-Autres productions (Si aucun autre choix ne convient)
+* Autres productions (Si aucun autre choix ne convient)
 
 ### Indicateur d'affiliation
 
@@ -78,7 +78,7 @@ Entrez les différents indicateurs d’affiliation pour permettre la recherche d
 
 
 ### Indexé par
-Indiquer les bases de données internationales dans lesquelles est publié l'article sélectionné, telles :
+Indiquez les bases de données internationales dans lesquelles est publié l'article sélectionné, telles :
 - AERES (Agence d’évaluation de la recherche et de l’enseignement supérieur) [Plus d'informations](http://www.aeres-evaluation.fr/)
 - ISI (Institute for Scientific Information) [Plus d'informations](http://ip-science.thomsonreuters.com/)
 - ACM (Association for Computing Machinery) [Plus d'informations](http://www.acm.org/)
