@@ -20,7 +20,6 @@ Le nom devient alors éditable et le bouton "OK" permet de valider la modificati
 
 ![Editer le nom de l'espace personnel](https://utt.mybalsamiq.com/projects/tirpart/Edit+nom+utilisateur+Espace+personnel.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-Ainsi, la relation entre Tiré-a-part et le Système d'information reste très souple et tout à fait réutilisable pour un autre contexte (même avec un autre Web Service) .
 
 ## Lien avec le Web Service
 L'avantage de ce type d'authentification réside également dans le fait que les informations disponible dans l'annuaire via LDAP seront également accessible lors de l'utilisation du Web Service. Il sera ainsi possible de connaître l'auteur d'un article, que l'on souhaite obtenir son pseudonyme dans le système Tiré-à-part ou bien accéder à son identité véritable.
