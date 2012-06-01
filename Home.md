@@ -25,4 +25,5 @@ Grâce à cet outil vous pouvez gérer votre propre liste d'organismes d'indexat
 ## [[Exporter une notice (format BibTeX)]] 
 ## [[Archives ouvertes]]
 ## [[Respect des standards OAI-PMH (référencement dans HAL, base bibliographique du CNRS)]]
+## [[Référencement]]
 ## [[Intégration avec la gestion des identifiants personnels (LDAP)]]
