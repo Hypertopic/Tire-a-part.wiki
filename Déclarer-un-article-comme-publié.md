@@ -1,4 +1,6 @@
-Connectez-vous a votre espace personnel.
+Vous avez crée votre article, entré les informations demandées et ajouté votre pièce jointe. Il n’apparaît pas dans la liste des articles tant que celui-ci n'a pas été publié, mais vous pouvez le retrouver dans votre espace personnel. 
+
+Il est à présent publié dans revue, ou autre, et vous souhaitez donc revoir la notice de votre article pour indiquer ce changement. Il y a quelques opérations à effectuer pour cela, qui seront décrites dans le manuel ci-dessous.
 
 Vous accédez a la liste de tous vos articles (publiés et non publiés). Vous pouvez choisir d'afficher uniquement les articles non publiés en cliquant sur "Non publiés" dans le champ "Mes articles" situé en haut à gauche de la page.
 
@@ -12,7 +14,7 @@ Pour les informations sur les champs Auteurs, Titre, Résumé et sur la gestion 
 ![Notice de l'article à modifier](https://utt.mybalsamiq.com/projects/tirpart/Notice+%C3%A0+publier.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 ### In
-Entrez le nom de revue ou autre source dans lequel se trouve l'article. 
+Entrez le nom de revue ou autre source dans lequel se trouve votre article.
 
 Exemple: `France Sciences 55(4), 674-692`
 
