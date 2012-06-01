@@ -3,11 +3,11 @@ Note du groupe de réflexion (brouillon) :
 * Viandon Antoine
 * Zhang Xiaowen
 
-thésaurus
-  - methode de classification
+Il existe plusieurs moyens pour indexer des documents.
 
-  - trop contraignant
-  - difficile de trouver dans l'arbre
+# Classification Thésaurus
+
+Cette classification permet de donner une méthode imposée, pour les personnes qui manqueraient d'inspiration. Néanmoins, cette méthode peut être parfois trop contraignante, de plus, la recherche de sa catégorie peut s'avérer être fastidieuse.
 
 
 folksonomy
