@@ -69,12 +69,13 @@ Ouvrages de vulgarisation (ou chapitres de ces ouvrages)
 Directions d'ouvrages ou de revues
 
 Autres productions (Si aucun autre choix ne convient)
+
 ### Indicateur d'affiliation
-**TODO : renommer Mots-clés en quelque chose de plus adapté, décrire le processus plus en détails**
+
+Entrer les différents indicateurs d’affiliation pour permettre la recherche d’article. Les indicateurs doivent être séparés par une **virgule suivie d'un espace**. L’auto complétion de la fiche aide à suggérer des indicateurs correspondant à ce que l’utilisateur entre. Chaque fois un indicateur d’affiliation est choisi, il est temporairement affiché en bas du champ. A la fin de choix des indicateurs, la recherche s’est fait prenant en compte tous les indicateurs étant entrés. Exemple `Hetic`, `Hetanche`
 
 ![Aide au choix de mots-clés](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-Entrer les différents mots clés pour permettre la recherche d’article. Les mots doivent être séparés par une **virgule suivie d'un espace**. Exemple `Hetic`, `Hetanche`
 
 ### Indexé par
 Indiquer les bases de données internationales dans lesquelles est publié l'article sélectionné, telles :
