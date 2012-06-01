@@ -22,8 +22,8 @@ Exemple: `France Sciences 55(4), 674-692`
 
 Entrer le nom du ou des éditeur(s) de la source où a été publié l'article. Le contrat signé par chercheur est différent pour chaque éditeur. Par exemple :
 * [Springer autorise à avoir une copie](http://www.springer.com/?SGWID=3-102-45-69724-0), à condition qu'elle soit sur site personnel ou institutionnel, que la référence soit complète et qu'on l'accompagne d'un lien vers leur site, 
-* Certaines revues de Springer sont en open-access 
-* l'ACM  permet de définir une page à partir de laquelle le téléchargement de l'article est gratuit.
+* [Certaines revues de Springer] (http://www.springeropen.com/authors/license) sont en open-access 
+* [l'ACM  permet de définir une page] (http://www.acm.org/publications/acm-author-izer-service) à partir de laquelle le téléchargement de l'article est gratuit.
 					
  Exemple: `Gallimard`
 
