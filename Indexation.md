@@ -31,4 +31,4 @@ Cette classification permet de faire paraitre les mots clefs en choisissant dans
 
 Après d'avoir analysé les méthodes de classification indiquées en dessus, une combination de la méthode combinatoire imposée et la méthode combinatoire libre est proposé pour réaliser l'indexation dans ce système. Lors de la création d'une notice, il faut d'abord choisir un mot clé dans chaque deux catégories: domaine et technique. Ces mots clés sont prédéfinis par le DVPI et les chercheurs. Ensuite, les chercheurs peuvent entrer les mot clefs afin de décrire leurs publications d'une manière plus libre.
 
-![Notice à publier](https://utt.mybalsamiq.com/projects/tirpart/Notice+%C3%A0+publier)
+![Notice à publier](https://utt.mybalsamiq.com/projects/tirpart/Notice+%C3%A0+publier.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
