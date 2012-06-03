@@ -22,7 +22,14 @@ Le nom devient alors éditable et le bouton "OK" permet de valider la modificati
 
 
 ## Lien avec le Web Service
-L'avantage de ce type d'authentification réside également dans le fait que les informations disponible dans l'annuaire via LDAP seront également accessible lors de l'utilisation du Web Service. Il sera ainsi possible de connaître l'auteur d'un article, que l'on souhaite obtenir son pseudonyme dans le système Tiré-à-part ou bien accéder à son identité véritable.
+Un autre moyen permettant d'accéder aux informations stockés sur Tiré-a-part sera implémenté sous forme d'un Web Service .Il sera donc possible de récupérer via ce Web Service les publications d'un certain auteur par exemple ou toutes autres informations disponible sur Tiré-a-part et qui pourraient être utilisés par d'autres application.
+Ce service web est de type REST et le format d’échange de données est JSON.
+
+L'image suivante présente un exemple  d'un client qui sert à récupérer les publications d'un ou plusieurs auteurs, le résultat affiché est sous la forme JSON à titre d'exemple.
+<center>
+![Exemple d'un client du Web Service]
+(https://utt.mybalsamiq.com/projects/tirpart/TP-WS+client.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+</center>
 
 ***
 
