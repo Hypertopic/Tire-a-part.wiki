@@ -26,5 +26,3 @@ Une fois que vous avez cliqué sur l'icône de suppression, la base ne figure pl
 ![base supprimée](https://utt.mybalsamiq.com/projects/tirpart/BaseDeDonnee_Supprimee.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 Cliquez maintenant sur "Retour" et sélectionnez votre ou vos bases de références pour référencer votre publication.
-
-![page principale](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
