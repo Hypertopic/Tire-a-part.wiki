@@ -16,11 +16,8 @@ Cette méthode permettrait de faire émerger d'autres mot clef que ceux des cher
 
 
 # classification à facette
-  -  methode de classification
 
-
-  - non adapté
-  - deux grosse dimentions ?
+Cette classification permet de . Par contre, le besoin de créer manuellement et de maintenir l'espace immense de termes augmente la charge de travail de la construction d'une base de données et du stockage. Les termes proposés peuvent être insuffisants ou non adaptés à ceux de publications. De plus, il faut définir plusieurs facettes afin de définir les articles dont les dimensions sont difficiles à déterminer.
 
 # combinatoire libre
   - liberté
@@ -34,5 +31,6 @@ Cette méthode permettrait de faire émerger d'autres mot clef que ceux des cher
   - pas de liberté
 
 # Solution proposée :
-combinatoire (mot clefs rentrés par le DVPI + le chercheur)
-2 catégories imposées (domaine, technique) + mot clefs libres
+
+Après d'avoir analysé les méthodes de classification indiquées en dessus, une combination de la méthode combinatoire imposée et la méthode combinatoire libre est proposé pour réaliser l'indexation dans ce système. Lors de la création d'une notice, il faut d'abord choisir un mot clé dans chaque deux catégories: domaine et technique. Ces mots clés sont prédéfinis par le DVPI et les chercheurs. Ensuite, les chercheurs peuvent entrer les mot clefs afin de décrire leurs publications d'une manière plus libre.
+
