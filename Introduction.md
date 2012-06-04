@@ -16,6 +16,10 @@
 
 *Indirects
 
+<b>Directeur du système d'information</b>
+
+<b>Le service commun de la documentation</b>
+
 référencement 
 
 ## Méthode
