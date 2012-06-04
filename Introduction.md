@@ -12,7 +12,7 @@
 
 <b>Chercheurs</b>
 
-****Responsable d'équipe
+<b>Responsable d'équipe</b>
 
 *Indirects
 
