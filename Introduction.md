@@ -10,7 +10,7 @@
 ### Quels sont ses utilisateurs? 
 *Directs
 
-****Chercheurs 
+<b>Chercheurs</b>
 
 ****Responsable d'équipe
 
