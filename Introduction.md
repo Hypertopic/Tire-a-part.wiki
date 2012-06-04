@@ -6,12 +6,13 @@
 ### Pourquoi avoir développé le logiciel Tiré-à-part plutôt que d'utiliser un progiciel existant? 
 
    Dans le souci de constituer une archive institutionnelle par la mise en oeuvre d'un outil capable d'utiliser un modèle de données à la fois simple et fiable, le besoin de développer un logiciel tel que Tiré-à-part s'est exprimé tout naturellement. Utiliser un progiciel déjà existant aurait été une tâche lourde et fastidieuse dans la mesure où il aurait fallu le paramétrer afin qu'il corresponde au mieux aux besoins actuels des utilisateurs. Toutefois, l'un des avantages de Tiré-à-part est la facilité d'import et d'export des données et la migration éventuelle vers un progiciel de gestion des publications n'en sera que plus facile. 
-   Par ailleurs, la majorité des progiciels existants tel que ORI-OAI et xxxx ne permettent pas de prendre en compte les attentes de tous nos utilisateurs notamment la gestion des contrats de partenariat avec des entreprises. Il en existe également qui ne possèdent pas des liens vers des bases de référencement nationales. 
+   Par ailleurs, la majorité des progiciels existants tel que ORI-OAI ne permettent pas de prendre en compte les attentes de tous nos utilisateurs notamment la gestion des contrats de partenariat avec des entreprises. Il en existe également qui ne possèdent pas des liens vers des bases de référencement nationales. 
 ### Quels sont ses utilisateurs? 
 *Directs
--chercheurs 
--responsable d'équipe
+****Chercheurs 
+****Responsable d'équipe
 *Indirects
+référencement 
 
 ## Méthode
 ### Entretiens préalables avec les acteurs impliqués
