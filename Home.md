@@ -2,6 +2,8 @@
 
 Ce manuel a pour but d'expliquer le fonctionnement du logiciel "Tiré-à-part". Il s'adresse aux chercheurs, leur chef d'équipe ainsi qu'au directeur du Système d'information plutôt concerné par la partie interopérabilité.
 
+## [[Introduction]]
+
 # Chercheur
 ## [[Déposer un article pour le partager]]
 Vous souhaitez créer une nouvelle publication à partager avec vos collègues ou votre chef d'équipe, vous commencez donc par la saisir sur "tiré-à-part".
