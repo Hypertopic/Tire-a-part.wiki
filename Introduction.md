@@ -11,6 +11,7 @@
 *Directs
 
 <b>Chercheurs</b>
+Le logiciel permet aux chercheurs de publier des articles, de partager des articles non publiés et de consulter la liste des articles publiés. 
 
 <b>Responsable d'équipe</b>
 
@@ -24,10 +25,11 @@ référencement
 
 ## Méthode
 ### Entretiens préalables avec les acteurs impliqués
-Nous avons réalisé des entretiens afin de cerner l'état actuel des aspects qui concernent notre projet : le fonctionnement du circuit des publications de la recherche, les problèmes de l'ancienne application, les attentes...
+* Cerner les problèmes de l'ancienne application
+* Répondre aux attentes
 
 ### Optique qualité
-Les 24 étudiants présents dans l'UV sont tous responsables qualité et non développeurs. Il n'y a pas de hiérarchie, donc chacun est responsable de la qualité du projet dans son ensemble et à niveau équivalent.
+Les 24 étudiants présents dans l'UV sont tous responsables qualité à niveau équivalent.
 
 ### Travail sur une plateforme de développement en ligne
 Le fait que 24 personnes soient affectées sur le même projet implique qu'il faut organiser le travail correctement, dans cette optique nous avons utilisé Github.
