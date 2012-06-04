@@ -9,9 +9,13 @@
    Par ailleurs, la majorité des progiciels existants tel que ORI-OAI ne permettent pas de prendre en compte les attentes de tous nos utilisateurs notamment la gestion des contrats de partenariat avec des entreprises. Il en existe également qui ne possèdent pas des liens vers des bases de référencement nationales. 
 ### Quels sont ses utilisateurs? 
 *Directs
+
 ****Chercheurs 
+
 ****Responsable d'équipe
+
 *Indirects
+
 référencement 
 
 ## Méthode
