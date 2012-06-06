@@ -1,0 +1,37 @@
+[
+  { 
+    "from": "included/:file",
+    "to": ":file"
+  }, {
+    "from": "script/:file", 
+    "to": "../../../_utils/script/:file"
+  }, {
+    "from": "attribute",
+    "to": "_view/attribute",
+    "query": {
+      "group": true
+    }
+  }, {
+    "method": "GET",
+    "from": ":object",
+    "to": "_show/abstract/:object"
+  }, {
+    "from": ":object",
+    "to": "../../:object"
+  }, {
+    "from": ":object/:attachment",
+    "to": "../../:object/:attachment"
+  }, {
+    "method": "GET",
+    "from": "",
+    "to": "_list/activity/year",
+    "query": {
+      "descending": true,
+      "endkey": [":since"],
+      "include_docs": true
+    }
+  }, {
+    "from": "",
+    "to": "../../"
+  }
+]
