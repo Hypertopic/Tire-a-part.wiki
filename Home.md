@@ -1,4 +1,8 @@
-Ce manuel à pour but d'expliquer le fonctionnement du logiciel "Tiré-à-part". Il s'adresse aux chercheurs, leur chef d'équipe ainsi qu'au directeur du Système d'information plutôt concerné par la partie interopérabilité.
+# Manuel d'utilisation
+
+Ce manuel a pour but d'expliquer le fonctionnement du logiciel "Tiré-à-part". Il s'adresse aux chercheurs, leur chef d'équipe ainsi qu'au directeur du Système d'information plutôt concerné par la partie interopérabilité.
+
+# [[Introduction]]
 
 # Chercheur
 ## [[Déposer un article pour le partager]]
@@ -21,5 +25,7 @@ Grâce à cet outil vous pouvez gérer votre propre liste d'organismes d'indexat
 
 # Interopérabilité
 ## [[Exporter une notice (format BibTeX)]] 
+## [[Archives ouvertes]]
 ## [[Respect des standards OAI-PMH (référencement dans HAL, base bibliographique du CNRS)]]
+## [[Liens avec les services de référencement scientifique]]
 ## [[Intégration avec la gestion des identifiants personnels (LDAP)]]

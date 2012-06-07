@@ -1,0 +1,1 @@
+Lors de notre entretien avec le Responsable du service Contrats et Valorisation qu'il est important pour l'université d’accroître la visibilité de ses scientifiques afin de pouvoir attirer de nombreux financements, qu'ils soient publics ou privés.

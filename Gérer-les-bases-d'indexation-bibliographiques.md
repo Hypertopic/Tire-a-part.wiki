@@ -1,27 +1,28 @@
-Gestion de BD d'indexation bibliothèque 
-## Ajout
-Lorsque vous cliquez sur le bouton "+" vous aurez la liste de toutes les bases de référence existantes, 
+Sur la [[page d'édition d'une notice | Déclarer un article comme publié]], cliquez sur le bouton "+" situé à droite de l'élément "Indexé par" pour parvenir à la page de gestion des bases d'indexation bibliographiques.
+
 ![AjouterBaseDonnee](https://utt.mybalsamiq.com/projects/tirpart/Ajouter_baseDeDonnee.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-Après vous renseignez la nouvelle base de référence "DBLP" et cliquez sur "parcourir " pour importer le logo de cette dernière
+## Ajouter une base
+Renseignez le nom de la nouvelle base de référence dans le champ texte, par exemple "DBLP". Cliquez ensuite sur "Parcourir" pour importer le logo de cette base depuis votre ordinateur. Il est conseillé d'utiliser une image carrée au format PNG, qui sera redimensionnée automatiquement.
+
 ![Saisir Base de Données](https://utt.mybalsamiq.com/projects/tirpart/Saisir_BaseDeDonn%C3%A9%C3%A9.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-Ensuite vous cliquez sur "Ajouter" et Vérifiez bien que votre base est bien affichée dans la liste des bases de références, 
+Cliquez ensuite sur "Ajouter" et vérifiez que votre base est bien affichée dans la liste.
 
 ![BaseDonneeAjoutee](https://utt.mybalsamiq.com/projects/tirpart/BaseDeDonnee_Ajoutee.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 
-## Suppression
+## Supprimer une base d'indexation
+Mettez une base à la corbeille en cliquant sur l’icône "corbeille" située à droite de son cadre.
 
-Lorsque vous cliquez sur l’icône de "corbeille" vous allez mettre la base sélectionnée à la corbeille,
 ![MettreCorbeilleBaseDonnee](https://utt.mybalsamiq.com/projects/tirpart/MettreBaseDoneeCorbeille.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-Et si vous voulez supprimer une base de référence définitivement il faut cliquez sur le "X".
+S'il existe encore des articles indexés par une base placée dans la corbeille, il est impossible de la supprimer définitivement. Dans le cas contraire, une icône de suppression apparaît à la droite de son cadre.
+
 ![SupprimerDifinitivement](https://utt.mybalsamiq.com/projects/tirpart/BasePreteASupprimer.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
-Vérifiez que vous avez bien supprimé cette base de références:
+
+Une fois que vous avez cliqué sur l'icône de suppression, la base ne figure plus dans la liste.
 
 ![base supprimée](https://utt.mybalsamiq.com/projects/tirpart/BaseDeDonnee_Supprimee.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-maintenant cliquez sur "retour" et sélectionnez  votre ou vos bases de références pour référencer votre publication;
-
-![page principale](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+Cliquez maintenant sur "Retour" et sélectionnez votre ou vos bases de références pour référencer votre publication.

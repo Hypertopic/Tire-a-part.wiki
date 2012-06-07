@@ -9,7 +9,7 @@ Admettons que vous devez ajouter une nouvelle catégorie dans la liste. Entrez l
 Si une catégorie verte n'est plus d'actualité et que vous voulez empêcher d'y déposer de nouvelles notices, cliquez sur l'icône "Corbeille" à droite de la catégorie en question. Vous voyez maintenant la catégorie apparaître en rouge.
 ![Supprimer une catégorie](https://utt.mybalsamiq.com/projects/tirpart/categorie+corbeille.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-Afin de supprimer la catégorie "Publication simple", il faudra déménager tous les articles qu'elle contient vers d'autres catégories. Une catégorie placée dans la corbeille n'apparaît plus dans la liste de choix de catégorie lors de la création d'une nouvelle notice, mais elle apparaît toujours sur la page principale de Tiré-à-Part et ses articles sont toujours lisibles normalement.
+Afin de supprimer la catégorie "Publication simple", il faudra déménager tous les articles qu'elle contient vers d'autres catégories. Une catégorie placée dans la corbeille n'apparaît plus dans la liste de choix de catégorie lors de l'édition d'une nouvelle notice, mais elle apparaît toujours sur la page principale de Tiré-à-Part et ses articles sont toujours lisibles normalement.
 
 Pour supprimer définitivement une catégorie rouge dans laquelle il n'y a plus aucun article (comme "Livre" dans notre exemple), cliquez sur l'icône "Suppression" à droite de la catégorie en question.
 ![supprimer définitivement une catégorie](https://utt.mybalsamiq.com/projects/tirpart/categorie+supprim%C3%A9e.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
