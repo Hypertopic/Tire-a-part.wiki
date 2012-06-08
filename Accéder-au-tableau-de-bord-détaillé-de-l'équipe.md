@@ -1,3 +1,6 @@
+## Enjeux
+Le tableau de bord permet non seulement aux chefs d'équipes de connaître le travail des chercheurs à un moment donné, en comparant la production avec les périodes précédents, il leur permet également d'analyser le développement de son équipe et trouver des problèmes potentiels (exemple: peu de saisies).
+
 La page de visualisation du tableau de bord d'une équipe présente un ensemble de données réparties suivant 3 catégories :
 
 ![page du tableau de bord](https://utt.mybalsamiq.com/projects/tirpart/Team+Activity+Panel+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
