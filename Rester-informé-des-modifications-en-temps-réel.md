@@ -1,3 +1,7 @@
+## Enjeux
+
+Grâce à cette fonctionnalité, le chef d'équipe peut être informé en temps réel des activités de son équipe. Au lieu de se renseigner sur les chercheurs pour connaître leur situation, il peut contrôler la production de chercheurs en recevant les informations.
+
 Pour rester informé de tout ajout, modification ou suppression d'un article, le chef d'équipe peut s'abonner au flux Atom (en cliquant sur l’icône à droite de la barre d'adresse).
 Vous pouvez filtrer les articles par équipe ou par chercheur, le flux Atom de la page dépendra alors de ce filtre.
 
