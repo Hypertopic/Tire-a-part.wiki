@@ -1,7 +1,6 @@
-
 Cette page décrit la façon dont le protocole LDAP est utilisé et la façon dont il s'intègre au système d'authentification de Tiré-à-part.
 
-## Enjeu : Pourquoi LDAP ?
+## Enjeux : Pourquoi LDAP ?
 Chaque personne consommatrice de services au sein du Système d'Information de l'UTT (étudiants, enseignants/chercheurs) possède un compte au sein de l'annuaire LDAP commun à tous les services de l'UTT. Cet annuaire LDAP est interrogé entre autre par ent.utt.fr ou même moodle.utt.fr. Dans le cas de Tiré-à-Part, cet annuaire sera interrogé lorsqu'un enseignant/chercheur désirera s'authentifier avec son couple "nom d'utilisateur/mot de passe" habituel. C'est un bon moyen de centraliser les informations d'authentification, et permet aussi d'associer une clé primaire (le nom d'utilisateur) à tout le monde. De plus, il s'agit là d'un point sur lequel le Directeur des Systèmes d'Information de l'UTT à particulièrement insisté.
 
 
