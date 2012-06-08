@@ -17,6 +17,7 @@ Référencé par Couperin (Consortium Universitaires des publications numérique
 SCREENSHOT_1
 
 OpenDoar propose aussi une fonctionnalité permettant d'ajouter son archive dans ce répertoire.
+
 SCREENSHOT_2
 
 ### DRIVER
