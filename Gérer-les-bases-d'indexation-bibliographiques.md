@@ -1,6 +1,7 @@
 ## Enjeux
 Cette fonctionnalité permet de rendre dynamiques les bases d'indexation dans notre outil. 
 
+## Utilisation
 Sur la [[page d'édition d'une notice | Déclarer un article comme publié]], cliquez sur le bouton "+" situé à droite de l'élément "Indexé par" pour parvenir à la page de gestion des bases d'indexation bibliographiques.
 
 ![AjouterBaseDonnee](https://utt.mybalsamiq.com/projects/tirpart/Ajouter_baseDeDonnee.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
