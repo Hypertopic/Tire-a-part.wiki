@@ -1,4 +1,9 @@
-Vous avez crée votre article, entré les informations demandées et ajouté votre pièce jointe. Il n’apparaît pas dans la liste des articles tant que celui-ci n'a pas été publié, mais vous pouvez le retrouver dans votre espace personnel. 
+##Enjeux
+Déclarer un article comme publié répond à plusieurs enjeux. Tout d'abord il permet au chercheur de rendre visible son article dans la liste et permettre ainsi à tout visiteur de le consulter. De plus, en le publiant il apparaîtra également dans le rapport d'activité de l'équipe, d'où la nécessité d'établir une bonne indexation. 
+D'autre part, renseigner ce formulaire offre la possibilité d'être référencé sur Google Scholar et ainsi donner de la visibilité à sa publication. 
+
+##Utilisation
+Vous avez créé votre article, entré les informations demandées et ajouté votre pièce jointe. Il n’apparaît pas dans la liste des articles tant que celui-ci n'a pas été publié, mais vous pouvez le retrouver dans votre espace personnel. 
 
 Il est à présent publié dans revue, ou autre, et vous souhaitez donc revoir la notice de votre article pour indiquer ce changement. Il y a quelques opérations à effectuer pour cela, qui seront décrites dans le manuel ci-dessous.
 
