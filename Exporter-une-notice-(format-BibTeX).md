@@ -1,3 +1,9 @@
+## Enjeux
+
+En ayant cette possibilité d'exportation, on permettra la ré-utilisabilité des travaux de recherche par d'autres outils ou logiciels. Ainsi, on augmentera la capacité des chercheurs à recenser leur travail.
+
+## Utilisation
+
 Depuis la page affichant une notice, il est possible de l'exporter au format ![BibTeX](http://upload.wikimedia.org/wikipedia/en/math/3/e/1/3e17fc2dfa41bf5be2b8a86a4e0bd0f7.png).
 
 Ce format est compatible avec plusieurs éditeurs de notices tels que EndNote.
