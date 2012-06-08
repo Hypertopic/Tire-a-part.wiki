@@ -1,5 +1,5 @@
 ## Enjeux
-
+Cette fonctionnalité permet de rendre dynamiques les bases d'indexation dans notre outil. 
 
 Sur la [[page d'édition d'une notice | Déclarer un article comme publié]], cliquez sur le bouton "+" situé à droite de l'élément "Indexé par" pour parvenir à la page de gestion des bases d'indexation bibliographiques.
 
