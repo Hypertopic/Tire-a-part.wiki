@@ -1,3 +1,7 @@
+##Enjeux
+Alors que l'ancien outil ne permettait de filtrer réellement les publications seulement par équipe de recherche, notre outil permet, en plus du filtrage par équipe et par année, un filtrage par chercheur. En effet, il est très important de pouvoir consulter tous les travaux d'un chercheur en particulier sans avoir à fournir de critères trop détaillés (comme le type de publication par exemple sur l'ancien outil).
+
+##Utilisation
 La page d'accueil affiche toutes les références des publications des chercheurs travaillant dans les différentes équipes de recherche présentes à l'Université. La visualisation des publications a été simplifiée avec la mise en place de deux fonctionnalités permettant de filtrer l'ensemble des références en fonction de leur auteur, de l'équipe dans laquelle l'auteur se trouve ainsi que de leur date de publication.
 Voici la représentation de la page d'accueil sans avoir filtré ni par auteur/équipe ni par date de publication:
 
