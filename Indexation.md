@@ -10,7 +10,7 @@ Il existe plusieurs moyens pour indexer des documents.
 Cette classification permet de donner une méthode imposée, pour les personnes qui manqueraient d'inspiration. Néanmoins, cette méthode peut être parfois trop contraignante, de plus, la recherche de sa catégorie peut s'avérer être fastidieuse.
 
 
-# Indexation « folksonimique »
+# Indexation « folksonomique »
 
 Cette méthode permettrait de faire émerger d'autres mot clef que ceux des chercheurs, adaptés aux industriels. Mais ceci impliqueraient que les entreprises classent les publications, ce qui est peu probable. De plus, des personnes extérieures peuvent entrer de faux mots-clefs à cause d'une mauvaise interprétation du document.
 
@@ -22,7 +22,7 @@ De plus, les termes proposés peuvent être insuffisants ou non adaptés à ceux
 
 # Combinatoire libre
 
-Cette méthode permet d'entrer les mots clef librement sans aucun constraint. C'est pour cela qu'elle demande beaucoup de réflexion de la part de chercheur. Cependant, celui-ci peut utiliser un mauvais vocabulaire conduisant à une mauvaise indexation des publications.
+Cette méthode permet d'entrer les mots clef librement sans aucune contrainte. C'est pour cela qu'elle demande beaucoup de réflexion de la part de chercheur. Cependant, celui-ci peut utiliser un mauvais vocabulaire conduisant à une mauvaise indexation des publications.
 
 # Combinatoire imposée
 
