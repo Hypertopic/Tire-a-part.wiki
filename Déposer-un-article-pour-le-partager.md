@@ -1,5 +1,7 @@
+##Enjeux
 Si l'ancien outil était très peu conçu pour les chercheurs, notre outil permet de déposer un article dans l'optique d'y avoir ensuite accès et de pouvoir le partager grâce à une URL permanente. Ceci apporte au chercheur une réelle visibilité pour ses articles et un moyen simple de les partager.
 
+##Utilisation
 Connectez-vous à votre espace personnel et cliquez sur "Créer un nouvel article".
 
 Vous arrivez sur la page suivante :
