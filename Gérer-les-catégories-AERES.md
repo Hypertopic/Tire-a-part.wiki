@@ -1,6 +1,7 @@
 ## Enjeux
 La catégorie des publications reflète la qualité de production des laboratoires. Avec beaucoup d'articles indexés dans les bases de haut niveau, le travail de chercheurs peut être considéré comme de bonne qualité. Les chefs peuvent piloter leurs équipes grâce à ces informations. De plus, il est important d'offrir la possibilité de mettre à jour la base d'indexation et ainsi pouvoir s'adapter aux changements éventuels parce qu'une mauvaise classification conduit à une imprécision lors de l'évaluation.
 
+## Utilisation
 Sur la [[page d'édition d'une notice | Déclarer un article comme publié]], cliquez sur le bouton "+" situé à droite de l'élément de sélection de catégorie pour parvenir à la page de gestion des catégories.
 ![Page de gestion des catégories](https://utt.mybalsamiq.com/projects/tirpart/cat%C3%A9gories.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
