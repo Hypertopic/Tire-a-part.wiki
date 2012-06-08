@@ -1,4 +1,9 @@
+
 Cette page décrit la façon dont le protocole LDAP est utilisé et la façon dont il s'intègre au système d'authentification de Tiré-à-part.
+
+## Enjeu : Pourquoi LDAP ?
+Chaque personne consommatrice de services au sein du Système d'Information de l'UTT (étudiants, enseignants/chercheurs) possède un compte au sein de l'annuaire LDAP commun à tous les services de l'UTT. Cet annuaire LDAP est interrogé entre autre par ent.utt.fr ou même moodle.utt.fr. Dans le cas de Tiré-à-Part, cet annuaire sera interrogé lorsqu'un enseignant/chercheur désirera s'authentifier avec son couple "nom d'utilisateur/mot de passe" habituel. C'est un bon moyen de centraliser les informations d'authentification, et permet aussi d'associer une clé primaire (le nom d'utilisateur) à tout le monde. De plus, il s'agit là d'un point sur lequel le Directeur des Systèmes d'Information de l'UTT à particulièrement insisté.
+
 
 ## Modélisation de l'authentification et Reverse Proxy
 Tiré-à-part utilise un système d'authentification via "Reverse Proxy". Contrairement à une authentification traditionnelle via serveur mandataire, l'utilisation du reverse proxy permet de placer un intermédiaire entre le début du processus d'identification et l'identification de l'utilisateur.
@@ -6,9 +11,6 @@ Tiré-à-part utilise un système d'authentification via "Reverse Proxy". Contra
 Le schéma suivant décrit la séquence caractérisant l'authentification dans notre système. Il est intéressant de noter que la "brique" LDAP peut être substituée à un autre système d'authentification. C'est là l'intérêt du reverse proxy.
 
 <img src='https://github.com/benel/Tire-a-part/wiki/images/gestion-idendification-personel.jpg' alt='schema' height=400 />
-
-## Pourquoi LDAP ?
-Chaque personne consommatrice de services au sein du Système d'Information de l'UTT (étudiants, enseignants/chercheurs) possède un compte au sein de l'annuaire LDAP commun à tous les services de l'UTT. Cet annuaire LDAP est interrogé entre autre par ent.utt.fr ou même moodle.utt.fr. Dans le cas de Tiré-à-Part, cet annuaire sera interrogé lorsqu'un enseignant/chercheur désirera s'authentifier avec son couple "nom d'utilisateur/mot de passe" habituel. C'est un bon moyen de centraliser les informations d'authentification, et permet aussi d'associer une clé primaire (le nom d'utilisateur) à tout le monde.
 
 ## Lien entre l'espace personnel et LDAP
 Lors de la première connexion de l'enseignant/chercheur à Tiré-à-Part avec ses informations d'identification habituelles, le système (Tiré-à-Part) lui demandera son nom ainsi que son prénom qu'il conservera dans sa base de données en complément de son nom d'utilisateur. Pour les connexions suivantes, l'opération n'aura pas à être répétée. Afin à la fois de permettre à l'utilisateur de pouvoir voir ses articles dans son espace personnel et de permettre au DSI de faire le lien entre l'auteur d'un article et son identifiant au sein de l'université, il est fortement recommandé à l'utilisateur de renseigner son nom réel, qu'il utilise lorsqu'il renseigne ses articles.
