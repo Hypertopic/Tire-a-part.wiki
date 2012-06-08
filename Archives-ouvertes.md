@@ -7,12 +7,5 @@ Actuellement, pour accéder aux publications, un établissement doit payer un é
 ## Définition d'une archive ouverte
 C'est un réservoir où sont déposés des documents issus de la recherche scientifique et de l'enseignement et dont l'accès se veut ouvert, c'est à dire, sans barrières. Cette ouverture est rendue possible par l'utilisation de protocoles qui facilitent l'accessibilité des contenus provenant de plusieurs entrepôts maintenus par différents fournisseurs de données.
 
-## Fonctionnement
-
-### Les entrepôts
-Un entrepôt est un fournisseur de service qui met à disposition des document et leurs notices. Ils sont alimentés par les chercheurs qui y déposent leurs travaux.
-
-### Les portails
-Un portail est une plateforme qui va récupérer les documents et les notices dans différents entrepôts à intervalle régulier qu'il répertorie ensuite...... 
-
-à compléter
+## Besoins pour l'intégration avec "Tiré-à-part"
+La solution "tiré-à-part" étant déjà une archive ouverte des publications des chercheurs de l'UTT, nous aurions besoin d'être référencé dans les annuaires d'archives ouvertes présentes sur internet.
