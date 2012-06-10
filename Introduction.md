@@ -24,33 +24,37 @@ Le logiciel permet aux chercheurs de publier des articles, de partager des artic
 référencement 
 
 ## Méthode
-### Entretiens préalables avec les acteurs impliqués
-Nous avons réalisé des entretiens afin de cerner l'état actuel des aspects qui concernent notre projet : le fonctionnement du circuit des publications de la recherche, les problèmes de l'ancienne application, les attentes...
-
 ### Optique qualité
-Les 24 étudiants présents dans l'UV sont tous responsables qualité et non développeurs. Il n'y a pas de hiérarchie, donc chacun est responsable de la qualité du projet dans son ensemble et à niveau équivalent.
+Les 24 étudiants présents dans l'UV sont tous responsables qualité et non développeurs. Il n'y a pas de hiérarchie, chacun est donc responsable de la qualité du projet dans son ensemble et à niveau équivalent.
+
+### Entretiens préalables avec les acteurs impliqués
+Nous avons réalisé des entretiens afin de cerner l'état actuel des aspects qui concernent notre projet : le fonctionnement du circuit des publications de la recherche, les problèmes de l'ancienne application, les attentes... Ce dialogue avec les futurs utilisateurs et les personnes indirectement concernées permet de déduire les fonctionnalités que l'application devra implémenter.
 
 ### Travail sur une plateforme de développement en ligne
-Le fait que 24 personnes soient affectées sur le même projet implique qu'il faut organiser le travail correctement, dans cette optique nous avons utilisé Github.
+Le fait que 24 personnes soient affectées sur le même projet nécessite une organisation rigoureuse du travail. Dans cette optique, nous avons utilisé github.com, une plateforme en ligne destinée au développement de projets informatiques, proposant les outils suivants :
+
+* Gestionnaire de révisions "git", permettant à de nombreux collaborateurs de travailler en parallèle sur le même projet
+* Outil de discussions ("issues") où toutes les informations sont centralisées à l'écrit : fonctionnalités à développer, erreurs à corriger, rapports d'avancement...
 
 ![Issues](http://i.imgur.com/JGDsS.png)
 
-_Les "issues" permettent de regrouper au même endroit les différentes composantes du projet (améliorations à apporter, problèmes à résoudre, ajout de nouveautés...)_
+* Des outils de statistiques pour les développeurs
+* Un Wiki pouvant être utilisé pour écrire en équipe la documentation de la future application
 
 ### Écriture du manuel
-Commencer par écrire le manuel d'utilisation pour une application qui n'est pas encore programmée peut paraître paradoxal, mais c'est un bon moyen de cerner toutes les fonctionnalités vers lesquelles le produit final devra converger.
+Dans notre méthode nous entamons l'écriture du manuel d'utilisation très tôt dans la chronologie de développement. Commencer par écrire le manuel d'une application qui n'est pas encore programmée peut paraître paradoxal, mais c'est en fait un bon moyen de cerner correctement toutes les fonctionnalités et ce à quoi elles devront ressembler une fois le produit terminé.
 
-#### Rôles
-Nous avons décidé de répartir le manuel selon trois points de vue différents (Chercheur, Chef d'équipe et Interopérabilité) afin que chacun puisse facilement trouver les sections qui l'intéressent.
+#### Structure
+Nous avons décidé de répartir le manuel selon trois points de vue différents (Chercheur, Chef d'équipe et Interopérabilité) afin que chaque lecteur puisse facilement trouver les sections qui l'intéressent. Ces points de vue sont ensuite divisés en différentes tâches que ces acteurs seront amenés à faire avec l'application, qui sont ensuite décrites en différents scénarios.
 
 #### Scénarios
-Afin de rester au plus près de l'utilisateur final, nous avons envisagé les différentes fonctionnalités selon son point de vue : quels sont ses besoins, quelles sont les tâches qu'il devra accomplir, pour quelles raisons etc. Le meilleur moyen de comprendre ces données est d'envisager l'utilisation de l'application selon une approche scénarisée.
+Les scénarios sont des mises en situation lors desquelles nous nous mettons à la place de l'utilisateur manipulant l'application finale. Il faut non seulement décrire les actions nécessaires pour remplir une tâche donnée, comme dans tout manuel d'utilisation, mais surtout bien comprendre le contexte et les raisons pour lesquelles l'utilisateur a besoin de cet outil. Afin de faciliter la compréhension des différentes choses à faire, nous mettons l'accent sur les illustrations avec les maquettes.
 
 #### Maquettes
-Nous avons décidé d'utiliser un logiciel (Balsamiq) pour créer des maquettes que nous avons ensuite intégrées dans le manuel. A terme, ces images seront remplacées par de véritables captures d'écran de l'application finie, mais le manuel restera sensiblement le même qu'aujourd'hui.
+Nous avons décidé d'utiliser le logiciel Balsamiq pour créer les maquettes à intégrer dans le manuel. A terme, ces images seront remplacées par de véritables captures d'écran de l'application finie, mais le manuel restera sensiblement le même qu'aujourd'hui. Les maquettes possèdent le plus souvent des notes afin que les illustrations contiennent le plus d'informations possible, ce qui rend le manuel plus facile à lire.
 
 ### Réalisation de tests automatisés
-Les tests sont des scripts exécutés par un navigateur web et écrits sous forme de séquences (remplir un champ puis cocher une case puis cliquer sur un bouton puis...) ; ils permettent de manipuler l'application pendant son développement dans le but de vérifier que les fonctionnalités existantes fonctionnent, mais aussi de prévoir les fonctionnalités à venir.
+Les tests sont des scripts exécutés par un navigateur web et écrits sous forme de séquences (remplir un champ puis cocher une case puis cliquer sur un bouton etc), ils permettent de manipuler l'application pendant son développement dans le but de vérifier que les fonctionnalités existantes fonctionnent, mais aussi de prévoir les fonctionnalités à venir.
 
 Ainsi, en se basant sur les scénarios, nous avons programmé des tests de validation chargés de manipuler des éléments d'interface qui n'existent pas encore. Quel est l'intérêt ?
 
