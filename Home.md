@@ -12,10 +12,12 @@ Vous souhaitez créer une nouvelle publication à partager avec vos collègues o
 
 ![OK](http://ur1.ca/9h7et "Fonctionnel") Partager une notice
 
-![NOK](http://ur1.ca/9h7fh "Non implémenté") Publier un article
+![OK](http://ur1.ca/9h7et "Fonctionnel") Publier une notice
 
 ## [[Déclarer un article comme publié]]
 Une fois que votre article a été crée, vous souhaitez maintenant le publier afin d'en faire part à l'ensemble de votre équipe et le référencer sur le Web. Vous allez donc procéder à la publication afin que ce dernier apparaisse dans le rapport d'activité.
+
+![NOK](http://ur1.ca/9h7fh "Non implémenté") Cacher un article
 
 ![OK](http://ur1.ca/9h7et "Fonctionnel") Renseigner les informations
 
@@ -23,6 +25,12 @@ Une fois que votre article a été crée, vous souhaitez maintenant le publier a
 
 ## [[Consulter le rapport d'activité]]
 Vous souhaitez accéder au rapport d'activité de toute votre équipe, ceci est possible grâce au filtre par auteur, type ou date de la liste principale.
+
+![OK](http://ur1.ca/9h7et "Fonctionnel") Filtrer par auteur ou par équipe de recherche
+
+![OK](http://ur1.ca/9h7et "Fonctionnel") Filtrer par date
+
+![OK](http://ur1.ca/9h7et "Fonctionnel") Partager le rapport d'activité
 
 # Chef d'équipe
 ## [[Rester informé des modifications en temps réel]]
