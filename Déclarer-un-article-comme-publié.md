@@ -40,7 +40,7 @@ L'adresse web utilisée pour accéder à la publication sur le site internet de 
 ### Catégorie
 Vous devez sélectionner les catégories auxquelles appartient l'article. Pour cela, choisissez une catégorie parmi les choix proposés dans la liste déroulante des catégories. Si vous le désirez, vous pouvez ajouter une nouvelle catégorie en cliquant sur le bouton d'ajout, situé à la droite de la liste, et matérialisé par un bouton '+', et répéter la procédure initiale de choix de catégorie.
 
-![Aide à la sélection de catégories](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v3.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+![Aide à la sélection de catégories](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v2.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 Sélectionnez la catégorie la plus pertinente parmi les choix proposés, telles, par exemple:
 #### Articles
