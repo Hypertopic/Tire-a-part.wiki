@@ -57,6 +57,9 @@ Gérez les changements dans les normes AERES et définissez les différentes cat
 ![NOK](http://ur1.ca/9h7fh "Non implémenté") Changer l'ordre d'affichage des catégories
 
 ## [[Gérer les bases d'indexation bibliographiques]]
+![NOK](http://ur1.ca/9h7fh "Non implémenté") Ajouter une base 
+
+![NOK](http://ur1.ca/9h7fh "Non implémenté") Supprimer une base d'indexation
 Grâce à cet outil vous pouvez gérer votre propre liste d'organismes d'indexation d'articles scientifiques.
 
 # Interopérabilité
