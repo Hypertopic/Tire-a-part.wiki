@@ -19,6 +19,7 @@
 *Indirects
 
    Bien que n'étant pas directement concernés par le logiciel Tiré-à-part, le directeur du système d'information et le service commun de la documentation peuvent être perçus comme des utilisateurs indirects de l'outil. 
+
 <b>Directeur du système d'information</b>
    Il pourrait être concerné par les services Webs offerts par le logiciel et lui permettant l'intégration des données avec ses propres applications.    
 
