@@ -44,6 +44,7 @@ Grâce à cet outil vous pouvez gérer votre propre liste d'organismes d'indexat
 
 # Interopérabilité
 ## [[Exporter une notice (format BibTeX)]] 
+![NOK](http://ur1.ca/9h7fh "Non implémenté") Exporter une notice (format BibTeX)
 ## [[Archives ouvertes]]
 ## [[Respect des standards OAI-PMH (référencement dans HAL, base bibliographique du CNRS)]]
 ## [[Liens avec les services de référencement scientifique]]
