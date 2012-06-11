@@ -16,7 +16,7 @@ Cliquez sur l'article que vous désirez publier pour accédez a la page de notic
 ## Renseigner les informations
 Les informations concernant les champs Auteurs, Titre, Résumé et sur la gestion des pièces jointes, ont déjà été indiqués à la création de la notice. Si vous désirez plus d'informations sur ces champs, reportez-vous au paragraphe [[Déposer un article pour le partager]] du manuel.
 
-![notice à publier](https://utt.mybalsamiq.com/projects/tirpart/Notice+%C3%A0+publier.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+![Notice de l'article à modifier](https://utt.mybalsamiq.com/projects/tirpart/Notice+%C3%A0+publier.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 ### In
 Entrez le nom de revue ou autre source dans lequel se trouve votre article.
@@ -100,4 +100,5 @@ Pour plus d'informations sur la description de Dublin Core, vous pouvez vous ren
 
 La mise en œuvre est représentée par la comparaison des données entrées par l'utilisateur contre le code source. Les données sont bien places dans les champs "content" de metaname concerné. La représentation est ci-dessous :
 
-![Capture d'ecran fenetre + code source](http://i.imgur.com/uQ3rN.jpg)
+![Capture d'ecran fenetre](http://i.imgur.com/Vhmua.jpg)
+![Capture de code source](http://i.imgur.com/6Ppqa.jpg)
