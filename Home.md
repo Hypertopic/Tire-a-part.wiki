@@ -32,6 +32,9 @@ Vous souhaitez accéder au rapport d'activité de toute votre équipe, ceci est 
 
 ![OK](http://ur1.ca/9h7et "Fonctionnel") Partager le rapport d'activité
 
+## [[Exporter une notice (format BibTeX)]] 
+![NOK](http://ur1.ca/9h7fh "Non implémenté") Exporter une notice (format BibTeX)
+
 # Chef d'équipe
 ## [[Rester informé des modifications en temps réel]]
 Vous pouvez vérifier l'avancée des publications de votre équipe à n'importe quel moment grâce au flux RSS.
@@ -64,10 +67,6 @@ Gérez les changements dans les normes AERES et définissez les différentes cat
 Grâce à cet outil vous pouvez gérer votre propre liste d'organismes d'indexation d'articles scientifiques.
 
 # Interopérabilité
-## [[Exporter une notice (format BibTeX)]] 
-![NOK](http://ur1.ca/9h7fh "Non implémenté") Exporter une notice (format BibTeX)
-## [[Archives ouvertes]]
+## [[Référencement des articles]]
 ![NOK](http://ur1.ca/9h7fh "Non implémenté") Référencement dans les archives ouvertes
-## [[Respect des standards OAI-PMH (référencement dans HAL, base bibliographique du CNRS)]]
-## [[Liens avec les services de référencement scientifique]]
 ## [[Intégration avec la gestion des identifiants personnels (LDAP)]]
