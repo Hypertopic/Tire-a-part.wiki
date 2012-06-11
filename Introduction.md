@@ -24,7 +24,7 @@
    Il pourrait être concerné par les services Webs offerts par le logiciel et lui permettant l'intégration des données avec ses propres applications.    
 
 <b>Le service commun de la documentation</b>
-   Ce service est particulièrement concerné par le service d'archive ouverte et de référencement scientifique afin de le mettre à disposition des professeurs, étudiants et thésards. Ce service pourra également être utilisé par d'autres institutions (universités et pôles de recherche) après avoir accéder à la base de données centrale HAL. 
+   Ce service est particulièrement concerné par le service d'archive ouverte et de référencement scientifique afin de le mettre à disposition des professeurs, étudiants et thésards. Ce service pourra également être utilisé par d'autres institutions (universités et pôles de recherche) après avoir accéder à la base de données nationale HAL. 
 
 ## Méthode
 ### Optique qualité
