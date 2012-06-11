@@ -19,5 +19,7 @@ Afin de filtrer par date, il suffit de sélectionner dans la liste prévue à ce
 ![IMAGE_PAGE_ACCUEIL_FILTRE_DATE](https://utt.mybalsamiq.com/projects/tirpart/Template+-+Liste_postLogin_expandedDate.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 
-## Partager le rapport d'activité (URL de filtrage)
-A compléter !
+## Partager le rapport d'activité
+Lorsque vous appliquez des filtres par nom, date ou équipe sur le rapport d'activité, l'URL de la page s'actualise. Il vous suffit maintenant de copier-coller cette URL, dans un e-mail par exemple, pour la partager avec qui vous voulez.
+
+![Partager l'URL du rapport d'activité.](https://utt.mybalsamiq.com/projects/tirpart/Template+-+Liste_postLogin+-+Filter+URL.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
