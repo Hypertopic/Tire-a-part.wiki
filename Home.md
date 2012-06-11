@@ -6,6 +6,12 @@ Ce manuel a pour but d'expliquer le fonctionnement du logiciel "Tiré-à-part". 
 
 # Chercheur
 ## [[Déposer un article pour le partager]]
+![OK](http://ur1.ca/9h7et "Fonctionnel") Renseigner les informations
+
+![OK](http://ur1.ca/9h7et "Fonctionnel") Partager une notice
+
+![NOK](http://ur1.ca/9h7fh "Non implémenté") Publier un article
+
 Vous souhaitez créer une nouvelle publication à partager avec vos collègues ou votre chef d'équipe, vous commencez donc par la saisir sur "tiré-à-part".
 ## [[Déclarer un article comme publié]]
 Une fois que votre article a été crée, vous souhaitez maintenant le publier afin d'en faire part à l'ensemble de votre équipe et le référencer sur le Web. Vous allez donc procéder à la publication afin que ce dernier apparaisse dans le rapport d'activité.
