@@ -35,8 +35,16 @@ Vous souhaitez accéder au rapport d'activité de toute votre équipe, ceci est 
 # Chef d'équipe
 ## [[Rester informé des modifications en temps réel]]
 Vous pouvez vérifier l'avancée des publications de votre équipe à n'importe quel moment grâce au flux RSS.
+
+![NOK](http://ur1.ca/9h7fh "Non implémenté") Rester informé des modifications en temps réel
+
 ## [[Accéder au tableau de bord détaillé de l'équipe]]
 Accédez aux statistiques des 5 dernières années grâce aux outils d'analyse de Tiré-à-Part.
+
+![NOK](http://ur1.ca/9h7fh "Non implémenté") Les statistiques de l'année en cours
+![NOK](http://ur1.ca/9h7fh "Non implémenté") Le récapitulatif des 5 dernières années
+![NOK](http://ur1.ca/9h7fh "Non implémenté") Les statistiques par année
+
 ## [[Gérer les catégories AERES]]
 Gérez les changements dans les normes AERES et définissez les différentes catégories auxquelles appartiennent les publications de votre équipe.
 ## [[Gérer les bases d'indexation bibliographiques]]
