@@ -11,7 +11,7 @@
 *Directs
 
 <b>Chercheurs</b>
-Le logiciel permet aux chercheurs de publier des articles, de partager des articles non publiés et de consulter la liste des articles publiés. 
+Le logiciel permet aux chercheurs de publier des articles, de partager des articles non publiés et de consulter des rapports d'activité. 
 
 <b>Responsable d'équipe</b>
 
