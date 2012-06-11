@@ -11,17 +11,19 @@
 *Directs
 
 <b>Chercheurs</b>
-Le logiciel permet aux chercheurs de publier des articles, de partager des articles non publiés et de consulter des rapports d'activité. 
+   Le logiciel permet aux chercheurs de publier des articles, de partager des articles non publiés et de consulter des rapports d'activité en fonction des différentes équipes de recherche. 
 
 <b>Responsable d'équipe</b>
+   Le responsable d'équipe, quant à lui peut se servir de l'outil pour rester informé des publications de son équipe en temps réel à l'aide d'un flux RSS par exemple. Il peut également accéder au tableau de bord recensant toutes les statistiques de son équipe sur les cinq dernières années; gérer les catégories de publications de son équipe ainsi que les bases d'indexation bibliographiques. 
 
 *Indirects
 
+   Bien que n'étant pas directement concernés par le logiciel Tiré-à-part, le directeur du système d'information et le service commun de la documentation peuvent être perçus comme des utilisateurs indirects de l'outil. 
 <b>Directeur du système d'information</b>
+   Il pourrait être concerné par les services Webs offerts par le logiciel et lui permettant l'intégration des données avec ses propres applications.    
 
 <b>Le service commun de la documentation</b>
-
-référencement 
+   Ce service est particulièrement concerné par le service d'archive ouverte et de référencement scientifique. 
 
 ## Méthode
 ### Optique qualité
