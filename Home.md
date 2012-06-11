@@ -48,6 +48,10 @@ Accédez aux statistiques des 5 dernières années grâce aux outils d'analyse d
 ## [[Gérer les catégories AERES]]
 Gérez les changements dans les normes AERES et définissez les différentes catégories auxquelles appartiennent les publications de votre équipe.
 ## [[Gérer les bases d'indexation bibliographiques]]
+![NOK](http://ur1.ca/9h7fh "Non implémenté") Ajouter une base 
+
+![NOK](http://ur1.ca/9h7fh "Non implémenté") Supprimer une base d'indexation
+
 Grâce à cet outil vous pouvez gérer votre propre liste d'organismes d'indexation d'articles scientifiques.
 
 # Interopérabilité
