@@ -1,6 +1,6 @@
 # Manuel d'utilisation
 
-Ce manuel a pour but d'expliquer le fonctionnement du logiciel "Tiré-à-part". Il s'adresse aux chercheurs, leur chef d'équipe ainsi qu'au directeur du Système d'information plutôt concerné par la partie interopérabilité.
+Ce manuel a pour but d'expliquer le fonctionnement du logiciel "Tiré-à-part". Il s'adresse aux chercheurs, leurs chefs d'équipe ainsi qu'au directeur du Système d'information plutôt concerné par la partie interopérabilité.
 
 # [[Introduction]]
 
