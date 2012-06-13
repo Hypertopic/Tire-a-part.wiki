@@ -27,18 +27,18 @@ Cet exemple indique :
 Après d'avoir analysé les publications existantes dans Tire-à-part, trois types d'entrées de format BibTex seront appliqués selon l'existence des données. Les champs seront alimentés de la manière suivante:
 
 ### Types d'entrées
-* _inproceedings_ : Un article d'une conférence
-Si le titre de la publication existe, le type "inproceedings" sera utilisé:
+* _inproceedings_ : Un article d'une conférence<br/>
+Si le titre de la publication existe, le type "inproceedings" sera utilisé:<br/>
 Author, Title, Booktitle, Year sont les champs requis; Publisher est optionnel.
 ![exporté comme Inproceedings](https://utt.mybalsamiq.com/projects/tirpart/Bibtex+-+inproceedings.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
-* _book_ : Un livre
-Si l'éditeur de la publication existe, mais  le booktitle(IN) n'existe pas, le type "book" sera utilisé:
+* _book_ : Un livre<br/>
+Si l'éditeur de la publication existe, mais  le booktitle(IN) n'existe pas, le type "book" sera utilisé:<br/>
 Author, Title, Publisher, Year sont les champs requis; Les autres champs optionnels n'auront pas de valeurs.
 ![exporté comme book](https://utt.mybalsamiq.com/projects/tirpart/Bibtex+-+book.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
-* _misc_ : Pour les documents qui ne correspondent à aucune des catégories ci-dessus.
-![exporté comme misc](https://utt.mybalsamiq.com/projects/tirpart/Bibtex+-+misc.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
-Si il n'existe ni le booktitle(IN), ni le publisher(Editeur), le type "misc" sera utilisé:
+* _misc_ : Pour les documents qui ne correspondent à aucune des catégories ci-dessus.<br/>
+Si il n'existe ni le booktitle(IN), ni le publisher(Editeur), le type "misc" sera utilisé:<br/>
 Que les champs author, title et year sont obligatoires
+![exporté comme misc](https://utt.mybalsamiq.com/projects/tirpart/Bibtex+-+misc.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 ### Champs
 * _abstract_ : Résumé de l'article
