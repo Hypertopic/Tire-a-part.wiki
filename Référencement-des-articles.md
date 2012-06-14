@@ -87,4 +87,6 @@ SCREENSHOT_2
 
 ### DRIVER
 
+Considéré comme la plus grande initiative de ce genre , DRIVER est un effort  dont la vision et l'objectif principal est de créer un ensemble cohérent, robuste et flexible, paneuropéen d'infrastructures des dépôts numériques.Le projet Driver, Digital Repository Infrastructure Vision for European Research , a réunit sept universités, la fondation Surf (Pays-Bas), le Consiglio nazionale delle ricerche (Italie) et le CNRS (France) pour construire une infrastructure d’entrepôts ouverts d’articles et résultats de la recherche, ainsi que pour proposer une interface de consultation de ce réseau, offrant des services et des fonctionnalités  sophistiqués pour les chercheurs, les administrateurs et le public en général.
+
 
