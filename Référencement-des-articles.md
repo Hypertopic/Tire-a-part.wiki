@@ -91,5 +91,5 @@ Considéré comme la plus grande initiative de ce genre , DRIVER est un effort  
 
 Driver offre la possibilité d'ajouter un entrepôt.
 
-![Driver screenshot](https://utt.mybalsamiq.com/projects/tirpart/archive+ouvert.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+<center>![Driver screenshot](https://utt.mybalsamiq.com/projects/tirpart/archive+ouvert.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)</center>
 
