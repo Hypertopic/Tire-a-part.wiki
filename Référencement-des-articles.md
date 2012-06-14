@@ -93,3 +93,4 @@ Driver offre la possibilité d'ajouter un entrepôt.
 
 <center>![Driver screenshot](https://utt.mybalsamiq.com/projects/tirpart/archive+ouvert.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)</center>
 
+Après un teste de conformité et la validation de l'inscription par l'administrateur, Tiré-a-part pourra être ajouté en tant qu'entrepôt dans driver. 
