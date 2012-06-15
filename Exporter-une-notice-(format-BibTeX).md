@@ -44,8 +44,6 @@ Que les champs author, title et year sont obligatoires
 * _abstract_ : Résumé de l'article
 * _author_ : Nom(s) puis prénom(s) des auteurs séparés par and. Exemple_ : author = {DO, John and DUPOND, Marc}
 * _booktitle_ : Le titre du livre
-* _editor_ : Le nom de l'éditeur
-* _journal_ : Le journal ou le magazine dans lequel le travail a été publié
 * _publisher_ : Le nom de la maison d'édition
 * _title_ : Le titre du document
 * _type_ : Le type
