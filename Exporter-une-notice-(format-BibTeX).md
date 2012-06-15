@@ -28,7 +28,7 @@ Après d'avoir analysé les publications existantes dans Tire-à-part, trois typ
 
 ### Types d'entrées
 * _inproceedings_ : Un article d'une conférence<br/>
-Si le titre de la publication existe, le type "inproceedings" sera utilisé:<br/>
+Si le champ IN de la publication est renseigné, même si l'éditeur n'existe pas, le type "inproceedings" sera utilisé:<br/>
 Author, Title, Booktitle, Year sont les champs requis; Publisher est optionnel.
 ![exporté comme Inproceedings](https://utt.mybalsamiq.com/projects/tirpart/Bibtex+-+inproceedings.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 * _book_ : Un livre<br/>
