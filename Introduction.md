@@ -21,7 +21,7 @@
    Bien que n'étant pas directement concernés par le logiciel Tiré-à-part, le directeur du système d'information et le service commun de la documentation peuvent être perçus comme des utilisateurs indirects de l'outil. 
 
 <b>Directeur du système d'information</b>
-   Il pourrait être concerné par les services Webs offerts par le logiciel et lui permettant intégrer ces données avec d'autre applications (interopérabilité).    
+   Il pourrait être concerné par les services Webs offerts par le logiciel et lui permettant d'intégrer ces données avec d'autres applications (interopérabilité).    
 
 <b>Le service commun de la documentation</b>
    Ce service est particulièrement concerné par le service d'archive ouverte et de référencement scientifique afin de le mettre à disposition des professeurs, étudiants et thésards. Ce service pourra également être utilisé par d'autres institutions (universités et pôles de recherche) après avoir accéder à la base de données nationale HAL. 
