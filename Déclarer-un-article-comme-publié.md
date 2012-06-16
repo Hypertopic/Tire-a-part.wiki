@@ -25,7 +25,7 @@ Exemple: `France Sciences 55(4), 674-692`
 
 ### Éditeur
 
-Entrez le nom du ou des éditeur(s) de la source où a été publié l'article. Exemple: `Gallimard`.
+Entrez le(s) nom(s) du ou des éditeur(s) de la source où a été publié l'article. Exemple: `Gallimard`.
 Le contrat signé par chercheur est différent pour chaque éditeur. Par exemple:
 * [Springer autorise à avoir une copie](http://www.springer.com/?SGWID=3-102-45-69724-0), à condition qu'elle soit sur site personnel ou institutionnel, que la référence soit complète et qu'on l'accompagne d'un lien vers leur site, 
 * [Certaines revues de Springer] (http://www.springeropen.com/authors/license) sont en open-access,
@@ -42,7 +42,7 @@ Vous devez sélectionner les catégories auxquelles appartient l'article. Pour c
 
 ![Aide à la sélection de catégories](https://utt.mybalsamiq.com/projects/tirpart/Notice+maquette+v3.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
-Sélectionnez la catégorie la plus pertinente parmi les choix proposés, telles, par exemple:
+Sélectionnez la catégorie la plus pertinente parmi les choix proposés, tels, par exemple:
 #### Articles
 Si l'article a été publié dans une revue :
 
