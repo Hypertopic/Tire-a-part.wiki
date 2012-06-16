@@ -3,7 +3,7 @@
 ### Qu'est ce que c'est : Tiré-à-part? 
    Le logiciel Tiré-à-part est un outil de référencement et d'indexation des publications scientifiques. Il permet de visualiser et d'évaluer l'état d'avancement de projets au sein d'une équipe de recherche. Il est principalement destiné aux établissements d'enseignement supérieur possédant des équipes de recherche tout en conservant l'ensemble du patrimoine numérique d'un établissement. 
 
-### Pourquoi avoir développé le logiciel Tiré-à-part plutôt qu'utilisé un progiciel existant? 
+### Pourquoi avoir développé le logiciel Tiré-à-part plutôt que d'utiliser un progiciel existant? 
 
    Dans le souci de constituer une archive institutionnelle par la mise en œuvre d'un outil capable d'utiliser un modèle de données à la fois simple et fiable, le besoin de développer un logiciel tel que Tiré-à-part s'est exprimé tout naturellement. Utiliser un progiciel déjà existant aurait été une tâche lourde et fastidieuse dans la mesure où il aurait fallu le paramétrer afin qu'il corresponde au mieux aux besoins actuels des utilisateurs. Toutefois, l'un des avantages de Tiré-à-part est la facilité d'import et d'export des données. De ce fait, la migration éventuelle vers un progiciel de gestion des publications existant n'en sera que plus facile. 
    Par ailleurs, la majorité des progiciels existants tel que ORI-OAI ne permettent pas de prendre en compte les attentes de tous nos utilisateurs notamment en ce qui concerne la gestion des contrats de partenariat avec des entreprises. Il en existe également qui ne possèdent pas des liens vers des bases de référencement nationales. 
@@ -14,7 +14,7 @@
    Le logiciel permet aux chercheurs de publier des articles, de partager des articles non publiés et de consulter des rapports d'activité en fonction des différentes équipes de recherche. 
 
 <b>Responsable d'équipe</b>
-   Le responsable d'équipe, quant à lui peut se servir de l'outil pour rester informé des publications de son équipe en temps réel à l'aide d'un flux RSS par exemple. Il peut également accéder au tableau de bord recensant toutes les statistiques de son équipe sur les cinq dernières années; gérer les catégories de publications de son équipe ainsi que les bases d'indexation bibliographiques. 
+   Le responsable d'équipe, quant à lui, peut se servir de l'outil pour rester informé des publications de son équipe en temps réel à l'aide d'un flux RSS par exemple. Il peut également accéder au tableau de bord recensant toutes les statistiques de son équipe sur les cinq dernières années, gérer les catégories de publications de son équipe ainsi que les bases d'indexation bibliographiques. 
 
 *Indirects
 
