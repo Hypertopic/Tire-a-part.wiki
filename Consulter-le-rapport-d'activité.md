@@ -14,7 +14,7 @@ Afin de filtrer par auteur ou par équipe de recherche, il suffit de sélectionn
 ![IMAGE_PAGE_ACCUEIL_FILTRE_AUTEUR](https://utt.mybalsamiq.com/projects/tirpart/Template+-+Liste_postLogin_expandedAuthorTeam.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 ## Filtrer par date
-Afin de filtrer par date, il suffit de sélectionner dans la liste prévue à cet effet la valeur sur laquelle on souhaite filtrer. Un clique sur cette valeur rafraîchira automatiquement la liste des références (aucun bouton de validation).
+Afin de filtrer par date, il suffit de sélectionner dans la liste prévue à cet effet la valeur sur laquelle on souhaite filtrer. Un clic sur cette valeur rafraîchira automatiquement la liste des références (aucun bouton de validation).
 
 ![IMAGE_PAGE_ACCUEIL_FILTRE_DATE](https://utt.mybalsamiq.com/projects/tirpart/Template+-+Liste_postLogin_expandedDate.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
