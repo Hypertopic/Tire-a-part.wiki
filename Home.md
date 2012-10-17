@@ -56,7 +56,7 @@ Accédez aux statistiques des 5 dernières années grâce aux outils d'analyse d
 
 ![NOK](http://ur1.ca/9h7fh "Non implémenté") Être référencé par les fédérations d'archives ouvertes
 
-## [[Intégration avec le système d'information existant]]
+## [[Intégration avec le système d'information]]
 
 ![OK](http://ur1.ca/9h7et "Fonctionnel") Accès à la page des publications d'un chercheur
 
