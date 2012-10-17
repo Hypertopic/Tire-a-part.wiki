@@ -24,13 +24,15 @@ Une fois que votre article a été créé, vous souhaitez maintenant le publier 
 ## [[Consulter le rapport d'activité]]
 Vous souhaitez accéder au rapport d'activité de toute votre équipe, ceci est possible grâce au filtre par auteur, type ou date de la liste principale.
 
-
-
 ![OK](http://ur1.ca/9h7et "Fonctionnel") Consulter le rapport d'activité d'un chercheur
 
 ## [[Exporter une notice (format BibTeX)]] 
 
 ![OK](http://ur1.ca/9h7et "Fonctionnel") Exporter une notice (format BibTeX)
+
+## Supprimer une notice
+
+![OK](http://ur1.ca/9h7et "Fonctionnel") Supprimer une notice
 
 # Chef d'équipe et administration de la recherche
 ## [[Rester informé des modifications en temps réel]]
