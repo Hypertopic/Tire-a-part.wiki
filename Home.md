@@ -22,7 +22,7 @@ Une fois que votre article a été créé, vous souhaitez maintenant le publier 
 ![OK](http://ur1.ca/9h7et "Fonctionnel") Modifier une notice
 
 ## [[Consulter le rapport d'activité]]
-Vous souhaitez accéder au rapport d'activité de toute votre équipe, ceci est possible grâce au filtre par auteur, type ou date de la liste principale.
+Vous devez remettre votre rapport d'activité pour une période déterminée.
 
 ![OK](http://ur1.ca/9h7et "Fonctionnel") Consulter le rapport d'activité d'un chercheur
 
