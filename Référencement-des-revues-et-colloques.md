@@ -15,6 +15,8 @@ Informatique
 * [DBLP](http://dblp.uni-trier.de)
 * [ACM](http://dl.acm.org/dl.cfm) – Association for Computing Machinery
 
+Attention, l'ACM ne présente l'ensemble des résultats que lorsque l'on se connecte de l' **extérieur** (!?!) de l'UTT.
+
 Sciences de l'homme et de la société
 ------------------------------------
 
