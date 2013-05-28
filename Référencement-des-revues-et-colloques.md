@@ -20,5 +20,5 @@ Attention, l'ACM ne présente l'ensemble des résultats que lorsque l'on se conn
 Sciences de l'homme et de la société
 ------------------------------------
 
-* [AERES](http://www.aeres-evaluation.fr/Publications/Methodologie-de-l-evaluation/Listes-de-revues-SHS-sciences-humaines-et-sociales) – Listes de revues en SHS reconnues par l'AERES
+* [AERES](http://www.aeres-evaluation.fr/Publications/Methodologie-de-l-evaluation/Listes-de-revues-SHS-sciences-humaines-et-sociales) – Listes de revues en SHS reconnues par l'Agence d'évaluation de la Recherche
 * [Francis (INIST)](http://ovidsp.ovid.com/ovidweb.cgi?T=JS&MODE=ovid&PAGE=main&NEWS=n&DBC=y)
