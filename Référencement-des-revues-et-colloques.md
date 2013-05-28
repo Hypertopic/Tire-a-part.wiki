@@ -12,7 +12,7 @@ Sciences et technologies
 Informatique
 ------------
 
-* [DBLP](http://dblp.uni-trier.de)
+* [DBLP](http://dblp.uni-trier.de) – Computer science bibliography
 * [ACM](http://dl.acm.org/dl.cfm) – Association for Computing Machinery
 
 Attention, l'ACM ne présente l'ensemble des résultats que lorsque l'on se connecte de l' **extérieur** (!?!) de l'UTT.
@@ -20,5 +20,5 @@ Attention, l'ACM ne présente l'ensemble des résultats que lorsque l'on se conn
 Sciences de l'homme et de la société
 ------------------------------------
 
-* [AERES](http://www.aeres-evaluation.fr/Publications/Methodologie-de-l-evaluation/Listes-de-revues-SHS-sciences-humaines-et-sociales)
+* [AERES](http://www.aeres-evaluation.fr/Publications/Methodologie-de-l-evaluation/Listes-de-revues-SHS-sciences-humaines-et-sociales) – Listes de revues en SHS reconnues par l'AERES
 * [Francis (INIST)](http://ovidsp.ovid.com/ovidweb.cgi?T=JS&MODE=ovid&PAGE=main&NEWS=n&DBC=y)
