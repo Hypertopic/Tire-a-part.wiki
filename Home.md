@@ -8,66 +8,66 @@ Ce manuel a pour but d'expliquer le fonctionnement du logiciel "Tiré-à-part". 
 ## [[Déposer un article pour le partager]]
 Vous souhaitez créer une nouvelle publication à partager avec vos collègues ou votre chef d'équipe, vous commencez donc par la saisir sur "tiré-à-part".
 
-![OK](http://ur1.ca/9h7et "Fonctionnel") Créer une notice
+![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Créer une notice
 
-![OK](http://ur1.ca/9h7et "Fonctionnel") Déposer un tiré à part
+![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Déposer un tiré à part
 
-![OK](http://ur1.ca/9h7et "Fonctionnel") Référencer une notice
+![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Référencer une notice
 
 ## [[Déclarer un article comme publié]]
 Une fois que votre article a été créé, vous souhaitez maintenant le publier afin d'en faire part à l'ensemble de votre équipe et le référencer sur le Web. Vous allez donc procéder à la publication afin que ce dernier apparaisse dans le rapport d'activité.
 
-![NOK](http://ur1.ca/9h7fh "Non implémenté") Consulter les notices de ses articles inédits
+![NOK](https://github.com/benel/Tire-a-part/wiki/images/todo.png "Non implémenté") Consulter les notices de ses articles inédits
 
-![OK](http://ur1.ca/9h7et "Fonctionnel") Modifier une notice
+![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Modifier une notice
 
 ## [[Consulter le rapport d'activité]]
 Vous devez remettre votre rapport d'activité pour une période déterminée.
 
-![OK](http://ur1.ca/9h7et "Fonctionnel") Consulter le rapport d'activité d'un chercheur
+![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Consulter le rapport d'activité d'un chercheur
 
 ## [[Exporter une notice (format BibTeX)]] 
 
-![OK](http://ur1.ca/9h7et "Fonctionnel") Exporter une notice (format BibTeX)
+![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Exporter une notice (format BibTeX)
 
 ## Supprimer une notice
 
-![OK](http://ur1.ca/9h7et "Fonctionnel") Supprimer une notice
+![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Supprimer une notice
 
 # Chef d'équipe et administration de la recherche
 ## [[Rester informé des modifications en temps réel]]
 Vous pouvez vérifier l'avancée des publications de votre équipe à n'importe quel moment grâce au flux RSS.
 
-![OK](http://ur1.ca/9h7et "Fonctionnel") Consulter le rapport d'activité de l'établissement
+![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Consulter le rapport d'activité de l'établissement
 
-![NOK](http://ur1.ca/9h7fh "Non implémenté") Consulter le rapport d'activité d'une équipe de recherche
+![NOK](https://github.com/benel/Tire-a-part/wiki/images/todo.png "Non implémenté") Consulter le rapport d'activité d'une équipe de recherche
 
-![NOK](http://ur1.ca/9h7fh "Non implémenté") Rester informé des modifications en temps réel
+![NOK](https://github.com/benel/Tire-a-part/wiki/images/todo.png "Non implémenté") Rester informé des modifications en temps réel
 
 ## [[Accéder au tableau de bord détaillé de l'équipe]]
 Accédez aux statistiques des 5 dernières années grâce aux outils d'analyse de Tiré-à-Part.
 
-![OK](http://ur1.ca/9h7et "Fonctionnel") Exporter le rapport d'activité (format CSV)
+![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Exporter le rapport d'activité (format CSV)
 
-![NOK](http://ur1.ca/9h7fh "Non implémenté") Consulter les statistiques sous forme de graphiques
+![NOK](https://github.com/benel/Tire-a-part/wiki/images/todo.png "Non implémenté") Consulter les statistiques sous forme de graphiques
 
 # Direction du système d'information
 ## [[Référencement des articles]]
 
-![OK](http://ur1.ca/9h7et "Fonctionnel") Être référencé par Google Scholar
+![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Être référencé par Google Scholar
 
-![NOK](http://ur1.ca/9h7fh "Non implémenté") Être référencé par les fédérations d'archives ouvertes
+![NOK](https://github.com/benel/Tire-a-part/wiki/images/todo.png "Non implémenté") Être référencé par les fédérations d'archives ouvertes
 
 ## [[Intégration avec le système d'information]]
 
-![OK](http://ur1.ca/9h7et "Fonctionnel") Accès à la page des publications d'un chercheur
+![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Accès à la page des publications d'un chercheur
 
-![NOK](http://ur1.ca/9h7fh "Non implémenté") Accès à la page des publications d'un laboratoire
+![NOK](https://github.com/benel/Tire-a-part/wiki/images/todo.png "Non implémenté") Accès à la page des publications d'un laboratoire
 
-![OK](http://ur1.ca/9h7et "Fonctionnel") Authentification LDAP des chercheurs de l'établissement
+![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Authentification LDAP des chercheurs de l'établissement
 
-![OK](http://ur1.ca/9h7et "Fonctionnel") Service Web de consultation des données brutes
+![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Service Web de consultation des données brutes
 
-![NOK](http://ur1.ca/9h7fh "Non implémenté") Lien entre les noms des auteurs et les identifiants des chercheurs de l'établissement
+![NOK](https://github.com/benel/Tire-a-part/wiki/images/todo.png "Non implémenté") Lien entre les noms des auteurs et les identifiants des chercheurs de l'établissement
 
-![NOK](http://ur1.ca/9h7fh "Non implémenté") Synchronisation de la liste des chercheurs de l'établissement
+![NOK](https://github.com/benel/Tire-a-part/wiki/images/todo.png "Non implémenté") Synchronisation de la liste des chercheurs de l'établissement
