@@ -40,7 +40,7 @@ Vous pouvez vérifier l'avancée des publications de votre équipe à n'importe 
 
 ![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Consulter le rapport d'activité de l'établissement
 
-![NOK](https://github.com/benel/Tire-a-part/wiki/images/todo.png "Non implémenté") Consulter le rapport d'activité d'une équipe de recherche
+![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Consulter le rapport d'activité d'une équipe de recherche
 
 ![NOK](https://github.com/benel/Tire-a-part/wiki/images/todo.png "Non implémenté") Rester informé des modifications en temps réel
 
@@ -62,7 +62,7 @@ Accédez aux statistiques des 5 dernières années grâce aux outils d'analyse d
 
 ![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Accès à la page des publications d'un chercheur
 
-![NOK](https://github.com/benel/Tire-a-part/wiki/images/todo.png "Non implémenté") Accès à la page des publications d'un laboratoire
+![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Accès à la page des publications d'une équipe
 
 ![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Authentification LDAP des chercheurs de l'établissement
 
