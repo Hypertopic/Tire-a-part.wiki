@@ -10,6 +10,8 @@ Depuis la page affichant une notice, il est possible de l'exporter au format ![B
 
 Il est possible d'exporter une sélection d'articles au format BibTeX. Une fois que l'utilisateur a filtré sa recherche grâce aux menus déroulants situés en haut de l'écran, il peut sélectionner tout ou partie des articles affichés. C'est cette sélection d'articles qui sera exportée en cliquant sur le bouton "Exporter la sélection au format BibTeX".
 
+Cet export peut être utilisé dans des gestionnaires de publications BibTeX tels que JabRef (Windows/Mac) ou BibDesk (Mac).
+
 ## Exemple de fichier obtenu
 ```tex
 @book{lessismore,
@@ -28,7 +30,7 @@ Cet exemple indique :
 * qu'il a été édité chez New Society Publishers en 2009.
 
 ## Solutions
-Après d'avoir analysé les publications existantes dans Tire-à-part, trois types d'entrées de format BibTex seront appliqués selon l'existence des données. Les champs seront alimentés de la manière suivante:
+Après avoir analysé les publications existantes dans Tire-à-part, trois types d'entrées de format BibTex seront appliquées selon l'existence des données. Les champs seront alimentés de la manière suivante:
 
 ### Types d'entrées
 * _inproceedings_ : Un article d'une conférence<br/>
