@@ -28,29 +28,3 @@ Cet exemple indique :
 * que son titre est Less is More,
 * que ses auteurs sont C. Andrews and W. Urbanska,
 * qu'il a été édité chez New Society Publishers en 2009.
-
-## Solutions
-Après avoir analysé les publications existantes dans Tire-à-part, trois types d'entrées de format BibTex seront appliquées selon l'existence des données. Les champs seront alimentés de la manière suivante:
-
-### Types d'entrées
-* _inproceedings_ : Un article d'une conférence<br/>
-Si le champ IN de la publication est renseigné, même si l'éditeur n'existe pas, le type "inproceedings" sera utilisé:<br/>
-Author, Title, Booktitle, Year sont les champs requis; Publisher est optionnel.
-![exporté comme Inproceedings](https://utt.mybalsamiq.com/projects/tirpart/Bibtex+-+inproceedings.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
-* _book_ : Un livre<br/>
-Si l'éditeur de la publication existe, mais  le booktitle(IN) n'existe pas, le type "book" sera utilisé:<br/>
-Author, Title, Publisher, Year sont les champs requis; Les autres champs optionnels n'auront pas de valeurs.
-![exporté comme book](https://utt.mybalsamiq.com/projects/tirpart/Bibtex+-+book.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
-* _misc_ : Pour les documents qui ne correspondent à aucune des catégories ci-dessus.<br/>
-Si il n'existe ni le booktitle(IN), ni le publisher(Editeur), le type "misc" sera utilisé:<br/>
-Que les champs author, title et year sont obligatoires
-![exporté comme misc](https://utt.mybalsamiq.com/projects/tirpart/Bibtex+-+misc.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
-
-### Champs
-* _abstract_ : Résumé de l'article
-* _author_ : Nom(s) puis prénom(s) des auteurs séparés par and. Exemple_ : author = {DO, John and DUPOND, Marc}
-* _booktitle_ : Le titre du livre
-* _publisher_ : Le nom de la maison d'édition
-* _title_ : Le titre du document
-* _type_ : Le type
-* _year_ : L'année de publication (ou de création s'il n'a pas été publié)
