@@ -6,9 +6,9 @@ En ayant cette possibilité d'exportation, on permettra la ré-utilisabilité de
 
 Depuis la page affichant une notice, il est possible de l'exporter au format ![BibTeX](http://upload.wikimedia.org/wikipedia/en/math/3/e/1/3e17fc2dfa41bf5be2b8a86a4e0bd0f7.png).
 
-![export au format bibtex](https://cloud.githubusercontent.com/assets/2843216/2799603/a7f7ea7a-cc62-11e3-8968-68a45f21d18d.jpeg)
+![export au format bibtex](https://utt.mybalsamiq.com/projects/tirpart/Export%20multiple%20au%20format%20BibTeX.jpeg)
 
-Il est possible d'exporter une sélection d'articles au format BibTeX. Une fois que l'utilisateur a filtré sa recherche grâce aux menus déroulants situés en haut de l'écran, il peut sélectionner tout ou partie des articles affichés. C'est cette sélection d'articles qui sera exportée en cliquant sur le bouton "Exporter la sélection au format BibTeX".
+Il est possible d'exporter une sélection d'articles au format BibTeX grâce aux filtres situés en haut de l'écran. Tous les articles présents à l'écran seront alors exportés en cliquant sur le bouton "Exporter...".
 
 Cet export peut être utilisé dans des gestionnaires de publications BibTeX tels que JabRef (Windows/Mac) ou BibDesk (Mac).
 
