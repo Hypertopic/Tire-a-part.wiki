@@ -48,7 +48,7 @@ Vous pouvez vérifier l'avancée des publications de votre équipe à n'importe 
 
 ![NOK](https://github.com/benel/Tire-a-part/wiki/images/todo.png "Non implémenté") Rester informé des modifications en temps réel
 
-## [[Accéder au tableau de bord détaillé d'un équipe ou d'un auteur]]
+## [[Accéder au tableau de bord détaillé d'une équipe ou d'un auteur]]
 Visualiser l'activité d'un auteur ou d'une équipe sur une période choisie
 
 ![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Exporter le rapport d'activité (format .csv)
