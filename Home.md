@@ -48,12 +48,12 @@ Vous pouvez vérifier l'avancée des publications de votre équipe à n'importe 
 
 ![NOK](https://github.com/benel/Tire-a-part/wiki/images/todo.png "Non implémenté") Rester informé des modifications en temps réel
 
-## [[Accéder au tableau de bord détaillé d'un équipe ou d'un auteur]]
-Visualiser l'activité d'un auteur ou d'une équipe sur une période choisie
+## [[Accéder au tableau de bord détaillé de l'équipe]]
+Accédez aux statistiques des 5 dernières années grâce aux outils d'analyse de Tiré-à-Part.
 
-![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Exporter le rapport d'activité (format .csv)
+![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Exporter le rapport d'activité (format CSV)
 
-![NOK](https://github.com/benel/Tire-a-part/wiki/images/todo.png "Non implémenté") Représenter les données exportées sous forme de graphique
+![NOK](https://github.com/benel/Tire-a-part/wiki/images/todo.png "Non implémenté") Consulter les statistiques sous forme de graphiques
 
 # Direction du système d'information
 ## [[Référencement des articles]]
