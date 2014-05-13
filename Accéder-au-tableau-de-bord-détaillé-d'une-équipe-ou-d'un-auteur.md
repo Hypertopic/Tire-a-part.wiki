@@ -7,7 +7,7 @@ Chaque utilisateur peut exporter le rapport d'activité d'une équipe ou d'un au
 2. choisir la date à partir de laquelle il souhaite que le rapport commence. (RQ: Le rapport couvre une période allant de cette date à la date de l'exportation)
 3. cliquer sur le bouton "Compter" situé au bas de la page dans le menu 
 
-![Bouton d'export]()
+![Bouton d'export](https://utt.mybalsamiq.com/mockups/234397.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 Il obtiendra alors un fichier au format **.csv** intitulé *Export_Tire-a-part_XXXX_since_YYYY-.csv* où XXXX est égal au nom de l'équipe/auteur et YYYY à l'année à partir de laquelle le rapport est établi.
 
