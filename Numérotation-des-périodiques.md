@@ -2,7 +2,7 @@ Un article de revue est habituellement numéroté selon :
 - un premier niveau correspondant au nombre d'année de la revue,
 - un second (facultatif) correspondant au rang de la parution dans l'année (ou parfois depuis l'origine).
 
-Les termes exacts en français devraient être (cf. [norme  ISO 690](http://revues.refer.org/telechargement/fiche-bibliographie.pdf), section 2.1.5) : 
+Les termes exacts en français devraient être (cf. [VF de la norme  ISO 690](http://revues.refer.org/telechargement/fiche-bibliographie.pdf), section 2.1.5) : 
 - "numéro d'édition" pour le premier,
 - "fascicule" (voire "volume") pour le second.
 
