@@ -5,7 +5,7 @@ Le tableau de bord permet non seulement aux chefs d'équipes de connaître le tr
 Chaque utilisateur peut exporter le rapport d'activité d'une équipe ou d'un auteur. Pour cela il lui suffit de : 
 1. choisir l'équipe/l'auteur, 
 2. choisir la date à partir de laquelle il souhaite que le rapport commence. (RQ: Le rapport couvre une période allant de cette date à la date de l'exportation)
-3. cliquer sur le bouton "Compter" 
+3. cliquer sur le bouton "Compter" situé au bas de la page dans le menu 
 
 ![Bouton d'export](https://utt.mybalsamiq.com/mockups/234397.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
