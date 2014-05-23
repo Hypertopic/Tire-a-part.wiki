@@ -1,15 +1,6 @@
-Le chef de projet veut s’assurer de la qualité des notices en vérifiant plusieurs points: les doublons possibles, les problèmes de saisie (souvent liés aux noms d’auteurs) et le référencement (est-ce que l’article est répertorié ou non); 
+Le chef d'équipe a la possibilité de vérifier la qualité des notices
 
-Les vues proposées par l'application sont les suivantes:
-
-* vue par titre d'article (par défaut)
-* vue par auteur
-* vue des articles non rattachés à une équipe de recherche
-* vue par type d'article
-
-Scénario :
-
-1. Le chef d'équipe peut accéder à la fonctionnalité de vérification de la qualité des notes. Pour cela, il peut sur le bouton "Vérifier les auteurs" pour afficher la liste des notices regroupées par auteur ou cliquer sur "Vérifier les titres" pour afficher la liste triée des titres des articles.
+1. Pour cela, il peut sur le bouton "Vérifier les auteurs" pour afficher la liste des notices regroupées par auteur ou cliquer sur "Vérifier les titres" pour afficher la liste triée des titres des articles.
 Remarque 1: Seuls les chefs d'équipe peuvent effectuer cette vérification.
 Remarque 2: Les critères initiaux de la recherche ("publications de " et "depuis") seront pris en compte pour la suite.
 
