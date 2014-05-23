@@ -6,7 +6,7 @@ Au lieu de se renseigner sur les chercheurs pour connaître leur situation, le c
 Pour rester informé de tout ajout, modification ou suppression d'un article, l'utilisateur peut s'abonner au flux Atom (en cliquant sur l’icône à droite de la barre d'adresse).
 Vous pouvez filtrer les articles par équipe ou par chercheur, le flux Atom de la page dépendra alors de ce filtre.
 
-![Filtrage du flux Atom](https://utt.mybalsamiq.com/mockups/202466.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+![Filtrage du flux Atom](https://utt.mybalsamiq.com/mockups/202466.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab&foo)
 
 Ce flux Atom peut ensuite être lu directement dans votre navigateur comme sur la capture d'écran ci-dessous.
 
