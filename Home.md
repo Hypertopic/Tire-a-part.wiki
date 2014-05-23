@@ -34,6 +34,10 @@ Vous devez remettre votre rapport d'activité pour une période déterminée.
 
 ![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Exporter une notice (format BibTeX)
 
+## [[Vérifier de la qualité des notices]] 
+
+![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Vérifier de la qualité des notices
+
 ## Supprimer une notice
 
 ![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Supprimer une notice
