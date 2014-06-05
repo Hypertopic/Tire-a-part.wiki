@@ -17,7 +17,7 @@ Pour retourner sur la page d'accueil il doit cliquer sur le bouton "Quitter la v
 
 3. S'il clique sur le lien d'une notice, il peut visualiser le contenu de la notice sélectionnée et peut la modifier en cliquant sur le bouton "Modifier" en bas à gauche de la page.
 
-![Vérification de la qualité des notices - Contenu notice](https://utt.mybalsamiq.com/mockups/1887768.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+![Vérification de la qualité des notices - Contenu notice](https://utt.mybalsamiq.com/mockups/1935784.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
 3. Enfin, s'il clique sur le bouton "Modifier", il est redirigé vers une page lui proposant de modifier les informations de la notice. Il peut les enregistrer en cliquant sur le bouton "Enregistrer" en bas de la page. Il peut également supprimer la notice en cliquant sur le bouton "Supprimer" ou annuler l'action en cliquant sur le bouton "Annuler". 
 
