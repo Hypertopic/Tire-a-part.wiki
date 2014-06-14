@@ -1,5 +1,3 @@
-Scénario :
-
 Un utilisateur peut accéder à la fonctionnalité de vérification de la qualité des notices lui permettant de détecter les doublons et les noms d'auteurs mal orthographiés. 
 
 Il peut accéder aux fonction de détection des doublons et des noms d'auteurs mal orthographiés en cliquant respectivement sur les boutons "Vérifier les auteurs" et  "Vérifier les doublons" en bas à gauche de la page. 
