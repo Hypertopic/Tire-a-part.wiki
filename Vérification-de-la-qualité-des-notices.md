@@ -8,7 +8,7 @@ Il peut accéder aux fonction de détection des doublons et des noms d'auteurs m
 
 S'il clique sur le bouton "Vérifier les auteurs", il est redirigé vers un nouvel onglet présentant un tableau contenant la liste des auteurs triée par ordre alphabétique et le nombre d'articles associés à chaque auteur. 
 
-![Vérification de la qualité des notices - tri par auteur](https://utt.mybalsamiq.com/mockups/1889013.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab&a=b)
+![Vérification de la qualité des notices - tri par auteur](https://utt.mybalsamiq.com/mockups/1889013.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab&a=d)
 
 Sur chaque ligne du tableau, le nombre d'articles d'un auteur est un lien qui redirige vers un nouvel onglet contenant les publications de l'auteur.
 
