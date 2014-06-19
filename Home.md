@@ -40,7 +40,7 @@ Vous devez remettre votre rapport d'activité pour une période déterminée.
 
 ## [[Ajout et suppression de pièce jointe]] 
 
-![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Vérification de la qualité des notices
+![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Ajout et suppression de pièce jointe
 
 ## Supprimer une notice
 
