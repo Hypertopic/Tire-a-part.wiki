@@ -1,5 +1,5 @@
 ## Enjeux
-L'Ajout et Suppression de pièce jointe permet aux chercheurs de manager (ajouter et supprimer) leurs pièces jointe 
+L'Ajout et suppression de pièce jointe permet aux chercheurs de manager (ajouter et supprimer) leurs pièces jointe 
 
 ## Utilisation
 
