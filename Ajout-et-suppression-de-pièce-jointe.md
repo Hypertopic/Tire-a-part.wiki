@@ -13,4 +13,4 @@
 
 
 ## Test de recette
-https://github.com/shangguokan/Tire-a-part/commit/c8af6091bf5072e17a67a5535ca0cb14fbfbefcd
+https://github.com/benel/Tire-a-part/pull/147/files
