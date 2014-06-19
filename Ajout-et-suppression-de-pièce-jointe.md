@@ -1,2 +1,2 @@
-# Ajout et suppression de pièce jointe
-![](https://utt.mybalsamiq.com/projects/tirpart/Notice%20avec%20ajout%20de%20pi%C3%A8ce%20jointe.jpeg?version=6&etag=9r42KfQsRoKDD9XVcLv1DEkgOJvtFHf8)
+## Ajout et suppression de pièce jointe
+![](https://utt.mybalsamiq.com/mockups/1787411.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
