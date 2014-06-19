@@ -1,5 +1,5 @@
 ## Enjeux
-dgf
+L'Ajout et Suppression de pièce jointe permet aux chercheurs de manager (ajouter et supprimer) leurs pièces jointe 
 
 ## Utilisation
 
