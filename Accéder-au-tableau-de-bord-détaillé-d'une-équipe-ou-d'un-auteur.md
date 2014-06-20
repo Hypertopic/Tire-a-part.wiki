@@ -1,7 +1,7 @@
 ## Enjeux
 Le tableau de bord permet non seulement aux chefs d'équipes de connaître le travail des chercheurs à un moment donné, en comparant la production avec les périodes précédents, il leur permet également d'analyser le développement de leur équipe et trouver des problèmes potentiels (exemple: peu de saisies). Le fait que les données de ce tableau soient au format csv permet de retraiter les données de différentes façon (directement dans Excel, le repasser en xml ou json etc.)
 
-Le tableau de bord permettra notamment d'aider les chefs d'équipes à remplir le rapport d'activité annuel de leur équipe.
+Le tableau de bord permettra notamment aux chefs d'équipes de remplir le rapport d'activité annuel de leur équipe.
 
 ## Exporter le rapport d'activité d'une équipe / d'un auteur sur une période donnée
 Chaque utilisateur peut exporter le rapport d'activité d'une équipe ou d'un auteur. Pour cela il lui suffit de : 
