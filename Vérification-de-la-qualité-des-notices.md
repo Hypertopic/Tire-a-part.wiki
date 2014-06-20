@@ -36,10 +36,14 @@ Chaque titre de notice possède un lien vers sa fiche descriptive où l'utilisat
 
 ![](https://utt.mybalsamiq.com/mockups/1938143.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab&foo=bar)
 
-Si une modification s'avère nécessaire, la page d'édition s'ouvre dans un nouvel onglet avec un formulaire pour éditer la notice. Il suffit ensuite de cliquer sur le bouton "Enregistrer" en bas à gauche de la page. La suppression est également disponible en cliquant sur le bouton "Supprimer".
+Si une modification s'avère nécessaire, la page d'édition s'ouvre dans un nouvel onglet avec un formulaire pour éditer la notice. Dans ce cas présent, nous souhaitons supprimer cette notice en double. Pour cela, il suffit de cliquer sur le bouton "Supprimer".
 
 ![](https://utt.mybalsamiq.com/mockups/1938160.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab&foo=bar)
 
-Une fois la modification effectuée, l'utilisateur est renvoyé vers la page de description de la notice. Il peut alors fermer l'onglet et revenir au tableau d'aide à la détection des doublons de notices.
+Une boîte de dialogue s'ouvre alors, pour confirmer l'action de suppression.
 
-![](https://utt.mybalsamiq.com/mockups/1963695.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+![](https://utt.mybalsamiq.com/mockups/1984815.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
+
+Une fois la suppression/modificqtion effectuée, l'utilisateur est renvoyé vers la page de description de la notice. Il peut alors fermer l'onglet et revenir au tableau d'aide à la détection des doublons de notices.
+
+![](https://utt.mybalsamiq.com/mockups/1984822.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
