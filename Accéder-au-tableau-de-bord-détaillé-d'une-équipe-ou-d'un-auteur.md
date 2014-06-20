@@ -1,5 +1,7 @@
 ## Enjeux
-Le tableau de bord permet non seulement aux chefs d'équipes de connaître le travail des chercheurs à un moment donné, en comparant la production avec les périodes précédents, il leur permet également d'analyser le développement de son équipe et trouver des problèmes potentiels (exemple: peu de saisies).
+Le tableau de bord permet non seulement aux chefs d'équipes de connaître le travail des chercheurs à un moment donné, en comparant la production avec les périodes précédents, il leur permet également d'analyser le développement de leur équipe et trouver des problèmes potentiels (exemple: peu de saisies). Le fait que les données de ce tableau soient au format csv permet de retraiter les données de différentes façon (directement dans Excel, le repasser en xml ou json etc.)
+
+Le tableau de bord permettra notamment d'aider les chefs d'équipes à remplir le rapport d'activité annuel de leur équipe.
 
 ## Exporter le rapport d'activité d'une équipe / d'un auteur sur une période donnée
 Chaque utilisateur peut exporter le rapport d'activité d'une équipe ou d'un auteur. Pour cela il lui suffit de : 
@@ -17,6 +19,8 @@ Chaque utilisateur peut exporter le rapport d'activité d'une équipe ou d'un au
 Il obtiendra alors un fichier au format **.csv** intitulé *Export_Tire-a-part_XXXX_since_YYYY-.csv* où XXXX est égal au nom de l'équipe/auteur et YYYY à l'année à partir de laquelle le rapport est établi.
 
 RQ: Le .csv à l'avantage d'être traitable par différents logiciels ou langages de développement.
+
+Dans ce fichier .csv on retrouve les années en ordonnées et le type de publication en abscisse.
 
 ![Bouton d'export](https://utt.mybalsamiq.com/mockups/1787323.png?key=a07716511d1750119ecb2465bfb782b7d06c28ab)
 
