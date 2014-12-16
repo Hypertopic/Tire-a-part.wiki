@@ -24,7 +24,7 @@ Cela dépend du contrat signé avec l'éditeur :
 - [autre éditeur (international)](http://www.sherpa.ac.uk/romeo/browse.php),
 - [autre éditeur (français)](http://heloise.ccsd.cnrs.fr/search/searchpublisher/). 
 
-Suis-je obligé de diffuser le contenu de mon article
+Suis-je obligé de diffuser le contenu de mon article ?
 ---
 
 Cela dépend du programme qui finance votre recherche : 
