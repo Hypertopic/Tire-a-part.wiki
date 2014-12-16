@@ -6,31 +6,23 @@ Puis-je diffuser le contenu de mon article ?
 ---
 
 Cela dépend du contrat signé avec l'éditeur : 
-- American Computing Machinery,
-- American Chemical Society,
-- American Physical Society,
-- Cépaduès,
-- EDP Sciences,
-- Ellipses,
-- Elsevier,
-- EURASIP
-- Eyrolles,
-- Hermes,
-- IEEE,
-- IGI Global,
-- Inderscience,
-- ION,
-- IOP,
-- IOS,
-- L'Harmattan,
-- Lavoisier,
-- Optical Society of America,
+- [American Computing Machinery](http://www.sherpa.ac.uk/romeo/search.php?id=21),
+- /!\ [American Chemical Society](http://www.sherpa.ac.uk/romeo/search.php?id=4),
+- [American Physical Society](http://www.sherpa.ac.uk/romeo/search.php?id=10),
+- [EDP Sciences](http://heloise.ccsd.cnrs.fr/search/listreviews/publisherid/1),
+- [Elsevier](http://www.sherpa.ac.uk/romeo/search.php?id=30),
+- [IEEE](http://www.sherpa.ac.uk/romeo/search.php?id=38),
+- /!\ [IGI Global](http://www.sherpa.ac.uk/romeo/search.php?id=455),
+- [Inderscience](http://www.sherpa.ac.uk/romeo/search.php?id=148),
+- [IOS Press](http://www.sherpa.ac.uk/romeo/search.php?id=44),
+- [Lavoisier](http://heloise.ccsd.cnrs.fr/search/listreviews/publisherid/15) (Hermes Science Publications),
+- [Optical Society of America](http://www.sherpa.ac.uk/romeo/search.php?id=108),
 - ScienceDirect
 - Springer
 - Taylor & Francis
 - Trans Tech,
 - Wiley,
-- [autre éditeur (international)](http://www.sherpa.ac.uk/romeo/browse.php?la=en&fIDnum=|&mode=advanced),
+- [autre éditeur (international)](http://www.sherpa.ac.uk/romeo/browse.php),
 - [autre éditeur (français)](http://heloise.ccsd.cnrs.fr/search/searchpublisher/). 
 
 Suis-je obligé de diffuser le contenu de mon article
@@ -40,4 +32,3 @@ Cela dépend du programme qui finance votre recherche :
 - ANR,
 - Europe,
 - [autre financeur].
-
