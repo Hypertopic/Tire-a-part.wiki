@@ -1,8 +1,8 @@
-Vous pouvez associer à la notice de votre article le contenu de l'article lui-même (de préférence en PDF).
+Vous avez la possibilité d'associer à la notice de votre article le contenu de l'article lui-même (de préférence en PDF).
 
 Cela s'inscrit dans la tradition des "tirés à part" de l'article, fournis gracieusement par l'éditeur à l'auteur pour être distribués aux collègues.
 
-Puis-je diffuser le contenu de mon article ?
+Ai-je le droit de diffuser le contenu de mon article ?
 ---
 
 Cela dépend du contrat signé avec l'éditeur : 
