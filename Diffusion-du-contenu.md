@@ -17,11 +17,10 @@ Cela dépend du contrat signé avec l'éditeur :
 - [IOS Press](http://www.sherpa.ac.uk/romeo/search.php?id=44),
 - [Lavoisier](http://heloise.ccsd.cnrs.fr/search/listreviews/publisherid/15) (Hermes Science Publications),
 - [Optical Society of America](http://www.sherpa.ac.uk/romeo/search.php?id=108),
-- ScienceDirect
-- Springer
-- Taylor & Francis
-- Trans Tech,
-- Wiley,
+- [Springer Verlag](http://www.sherpa.ac.uk/romeo/search.php?id=74),
+- [Taylor & Francis](http://www.sherpa.ac.uk/romeo/search.php?id=76),
+- [Trans Tech Publications](http://www.sherpa.ac.uk/romeo/search.php?id=303),
+- [Wiley](http://www.sherpa.ac.uk/romeo/search.php?id=580),
 - [autre éditeur (international)](http://www.sherpa.ac.uk/romeo/browse.php),
 - [autre éditeur (français)](http://heloise.ccsd.cnrs.fr/search/searchpublisher/). 
 
