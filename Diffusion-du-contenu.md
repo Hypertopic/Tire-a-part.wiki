@@ -28,6 +28,6 @@ Suis-je obligé de diffuser le contenu de mon article
 ---
 
 Cela dépend du programme qui finance votre recherche : 
-- ANR,
-- Europe,
-- [autre financeur].
+- [ANR](http://www.sherpa.ac.uk/juliet/index.php?fPersistentID=30),
+- [Commission Européenne](http://www.sherpa.ac.uk/juliet/index.php?fPersistentID=224),
+- [autre financeur](http://www.sherpa.ac.uk/juliet/index.php?page=browse).
