@@ -28,10 +28,12 @@ Vous devez remettre votre rapport d'activité pour une période déterminée.
 
 ## [[Import multiples (format BibTeX)]]
 Vous voulez renseigner la bibliographie de plusieurs articles en même temps sous forme de notice au format BibTex
+
 ![NOK](https://github.com/benel/Tire-a-part/wiki/images/todo.png "Non implémenté") Import en masse de notices au format BibTeX
 
 ## [[Exporter une notice (format BibTeX)]] 
 Vous voulez récupérer un fichier contenant les références des articles au format Bibtex.
+
 ![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Exporter une notice (format BibTeX)
 
 ## [[Vérification de la qualité des notices]] 
