@@ -1,7 +1,7 @@
-##Enjeux
+## Enjeux
 Si l'ancien outil était très peu conçu pour les chercheurs, notre outil permet de déposer un article dans l'optique d'y avoir ensuite accès et de pouvoir le partager grâce à une URL permanente. Ceci apporte au chercheur une réelle visibilité pour ses articles et un moyen simple de les partager.
 
-##Utilisation
+## Utilisation
 Connectez-vous à votre espace personnel et cliquez sur "Créer un nouvel article".
 
 Vous arrivez sur la page suivante :
@@ -54,3 +54,5 @@ Lors de la création ou la modification d'une notice, vous pouvez sélectionner 
 ![Bouton permettant de consulter les droits de diffusion des éditeurs.](https://utt.mybalsamiq.com/mockups/5710723.png?key=f9ac1d7bfbd43ad56a326f40533aa0d9c3222381)
 
 En cliquant sur ce bouton, vous serez redirigé vers le site de l'éditeur où vous pourrez voir les droits de diffusion pour cet éditeur.
+
+--> _**[Réflexions](https://github.com/Hypertopic/Tire-a-part/wiki/R%C3%A9flexion-%C3%A9laboration-de-la-maquette-li%C3%A9e-%C3%A0-la-consultation-de-droits-%C3%A9diteurs) concernant l'élaboration de la maquette.**_
