@@ -14,6 +14,6 @@ Ci-dessous les éléments issus du deuxième entretien réalisé avec l'enseigna
 * Ajouter un bouton "Consulter les droits d'éditeur" au niveau de l'upload de tiré-à-part en plus de celui présent en face du champ "Éditeur"
 
 ### Expliciter les fonctionnalités du site
-* Certaines fonctionnalités ne sont pas connus des utilisateurs
+* Certaines fonctionnalités ne sont pas connues des utilisateurs et donc pas utilisées
 * Intégrer un bandeau "Le saviez-vous ?" avec des astuces qui défilent 
-* Exemples d'informations : "_Comment exporter en word/pdf ?_", "_Comment afficher les doublons ?_"
+* Exemples d'informations : "_Comment exporter en word/pdf ?_", "_Comment afficher les doublons ?_" 
