@@ -23,7 +23,7 @@ Ci-dessous les éléments issus du premier entretien réalisé avec un enseignan
 * La visibilité à l'international est très importante à cause du facteur H, qui mesure de l'importance, de la portée et de l'impact des publications cumulées d'un chercheur
 
 ### Saisie des publications
-* Savoir qui a saisi et/ou mise à jour des publications
+* Savoir qui a saisi et/ou mis à jour des publications
 * Tableau qui permettrait de voir qui a saisi entre certaines dates
 * Afficher quelle est la dernière notice saisie
 * Inciter les chercheurs à remplir la base de données
