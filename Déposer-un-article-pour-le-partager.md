@@ -49,10 +49,10 @@ Notez bien que cette URL est permanente, elle ne changera pas même si votre art
 Consultez le paragraphe [[Déclarer un article comme publié]] pour actualiser les informations.
 
 ## Consulter les droits de diffusion
-Lors de la création ou la modification d'une notice, vous pouvez sélectionner l'éditeur de votre publication. Par ailleurs, il est possible de consulter les droits de diffusion de chaque éditeurs.
+Lors de la création ou la modification d'une notice, vous pouvez sélectionner l'éditeur de votre publication. Par ailleurs, il est possible de consulter les droits de diffusion de chaque éditeur.
 
 ![Bouton permettant de consulter les droits de diffusion des éditeurs.](https://utt.mybalsamiq.com/mockups/5710723.png?key=f9ac1d7bfbd43ad56a326f40533aa0d9c3222381)
 
-En cliquant sur ce bouton, vous serez redirigé vers le site de l'éditeur où vous pourrez voir les droits de diffusion pour cet éditeur.
+En cliquant sur ce bouton, vous serez redirigé vers le site de l'éditeur où vous pourrez voir les droits de diffusion de cet éditeur.
 
 --> _**[Réflexions](https://github.com/Hypertopic/Tire-a-part/wiki/R%C3%A9flexion-%C3%A9laboration-de-la-maquette-li%C3%A9e-%C3%A0-la-consultation-de-droits-%C3%A9diteurs) concernant l'élaboration de la maquette.**_
