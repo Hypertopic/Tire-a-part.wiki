@@ -22,7 +22,7 @@ Sur cette maquette on peut voir la nouvelle pièce jointe qui vient d'être ajou
 ## Test de recette
 https://github.com/benel/Tire-a-part/pull/147/files
 
-##Notes d'utilisation (en local uniquement)
+## Notes d'utilisation (en local uniquement)
 Après avoir répliqué la BDD en local à l'aide de CouchDB et l'avoir nommé tire-a-part : 
  - Aller sur http://127.0.0.1:5984/_utils/document.html?tire-a-part/_design/_replicator
  - Supprimer le fichier ("Delete Document...")
