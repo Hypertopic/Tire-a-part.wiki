@@ -48,9 +48,9 @@ Vous devez remettre votre rapport d'activité pour une période déterminée.
 
 ![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Supprimer une notice
 
-## [[Consulter les informations détaillant les fonctionnalités de la plateforme]]
+## [[Consulter les informations détaillant les fonctionnalités]]
 
-![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Consulter les informations détaillant les fonctionnalités de la plateforme
+![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Consulter les informations détaillant les fonctionnalités
 
 # Chef d'équipe et administration de la recherche
 ## [[Rester informé des modifications en temps réel]]
