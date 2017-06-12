@@ -48,6 +48,10 @@ Vous devez remettre votre rapport d'activité pour une période déterminée.
 
 ![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Supprimer une notice
 
+## [[Consulter les informations détaillant les fonctionnalités de la plateforme]]
+
+![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Consulter les informations détaillant les fonctionnalités de la plateforme
+
 # Chef d'équipe et administration de la recherche
 ## [[Rester informé des modifications en temps réel]]
 Vous pouvez vérifier l'avancée des publications de votre équipe à n'importe quel moment grâce au flux RSS.
