@@ -25,5 +25,5 @@ https://github.com/benel/Tire-a-part/pull/147/files
 ## Notes d'utilisation (en local uniquement)
 Après avoir répliqué la BDD en local à l'aide de CouchDB et l'avoir nommé tire-a-part : 
  - Aller sur http://127.0.0.1:5984/_utils/document.html?tire-a-part/_design/_replicator
- - Supprimer le fichier ("Delete Document...")
+ - Supprimer le fichier ("Delete Document...").
 Sans cette manipulation, la suppression d'un tiré-a-part n'est pas possible (erreur 403).
