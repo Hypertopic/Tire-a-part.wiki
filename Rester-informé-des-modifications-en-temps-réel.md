@@ -20,4 +20,4 @@ Le flux Atom permet notamment de visualiser le type d'intervention du chercheur 
 
 Autrement, lors de la navigation sur le site, on peut voir sur toutes les interfaces à droite une liste déroulante alimentée par un flux RSS. Cette liste informe l'utilisateur connecté des ajout/suppressions de notices et de pdfs en temps réel.
 
-![Flux RSS](https://utt.mybalsamiq.com/projects/tirpart/Flux%20RSS.jpeg?version=5&etag=y1gFcE2iKak_p9Hh75Vhm0yPHwJT10G7)
+![Flux RSS](https://utt.mybalsamiq.com/mockups/5799863.png?key=6dee0026631fdf13f60ffaea55f8ca316b2ac47d)
