@@ -24,5 +24,5 @@ En quoi il serait plus utile de consulter les droits liés aux éditeurs plutôt
 ## Affichage
 * Pop-up avec le contenu de l’ensemble des droits : trop intrusif.
 * En statique en dessous du champ Éditeur : pas visuel, surcharge et spam la page.
-* **Retenu : redirection vers le site de [Sherpa](http://www.sherpa.ac.uk/romeo/index.php) **
+* **Retenu : redirection vers le site de [Sherpa](http://www.sherpa.ac.uk/romeo/index.php)**
  
