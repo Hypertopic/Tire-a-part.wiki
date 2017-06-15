@@ -10,3 +10,4 @@
 * [Consulter les droits de diffusion](https://github.com/Hypertopic/Tire-a-part/wiki/D%C3%A9poser-un-article-pour-le-partager#consulter-les-droits-de-diffusion)
 * [Réflexion élaboration de la maquette liée à la consultation de droits éditeurs](https://github.com/Hypertopic/Tire-a-part/wiki/R%C3%A9flexion-%C3%A9laboration-de-la-maquette-li%C3%A9e-%C3%A0-la-consultation-de-droits-%C3%A9diteurs)
 * [Consulter les informations détaillant les fonctionnalités](https://github.com/Hypertopic/Tire-a-part/wiki/Consulter-les-informations-d%C3%A9taillant-les-fonctionnalit%C3%A9s)
+* [Consulter la liste des membres d'une équipe de recherche qui n'ont pas publié depuis plus de 6 mois](https://)
