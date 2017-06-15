@@ -6,6 +6,7 @@
 
 **Fonctionnalités**
 * [Ajout et suppression de pièce jointe](https://github.com/Hypertopic/Tire-a-part/wiki/Ajout-et-suppression-de-pi%C3%A8ce-jointe)
+* [Supprimer une notice](https://github.com/Hypertopic/Tire-a-part/wiki/Supprimer-une-notice)
 * [Rester informé des modifications en temps réel](https://github.com/Hypertopic/Tire-a-part/wiki/Rester-informé-des-modifications-en-temps-réel)
 * [Consulter les droits de diffusion](https://github.com/Hypertopic/Tire-a-part/wiki/D%C3%A9poser-un-article-pour-le-partager#consulter-les-droits-de-diffusion)
 * [Réflexion élaboration de la maquette liée à la consultation de droits éditeurs](https://github.com/Hypertopic/Tire-a-part/wiki/R%C3%A9flexion-%C3%A9laboration-de-la-maquette-li%C3%A9e-%C3%A0-la-consultation-de-droits-%C3%A9diteurs)
