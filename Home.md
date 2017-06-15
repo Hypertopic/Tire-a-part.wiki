@@ -69,6 +69,8 @@ Visualiser l'activité d'un auteur ou d'une équipe sur une période choisie
 
 ![NOK](https://github.com/benel/Tire-a-part/wiki/images/todo.png "Non implémenté") Représenter les données exportées sous forme de graphique
 
+![NOK](https://github.com/benel/Tire-a-part/wiki/images/todo.png "Non implémenté") [Consulter la liste des membres d'une équipe de recherche qui n'ont pas publié depuis plus de 6 mois](https://github.com/Hypertopic/Tire-a-part/wiki/Consulter-la-liste-des-membres-d'une-%C3%A9quipe-de-recherche-qui-n'ont-pas-publi%C3%A9-depuis-plus-de-6-mois)
+
 # Direction du système d'information
 ## [[Référencement des articles]]
 
