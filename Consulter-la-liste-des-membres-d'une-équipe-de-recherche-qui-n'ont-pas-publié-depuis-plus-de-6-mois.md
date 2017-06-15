@@ -1,8 +1,8 @@
-##Enjeux
+## Enjeux
 
 Permettre aux chefs d’équipe de recherche de suivre les travaux des membres de leur équipe et de repérer les anomalies dans leur comportement.
 
-##Utilisation
+## Utilisation
 
 ![](https://utt.mybalsamiq.com/mockups/5696759.png?key=c81ed289c1df9da8d5707b9bf81393964ee6c1fa)
 
