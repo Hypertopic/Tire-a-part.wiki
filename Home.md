@@ -14,7 +14,7 @@ Vous souhaitez créer une nouvelle publication à partager avec vos collègues o
 
 ![OK](https://github.com/benel/Tire-a-part/wiki/images/done.png "Fonctionnel") Référencer une notice
 
-![NOK](https://github.com/benel/Tire-a-part/wiki/images/todo.png "Non implémenté") Consulter les droits de diffusion
+![OK](https://github.com/benel/Tire-a-part/wiki/images/todo.png "Non implémenté") Consulter les droits de diffusion
 
 ## [[Déclarer un article comme publié]]
 Une fois que votre article a été créé, vous souhaitez maintenant le publier afin d'en faire part à l'ensemble de votre équipe et le référencer sur le Web. Vous allez donc procéder à la publication afin que ce dernier apparaisse dans le rapport d'activité.
