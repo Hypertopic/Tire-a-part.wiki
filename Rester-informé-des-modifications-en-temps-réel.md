@@ -16,8 +16,8 @@ Le lien du flux Atom est généré dynamiquement avec les paramètres du filtre 
 
 Le flux Atom permet notamment de visualiser le type d'intervention du chercheur (ajout, modification, suppression), son(ses) auteur(s), la date, la catégorie de l'article, un résumé et propose un lien vers l'article en question. Il est possible de s'abonner à ce flux afin de surveiller les publications sans passer par l'application.
 
-## Flux RSS
+## Encart d'exploitation du flux 
 
-Autrement, lors de la navigation sur le site, on peut voir sur toutes les interfaces à droite une liste déroulante alimentée par un flux RSS. Cette liste informe l'utilisateur connecté des ajout/suppressions de notices et de pdfs en temps réel.
+Autrement, lors de la navigation sur le site, on peut voir sur toutes les interfaces à droite une liste déroulante alimentée par un flux RSS ou atom (l'exemple montre un flux RSS, mais le flux atom est plus simple à mettre en place). Cette liste informe l'utilisateur connecté des ajout/suppressions de notices et de pdfs en temps réel.
 
 ![Flux RSS](https://utt.mybalsamiq.com/mockups/5799863.png?key=6dee0026631fdf13f60ffaea55f8ca316b2ac47d)
