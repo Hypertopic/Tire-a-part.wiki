@@ -3,7 +3,7 @@ Général
 
 * [ISI Web of science](http://apps.webofknowledge.com/WOS_GeneralSearch_input.do?product=WOS&search_mode=AuthorSearch) – Institute for Scientific Information (Thomson-Reuters)
 * [SCOPUS](http://www.scopus.com) (Elsevier)
-* [INIST](http://pascal-francis.inist.fr/vibad/index.php?action=advancedSearch)
+* [INIST](http://pascal-francis.inist.fr/vibad/index.php?action=advancedSearch) – Institut national de l’information scientifique et technique (CNRS)
 
 Informatique
 ------------
