@@ -16,4 +16,4 @@ Pour l'ACM, vérifiez que votre recherche est bien "étendue à l'ensemble de la
 Sciences de l'homme et de la société
 ------------------------------------
 
-* [HCERES](http://www.hceres.fr/PUBLICATIONS/Documentation-methodologique/Listes-de-revues-SHS) – Listes des revues en SHS reconnues par l'Agence d'évaluation de la Recherche (mis à jour en 2017 seulement pour l'Économie)
+* [HCERES](http://www.hceres.fr/PUBLICATIONS/Documentation-methodologique/Listes-de-revues-SHS) – Listes des revues en SHS reconnues par l'Agence d'évaluation de la Recherche (mis à jour en 2017 seulement pour l'Économie et la Gestion)
